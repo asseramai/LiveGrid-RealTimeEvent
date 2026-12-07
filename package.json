@@ -1,0 +1,1 @@
+{"dependencies":{"cheerio":"^1.0.0"},"description":"LiveGrid public events feed collector (no API keys). Fetches Festival Life + music news RSS and writes public/data/public_events.json.","name":"livegrid-realtime-event","private":true,"scripts":{"fetch":"node scripts/fetch-events.mjs"},"type":"module","version":"1.0.0"}

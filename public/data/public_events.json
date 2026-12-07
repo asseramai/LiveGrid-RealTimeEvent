@@ -1,0 +1,495 @@
+{
+  "updatedAt": "2026-12-08T00:22:58+09:00",
+  "events": [
+    {
+      "externalEventId": "fl_go_out_newyear_2026_20261211",
+      "title": "GO OUT CAMP 冬 2026",
+      "artistNames": [],
+      "date": "2026-12-11",
+      "venue": "ふもとっぱら",
+      "prefecture": "静岡県",
+      "ticketUrl": "https://festival-life.com/festival/go_out_newyear_2026"
+    },
+    {
+      "externalEventId": "fl_music_bank_global_2026_20261212",
+      "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+      "artistNames": [],
+      "date": "2026-12-12",
+      "venue": "国立競技場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/music_bank_global_2026"
+    },
+    {
+      "externalEventId": "fl_yumebanchi_fes_2026_20261212",
+      "title": "結びの夢番地 2026",
+      "artistNames": [],
+      "date": "2026-12-12",
+      "venue": "広島県立ふくやま産業交流館 ビッグローズ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://festival-life.com/festival/yumebanchi_fes_2026"
+    },
+    {
+      "externalEventId": "fl_onsen_ongaku_2026_20261212",
+      "title": "音泉温楽2026・冬",
+      "artistNames": [],
+      "date": "2026-12-12",
+      "venue": "渋温泉「金具屋」",
+      "prefecture": "長野県",
+      "ticketUrl": "https://festival-life.com/festival/onsen_ongaku_2026"
+    },
+    {
+      "externalEventId": "fl_kyoto_ultra_express_2026_20261212",
+      "title": "響都超特急2026",
+      "artistNames": [],
+      "date": "2026-12-12",
+      "venue": "京都パルスプラザ",
+      "prefecture": "京都府",
+      "ticketUrl": "https://festival-life.com/festival/kyoto_ultra_express_2026"
+    },
+    {
+      "externalEventId": "fl_citygarden_machida_2026_20261219",
+      "title": "CITY GARDEN in MACHIDA",
+      "artistNames": [],
+      "date": "2026-12-19",
+      "venue": "町田市民ホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/citygarden_machida_2026"
+    },
+    {
+      "externalEventId": "fl_merry_rock_parade_2026_20261219",
+      "title": "MERRY ROCK PARADE 2026",
+      "artistNames": [
+        "10-FEET"
+      ],
+      "date": "2026-12-19",
+      "venue": "ポートメッセなごや",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/merry_rock_parade_2026"
+    },
+    {
+      "externalEventId": "fl_countdown_japan_2026_20261226",
+      "title": "COUNTDOWN JAPAN 26/27",
+      "artistNames": [],
+      "date": "2026-12-26",
+      "venue": "幕張メッセ国際展示場1～11ホール・イベントホール",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://festival-life.com/festival/countdown_japan_2026"
+    },
+    {
+      "externalEventId": "fl_radio_crazy_2026_20261226",
+      "title": "FM802 RADIO CRAZY 2026",
+      "artistNames": [],
+      "date": "2026-12-26",
+      "venue": "インテックス大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/radio_crazy_2026"
+    },
+    {
+      "externalEventId": "fl_magic_hour_2026_20261226",
+      "title": "MAGIC HOUR FESTIVAL",
+      "artistNames": [],
+      "date": "2026-12-26",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/magic_hour_2026"
+    },
+    {
+      "externalEventId": "fl_nenmatsu_tyosei_gig_2026_20261226",
+      "title": "年末調整GIG 2026",
+      "artistNames": [],
+      "date": "2026-12-26",
+      "venue": "名古屋今池THE BOTTOM LINE",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/nenmatsu_tyosei_gig_2026"
+    },
+    {
+      "externalEventId": "fl_flows_2026_20261227",
+      "title": "flows 2026",
+      "artistNames": [],
+      "date": "2026-12-27",
+      "venue": "恵比寿ガーデンホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/flows_2026"
+    },
+    {
+      "externalEventId": "fl_new_horizon_2026_20261228",
+      "title": "NEW HORIZON FEST 2026",
+      "artistNames": [],
+      "date": "2026-12-28",
+      "venue": "TOYOTA ARENA TOKYO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/new_horizon_2026"
+    },
+    {
+      "externalEventId": "fl_satrock_wave_2026_20261229",
+      "title": "5時SAT ROCK WAVE 2026",
+      "artistNames": [],
+      "date": "2026-12-29",
+      "venue": "COMTEC PORTBASE",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/satrock_wave_2026"
+    },
+    {
+      "externalEventId": "fl_aufbooth_2026-2_20261230",
+      "title": "AUF Booth 2026 -End of the year- in 岡崎額田NNF",
+      "artistNames": [],
+      "date": "2026-12-30",
+      "venue": "NNF-Nukata Nature Field",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/aufbooth_2026-2"
+    },
+    {
+      "externalEventId": "fl_circus_circus_2026-3_20261230",
+      "title": "CIRCUS × CIRCUS 2026",
+      "artistNames": [],
+      "date": "2026-12-30",
+      "venue": "クリエイティブセンター大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/circus_circus_2026-3"
+    },
+    {
+      "externalEventId": "fl_newyearrockfes_2026_20261231",
+      "title": "54th New Year Rock Festival 2026-2027",
+      "artistNames": [],
+      "date": "2026-12-31",
+      "venue": "渋谷ストリーム ホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/newyearrockfes_2026"
+    },
+    {
+      "externalEventId": "fl_liquidroom_newyear_2026_20261231",
+      "title": "liquidroom presents NEW YEAR FESTIVAL 2027",
+      "artistNames": [],
+      "date": "2026-12-31",
+      "venue": "恵比寿LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/liquidroom_newyear_2026"
+    },
+    {
+      "externalEventId": "fl_rockin_sonic_2027_20270109",
+      "title": "rockin’on sonic 2027",
+      "artistNames": [],
+      "date": "2027-01-09",
+      "venue": "SGCホール有明",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/rockin_sonic_2027"
+    },
+    {
+      "externalEventId": "fl_thick_festival_2027_20270110",
+      "title": "SECRET 7 LINE presents THICK FESTIVAL 2027",
+      "artistNames": [],
+      "date": "2027-01-10",
+      "venue": "CLUB CITTA'",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://festival-life.com/festival/thick_festival_2027"
+    },
+    {
+      "externalEventId": "fl_music_lane_fes_2027_20270122",
+      "title": "Music Lane Festival Okinawa 2027",
+      "artistNames": [],
+      "date": "2027-01-22",
+      "venue": "コザ・ミュージックタウンとその周辺",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://festival-life.com/festival/music_lane_fes_2027"
+    },
+    {
+      "externalEventId": "fl_arafudo_music_2027_20270123",
+      "title": "ARAFUDO MUSIC 2027",
+      "artistNames": [],
+      "date": "2027-01-23",
+      "venue": "YUMORI ONSEN HOSTEL",
+      "prefecture": "福島県",
+      "ticketUrl": "https://festival-life.com/festival/arafudo_music_2027"
+    },
+    {
+      "externalEventId": "fl_hype_like_it_2027_20270123",
+      "title": "Hype Like it!",
+      "artistNames": [],
+      "date": "2027-01-23",
+      "venue": "幕張メッセ国際展示場1・2・3ホール",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://festival-life.com/festival/hype_like_it_2027"
+    },
+    {
+      "externalEventId": "fl_free_houdai_calling_2027-4_20270124",
+      "title": "フリ放題コーリング 2027 東京",
+      "artistNames": [],
+      "date": "2027-01-24",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/free_houdai_calling_2027-4"
+    },
+    {
+      "externalEventId": "fl_fukuoka_mf_2027_20270130",
+      "title": "FUKUOKA MUSIC FES.2027",
+      "artistNames": [],
+      "date": "2027-01-30",
+      "venue": "みずほPayPayドーム福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://festival-life.com/festival/fukuoka_mf_2027"
+    },
+    {
+      "externalEventId": "fl_under_flower_2027_20270130",
+      "title": "UNDER FLOWER FESTIVAL Vol.3",
+      "artistNames": [],
+      "date": "2027-01-30",
+      "venue": "吉祥寺Seataほか",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/under_flower_2027"
+    },
+    {
+      "externalEventId": "fl_free_houdai_calling_2027_20270131",
+      "title": "フリ放題コーリング 2027 大阪",
+      "artistNames": [],
+      "date": "2027-01-31",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/free_houdai_calling_2027"
+    },
+    {
+      "externalEventId": "fl_be_fes_tokyo_2027_20270206",
+      "title": "BEAMS MUSIC FESTIVAL『BE FES』",
+      "artistNames": [],
+      "date": "2027-02-06",
+      "venue": "国立代々木競技場 第一体育館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/be_fes_tokyo_2027"
+    },
+    {
+      "externalEventId": "fl_dovetail_sn_2027_20270211",
+      "title": "DOVETAIL【S/N 004】",
+      "artistNames": [],
+      "date": "2027-02-11",
+      "venue": "Spotify O-EASTほか",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/dovetail_sn_2027"
+    },
+    {
+      "externalEventId": "fl_bukurock_fes_2027_20270211",
+      "title": "ブクロックフェスティバル2027幕張～池袋Admから幕張メッセへ～",
+      "artistNames": [],
+      "date": "2027-02-11",
+      "venue": "幕張メッセ国際展示場1・2・3ホール",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://festival-life.com/festival/bukurock_fes_2027"
+    },
+    {
+      "externalEventId": "fl_sakurazaka_asylum_2027_20270214",
+      "title": "ASYLUM IN OKINAWA 20th",
+      "artistNames": [],
+      "date": "2027-02-14",
+      "venue": "桜坂劇場ほか",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://festival-life.com/festival/sakurazaka_asylum_2027"
+    },
+    {
+      "externalEventId": "fl_kano_fes_2027_20270220",
+      "title": "カノフェス2027",
+      "artistNames": [],
+      "date": "2027-02-20",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://festival-life.com/festival/kano_fes_2027"
+    },
+    {
+      "externalEventId": "fl_snow_machine_2027_20270302",
+      "title": "SNOW MACHINE JAPAN 27",
+      "artistNames": [],
+      "date": "2027-03-02",
+      "venue": "白馬村",
+      "prefecture": "長野県",
+      "ticketUrl": "https://festival-life.com/festival/snow_machine_2027"
+    },
+    {
+      "externalEventId": "fl_jwave_guitar_jamboree_2027_20270306",
+      "title": "J-WAVE TOKYO GUITAR JAMBOREE 2027",
+      "artistNames": [],
+      "date": "2027-03-06",
+      "venue": "両国国技館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/jwave_guitar_jamboree_2027"
+    },
+    {
+      "externalEventId": "fl_hachidori_fes_2027_20270307",
+      "title": "HACHIDORI －HACHIOJI ROCK DREAM－",
+      "artistNames": [],
+      "date": "2027-03-07",
+      "venue": "八王子駅北口音楽施設＆飲食店",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/hachidori_fes_2027"
+    },
+    {
+      "externalEventId": "fl_rumble_jag_2027_20270313",
+      "title": "RUMBLE x JAG 2027",
+      "artistNames": [],
+      "date": "2027-03-13",
+      "venue": "Aichi Sky Expo 展示ホールA",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/rumble_jag_2027"
+    },
+    {
+      "externalEventId": "fl_musashino_music_jam_2027_20270314",
+      "title": "武蔵野 MUSIC JAM",
+      "artistNames": [],
+      "date": "2027-03-14",
+      "venue": "所沢航空記念公園 野外ステージ",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://festival-life.com/festival/musashino_music_jam_2027"
+    },
+    {
+      "externalEventId": "fl_skyfes_2027_20270319",
+      "title": "HY SKY Fes 2027 &前夜祭",
+      "artistNames": [],
+      "date": "2027-03-19",
+      "venue": "沖縄県総合運動公園 多目的広場",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://festival-life.com/festival/skyfes_2027"
+    },
+    {
+      "externalEventId": "fl_dom_annaka_2027_20270320",
+      "title": "DOMANNAKA 2027",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "碓氷峠の森公園",
+      "prefecture": "群馬県",
+      "ticketUrl": "https://festival-life.com/festival/dom_annaka_2027"
+    },
+    {
+      "externalEventId": "fl_mega_vegas_2027_20270320",
+      "title": "MEGA VEGAS 2027",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://festival-life.com/festival/mega_vegas_2027"
+    },
+    {
+      "externalEventId": "fl_free_houdai_calling_2027-3_20270328",
+      "title": "フリ放題コーリング 2027 愛知",
+      "artistNames": [],
+      "date": "2027-03-28",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/free_houdai_calling_2027-3"
+    },
+    {
+      "externalEventId": "fl_gmo_sonic_2027_20270403",
+      "title": "GMO SONIC 2027",
+      "artistNames": [],
+      "date": "2027-04-03",
+      "venue": "GMOアリーナさいたま",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://festival-life.com/festival/gmo_sonic_2027"
+    },
+    {
+      "externalEventId": "fl_walk_inn_fes_2027_20270403",
+      "title": "WALK INN FES! 2027 IN 桜島",
+      "artistNames": [],
+      "date": "2027-04-03",
+      "venue": "南栄リース桜島広場 野外ステージ",
+      "prefecture": "鹿児島県",
+      "ticketUrl": "https://festival-life.com/festival/walk_inn_fes_2027"
+    },
+    {
+      "externalEventId": "fl_brewingroove_2027_20270404",
+      "title": "Brewin’ Groove Festival 2027",
+      "artistNames": [],
+      "date": "2027-04-04",
+      "venue": "立川ステージガーデン",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/brewingroove_2027"
+    },
+    {
+      "externalEventId": "fl_synchronicity_2027_20270410",
+      "title": "SYNCHRONICITY’27",
+      "artistNames": [],
+      "date": "2027-04-10",
+      "venue": "Spotify O-EASTほか複数会場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/synchronicity_2027"
+    },
+    {
+      "externalEventId": "fl_free_houdai_calling_2027-2_20270411",
+      "title": "フリ放題コーリング 2027 宮城",
+      "artistNames": [],
+      "date": "2027-04-11",
+      "venue": "SENDAI GIGS",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://festival-life.com/festival/free_houdai_calling_2027-2"
+    },
+    {
+      "externalEventId": "fl_rainbow_disco_club_2027_20270416",
+      "title": "Rainbow Disco Club 2027",
+      "artistNames": [],
+      "date": "2027-04-16",
+      "venue": "東伊豆クロスカントリーコース特設ステージ",
+      "prefecture": "静岡県",
+      "ticketUrl": "https://festival-life.com/festival/rainbow_disco_club_2027"
+    },
+    {
+      "externalEventId": "fl_orion_island_waves_2027_20270417",
+      "title": "Orion Island Waves 2027 – Music & Beer Festival –",
+      "artistNames": [],
+      "date": "2027-04-17",
+      "venue": "瀬長島 ウミカジテラス",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://festival-life.com/festival/orion_island_waves_2027"
+    },
+    {
+      "externalEventId": "fl_freaky_jammin_2027_20270417",
+      "title": "北近江FREAKY JAMMiN’ 2027",
+      "artistNames": [],
+      "date": "2027-04-17",
+      "venue": "県民共済ドーム長浜",
+      "prefecture": "滋賀県",
+      "ticketUrl": "https://festival-life.com/festival/freaky_jammin_2027"
+    },
+    {
+      "externalEventId": "fl_arabaki_rock_fes_2027_20270424",
+      "title": "ARABAKI ROCK FEST.27",
+      "artistNames": [],
+      "date": "2027-04-24",
+      "venue": "みちのく公園北地区エコキャンプみちのく",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://festival-life.com/festival/arabaki_rock_fes_2027"
+    },
+    {
+      "externalEventId": "fl_triangle_fes_2027_20270424",
+      "title": "TRIANGLE 2027 福岡",
+      "artistNames": [],
+      "date": "2027-04-24",
+      "venue": "シーサイドももち海浜公園地行浜ビーチ内特設ステージ",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://festival-life.com/festival/triangle_fes_2027"
+    },
+    {
+      "externalEventId": "fl_playback_fes_2027_20270425",
+      "title": "MAIZURU PLAYBACK FES.2027",
+      "artistNames": [],
+      "date": "2027-04-25",
+      "venue": "舞鶴MAIZURU P.B. Harbor Park",
+      "prefecture": "京都府",
+      "ticketUrl": "https://festival-life.com/festival/playback_fes_2027"
+    },
+    {
+      "externalEventId": "fl_sustaina_beauty_2027_20270501",
+      "title": "SUSTAINABLE BEAUTY FES 2027 大阪",
+      "artistNames": [],
+      "date": "2027-05-01",
+      "venue": "大阪城音楽堂",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/sustaina_beauty_2027"
+    },
+    {
+      "externalEventId": "fl_viva_la_rock_2027_20270502",
+      "title": "VIVA LA ROCK 2027",
+      "artistNames": [
+        "ELLEGARDEN"
+      ],
+      "date": "2027-05-02",
+      "venue": "GMOアリーナさいたま",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
+    }
+  ]
+}
