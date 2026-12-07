@@ -33,29 +33,16 @@ LiveGrid アプリの共通公演データ `public/data/public_events.json` を�
 
 | ソース | 状況 | 内容 |
 |---|---|---|
-| A: Festival Life 一覧 | ✅ **動作・取得できている** | `https://festival-life.com/festival`（＋ `/page/2`, `/page/3`）の `.card-festival` カードからフェス名・日程（初日）・会場・都道府県を抽出。詳細ページ本文に対象アーティスト名が含まれる場合は `artistNames` に補完。初回実測で **54件** 取得 |
-| B: 音楽ナタリー RSS | ⚠️ **実装済みだが取得不可** | `https://natalie.mu/music/feed/news` は実在するものの、サーバーからの自動取得に対して AWS WAF の Human Verification が **HTTP 405** を返す（このマシン・通常の fetch とも確認済み）。GitHub Actions からも同様に弾かれる可能性が高い。スクリプトは失敗をログに残して継続する |
-| B: Skream! RSS | ❌ **公式RSSが存在しない** | `https://skream.jp/rss.xml`・`/feed`・`/news/feed` 等はいずれも 404、トップページにも RSS の `link rel=alternate` なし。候補URLとしてはコードに残してあるが、現状は取得できない |
-| C: Bandsintown | ❌ **未実装** | 公開エンドポイントは `app_id` なしでは **HTTP 403**（explicit deny、実測）。キー不要では叩けないため実装していない |
+| A: Festival Life 一覧＋詳細 | ✅ **動作** | 一覧 `.card-festival` からフェス名・日程（初日）・会場・都道府県を抽出。詳細ページには出演者一覧の構造化欄が無いため、「最新ニュース」欄のうち対象回の記事（記事日付が公演日の400日以内・過去回の開催日を明記したものを除外）から「A、B、CらN組」等のリスト表記を抽出し、出演アーティストを可能な限り全員 `artistNames` に格納。実測 **54件中17件** にアーティスト入り |
+| G: Google ニュース検索RSS | ⚠️ **RSS取得は動作・元記事解決が不可** | クエリ3系統（site:natalie.mu / ツアー汎用 / アーティスト別×6）で記事一覧は取得できる（重複除き765件→候補40件）。しかし元記事URLの解決（batchexecute デコード）が **HTTP 400** で失敗し（curl・fetch とも実測）、タイトルだけでは日付＋会場が確定できる記事が無かったため、登録は **0件**。Actions 環境で解決できる可能性に賭けてコードは残してある |
+| B: 音楽ナタリー RSS | ⚠️ **実装済みだが取得不可** | `https://natalie.mu/music/feed/news` は実在するものの、サーバーからの自動取得に対して AWS WAF の Human Verification が **HTTP 405** を返す。スクリプトは失敗をログに残して継続する |
+| B: Skream! RSS | ❌ **公式RSSが存在しない** | `https://skream.jp/rss.xml` 等はいずれも 404。候補URLとしてコードに残してある |
+| R: BARKS RSS | ✅ **動作** | `https://www.barks.jp/feed/`（content:encoded 本文あり）から、本文中の「日付＋既知会場」が近接するペアを公演として抽出。実測 **18件**（10記事から）。記事本文には公演以外の日付も多いため、ペアリングは近接条件で絞っているが、過去公演の日付が年補完で混ざる等の誤りが残る場合がある |
+| R: SPICE / OTOTOY / 激ロック | ❌ **未実装** | SPICE `https://spice.eplus.jp/rss` は HTML を返す（RSSではない）、OTOTOY は `/rss/` が応答不安定（タイムアウト実測）、激ロックは RSS URL が全て 404 |
+| C: Bandsintown | ❌ **未実装** | 公開エンドポイントは `app_id` なしでは **HTTP 403**。キー不要では叩けない |
 
-つまり現時点の実働ソースは **A（Festival Life）のみ** です。そのため `artistNames` が入るのは、詳細ページ本文に対象アーティスト名が載っているフェスだけです（初回実測: 54件中2件 — MERRY ROCK PARADE 2026 → 10-FEET、VIVA LA ROCK 2027 → ELLEGARDEN）。対象アーティストのワンマン公演などは当面 `artists.json` の `manual` で補ってください。
-
-## セットアップ手順（初回だけ）
-
-1. GitHub でリポジトリ `LiveGrid-RealTimeEvent` を作成する（Public 推奨）
-2. この一式をリポジトリのルートにそのまま push する
-3. リポジトリの **Settings → Actions → General → Workflow permissions** を **Read and write permissions** にして保存する（ワークフロー側にも `permissions: contents: write` を宣言済み）
-4. **Actions** タブで `Update LiveGrid events` を開き、**Run workflow** を1回手動実行する
-5. `public/data/public_events.json` がコミットされ、件数が増えていることを確認する
-
-定期実行は1日3回（JST 08:00 / 12:00 / 20:00、cron は UTC で `0 23 * * *` / `0 3 * * *` / `0 11 * * *`）。差分がある場合のみ `github-actions[bot]` が自動コミット＆プッシュします。Firebase Hosting への自動デプロイは未連携のため入れていません（ワークフロー内に任意としてコメント記載）。
-
-## ローカルでの実行・テスト
-
-```bash
-npm ci
-npm run fetch   # = node scripts/fetch-events.mjs
-```
+実働ソースは **A（Festival Life）＋ R（BARKS）** です。合計実測（2026-12-08）: **72件 / artistNames 入り 36件 / 実行約22秒**。
+対象アーティストのワンマン公演など拾いきれない分は `artists.json` の `manual` で補ってください。
 
 各ソースの成功/失敗と件数がログに出ます。終了コードは、保存自体が失敗した場合のみ非ゼロです。
 
