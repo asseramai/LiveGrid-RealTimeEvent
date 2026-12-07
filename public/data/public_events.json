@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:00:04+09:00",
+  "updatedAt": "2026-12-08T01:23:30+09:00",
   "events": [
     {
       "externalEventId": "fl_go_out_newyear_2026_20261211",
@@ -13,7 +13,12 @@
     {
       "externalEventId": "fl_music_bank_global_2026_20261212",
       "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-      "artistNames": [],
+      "artistNames": [
+        "NiziU",
+        "INI",
+        "TWS",
+        "KickFlip"
+      ],
       "date": "2026-12-12",
       "venue": "国立競技場",
       "prefecture": "東京都",
@@ -31,7 +36,11 @@
     {
       "externalEventId": "fl_onsen_ongaku_2026_20261212",
       "title": "音泉温楽2026・冬",
-      "artistNames": [],
+      "artistNames": [
+        "角舘健悟（YOGEE NEW WAVES",
+        "Nagakumo",
+        "スーパー登山部"
+      ],
       "date": "2026-12-12",
       "venue": "渋温泉「金具屋」",
       "prefecture": "長野県",
@@ -67,9 +76,41 @@
       "ticketUrl": "https://festival-life.com/festival/merry_rock_parade_2026"
     },
     {
+      "externalEventId": "rss_barks_december-schildren-cuon_20261221",
+      "title": "年末恒例＜DECEMBER’S CHILDREN＞、タイムテーブル公開＋オープニングアクトはCuon",
+      "artistNames": [],
+      "date": "2026-12-21",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108879"
+    },
+    {
       "externalEventId": "fl_countdown_japan_2026_20261226",
       "title": "COUNTDOWN JAPAN 26/27",
-      "artistNames": [],
+      "artistNames": [
+        "稲葉浩志",
+        "Suchmos",
+        "西野カナ",
+        "中島健人",
+        "ASIAN KUNG-FU GENERATION",
+        "LE SSERAFIM",
+        "幾田りら",
+        "ano",
+        "モナキ",
+        "ZICO",
+        "SiM",
+        "ENHYPEN",
+        "緑黄色社会",
+        "FRUITS ZIPPER",
+        "Creepy Nuts",
+        "Eve",
+        "Atlas Youth",
+        "GeTO",
+        "muk",
+        "クリープハイプ",
+        "なとり",
+        "Paledusk"
+      ],
       "date": "2026-12-26",
       "venue": "幕張メッセ国際展示場1～11ホール・イベントホール",
       "prefecture": "千葉県",
@@ -78,7 +119,20 @@
     {
       "externalEventId": "fl_radio_crazy_2026_20261226",
       "title": "FM802 RADIO CRAZY 2026",
-      "artistNames": [],
+      "artistNames": [
+        "Ayumu Imazu",
+        "PUFFY",
+        "OKAMOTO’S",
+        "UNFAIR RULE",
+        "スーパー登山部",
+        "猫背のネイビーセゾン",
+        "KOTORI",
+        "NELKE",
+        "名誉伝説",
+        "Rol3ert",
+        "レディクレ",
+        "稲葉浩志"
+      ],
       "date": "2026-12-26",
       "venue": "インテックス大阪",
       "prefecture": "大阪府",
@@ -96,7 +150,10 @@
     {
       "externalEventId": "fl_nenmatsu_tyosei_gig_2026_20261226",
       "title": "年末調整GIG 2026",
-      "artistNames": [],
+      "artistNames": [
+        "山中さわお＆ELPIS",
+        "a flood of circle"
+      ],
       "date": "2026-12-26",
       "venue": "名古屋今池THE BOTTOM LINE",
       "prefecture": "愛知県",
@@ -105,7 +162,11 @@
     {
       "externalEventId": "fl_flows_2026_20261227",
       "title": "flows 2026",
-      "artistNames": [],
+      "artistNames": [
+        "Nujabes Metaphorical Ensemble",
+        "The Orb",
+        "Powder"
+      ],
       "date": "2026-12-27",
       "venue": "恵比寿ガーデンホール",
       "prefecture": "東京都",
@@ -114,7 +175,11 @@
     {
       "externalEventId": "fl_new_horizon_2026_20261228",
       "title": "NEW HORIZON FEST 2026",
-      "artistNames": [],
+      "artistNames": [
+        "ENTH",
+        "FOMARE",
+        "The BONEZ"
+      ],
       "date": "2026-12-28",
       "venue": "TOYOTA ARENA TOKYO",
       "prefecture": "東京都",
@@ -186,7 +251,11 @@
     {
       "externalEventId": "fl_music_lane_fes_2027_20270122",
       "title": "Music Lane Festival Okinawa 2027",
-      "artistNames": [],
+      "artistNames": [
+        "板歯目",
+        "石川紅奈",
+        "nufehtin"
+      ],
       "date": "2027-01-22",
       "venue": "コザ・ミュージックタウンとその周辺",
       "prefecture": "沖縄県",
@@ -204,7 +273,11 @@
     {
       "externalEventId": "fl_hype_like_it_2027_20270123",
       "title": "Hype Like it!",
-      "artistNames": [],
+      "artistNames": [
+        "Saucy Dog",
+        "THE ORAL CIGARETTES",
+        "ハルカミライ"
+      ],
       "date": "2027-01-23",
       "venue": "幕張メッセ国際展示場1・2・3ホール",
       "prefecture": "千葉県",
@@ -222,7 +295,14 @@
     {
       "externalEventId": "fl_fukuoka_mf_2027_20270130",
       "title": "FUKUOKA MUSIC FES.2027",
-      "artistNames": [],
+      "artistNames": [
+        "Suchmos",
+        "ヤバイTシャツ屋さん",
+        "Kis-My-Ft2",
+        "Saucy Dog",
+        "My Hair is Bad",
+        "WurtS"
+      ],
       "date": "2027-01-30",
       "venue": "みずほPayPayドーム福岡",
       "prefecture": "福岡県",
@@ -256,6 +336,17 @@
       "ticketUrl": "https://festival-life.com/festival/be_fes_tokyo_2027"
     },
     {
+      "externalEventId": "rss_barks_1_20270209",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-02-09",
+      "venue": "フェスティバルホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
       "externalEventId": "fl_dovetail_sn_2027_20270211",
       "title": "DOVETAIL【S/N 004】",
       "artistNames": [],
@@ -274,6 +365,17 @@
       "ticketUrl": "https://festival-life.com/festival/bukurock_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_1_20270212",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-02-12",
+      "venue": "フェスティバルホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
       "externalEventId": "fl_sakurazaka_asylum_2027_20270214",
       "title": "ASYLUM IN OKINAWA 20th",
       "artistNames": [],
@@ -283,27 +385,113 @@
       "ticketUrl": "https://festival-life.com/festival/sakurazaka_asylum_2027"
     },
     {
+      "externalEventId": "rss_barks_paledusk-ep-live-2-awich-aske-agefactory-ano_20270216",
+      "title": "Paledusk、新作EP『LIVE!!』全貌が明らかに。先行配信2曲にはAwich & Aske (Age Factory)、anoが参加",
+      "artistNames": [
+        "Paledusk"
+      ],
+      "date": "2027-02-16",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1108891"
+    },
+    {
+      "externalEventId": "rss_barks_paledusk-ep-live-2-awich-aske-agefactory-ano_20270217",
+      "title": "Paledusk、新作EP『LIVE!!』全貌が明らかに。先行配信2曲にはAwich & Aske (Age Factory)、anoが参加",
+      "artistNames": [
+        "Paledusk"
+      ],
+      "date": "2027-02-17",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1108891"
+    },
+    {
       "externalEventId": "fl_kano_fes_2027_20270220",
       "title": "カノフェス2027",
-      "artistNames": [],
+      "artistNames": [
+        "吉井和哉"
+      ],
       "date": "2027-02-20",
       "venue": "仙台サンプラザホール",
       "prefecture": "宮城県",
       "ticketUrl": "https://festival-life.com/festival/kano_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_1_20270222",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-02-22",
+      "venue": "名古屋市民会館",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
+      "externalEventId": "rss_barks_paledusk-ep-live-2-awich-aske-agefactory-ano_20270224",
+      "title": "Paledusk、新作EP『LIVE!!』全貌が明らかに。先行配信2曲にはAwich & Aske (Age Factory)、anoが参加",
+      "artistNames": [
+        "Paledusk"
+      ],
+      "date": "2027-02-24",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108891"
+    },
+    {
+      "externalEventId": "rss_barks_ano-mv_20270228",
+      "title": "ano、楽曲「ラブにダイブ」MVにライブ映像やオフショット",
+      "artistNames": [
+        "ano"
+      ],
+      "date": "2027-02-28",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108935"
+    },
+    {
+      "externalEventId": "rss_barks_1_20270228",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-02-28",
+      "venue": "サンパレスホテル&amp;ホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
       "externalEventId": "fl_snow_machine_2027_20270302",
       "title": "SNOW MACHINE JAPAN 27",
-      "artistNames": [],
+      "artistNames": [
+        "Duke Dumont",
+        "Deep Dish"
+      ],
       "date": "2027-03-02",
       "venue": "白馬村",
       "prefecture": "長野県",
       "ticketUrl": "https://festival-life.com/festival/snow_machine_2027"
     },
     {
+      "externalEventId": "rss_barks_1_20270303",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-03-03",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
       "externalEventId": "fl_jwave_guitar_jamboree_2027_20270306",
       "title": "J-WAVE TOKYO GUITAR JAMBOREE 2027",
-      "artistNames": [],
+      "artistNames": [
+        "トータス松本",
+        "森山直太朗",
+        "ハンバート ハンバート"
+      ],
       "date": "2027-03-06",
       "venue": "両国国技館",
       "prefecture": "東京都",
@@ -317,6 +505,17 @@
       "venue": "八王子駅北口音楽施設＆飲食店",
       "prefecture": "東京都",
       "ticketUrl": "https://festival-life.com/festival/hachidori_fes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_1_20270311",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-03-11",
+      "venue": "神戸国際会館こくさいホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
     },
     {
       "externalEventId": "fl_rumble_jag_2027_20270313",
@@ -337,6 +536,28 @@
       "ticketUrl": "https://festival-life.com/festival/musashino_music_jam_2027"
     },
     {
+      "externalEventId": "rss_barks_1_20270318",
+      "title": "吉井和哉、アルバム『イキモノエネジー』収録曲「リキッド」が1月ドラマ『美しいこと』主題歌に",
+      "artistNames": [
+        "吉井和哉"
+      ],
+      "date": "2027-03-18",
+      "venue": "神戸国際会館こくさいホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108864"
+    },
+    {
+      "externalEventId": "rss_barks_chilldspot-storm-mv-2027-1-ep-o-o-o_20270319",
+      "title": "chilldspot、「Storm」MV公開＋2027年1月にデジタルEP『O.O.O.』をリリース",
+      "artistNames": [
+        "chilldspot"
+      ],
+      "date": "2027-03-19",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108934"
+    },
+    {
       "externalEventId": "fl_skyfes_2027_20270319",
       "title": "HY SKY Fes 2027 &前夜祭",
       "artistNames": [],
@@ -348,7 +569,10 @@
     {
       "externalEventId": "fl_dom_annaka_2027_20270320",
       "title": "DOMANNAKA 2027",
-      "artistNames": [],
+      "artistNames": [
+        "dustbox",
+        "ROTTENGRAFFTY"
+      ],
       "date": "2027-03-20",
       "venue": "碓氷峠の森公園",
       "prefecture": "群馬県",
@@ -393,7 +617,11 @@
     {
       "externalEventId": "fl_brewingroove_2027_20270404",
       "title": "Brewin’ Groove Festival 2027",
-      "artistNames": [],
+      "artistNames": [
+        "奇妙礼太郎BAND",
+        "Penthouse",
+        "luv"
+      ],
       "date": "2027-04-04",
       "venue": "立川ステージガーデン",
       "prefecture": "東京都",
@@ -402,7 +630,11 @@
     {
       "externalEventId": "fl_synchronicity_2027_20270410",
       "title": "SYNCHRONICITY’27",
-      "artistNames": [],
+      "artistNames": [
+        "DYGL",
+        "maya ongaku",
+        "NIKO NIKO TAN TAN"
+      ],
       "date": "2027-04-10",
       "venue": "Spotify O-EASTほか複数会場",
       "prefecture": "東京都",
@@ -420,7 +652,11 @@
     {
       "externalEventId": "fl_rainbow_disco_club_2027_20270416",
       "title": "Rainbow Disco Club 2027",
-      "artistNames": [],
+      "artistNames": [
+        "Jeff Mills",
+        "Ben UFO",
+        "Chaos In The CBD"
+      ],
       "date": "2027-04-16",
       "venue": "東伊豆クロスカントリーコース特設ステージ",
       "prefecture": "静岡県",
@@ -490,6 +726,61 @@
       "venue": "GMOアリーナさいたま",
       "prefecture": "埼玉県",
       "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
+    },
+    {
+      "externalEventId": "rss_barks_aoao-2nd_20270625",
+      "title": "【ライブレポート】AOAO、2ndツアー＜青のままで＞完走。「皆さんにとって青春の一部になれていたら」",
+      "artistNames": [
+        "AOAO"
+      ],
+      "date": "2027-06-25",
+      "venue": "EX THEATER ROPPONGI",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108905"
+    },
+    {
+      "externalEventId": "rss_barks_ano-mv_20270904",
+      "title": "ano、楽曲「ラブにダイブ」MVにライブ映像やオフショット",
+      "artistNames": [
+        "ano"
+      ],
+      "date": "2027-09-04",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108935"
+    },
+    {
+      "externalEventId": "rss_barks_ano-mv_20271017",
+      "title": "ano、楽曲「ラブにダイブ」MVにライブ映像やオフショット",
+      "artistNames": [
+        "ano"
+      ],
+      "date": "2027-10-17",
+      "venue": "ウリWONバンキングホール",
+      "prefecture": "",
+      "ticketUrl": "https://barks.jp/news/1108935"
+    },
+    {
+      "externalEventId": "rss_barks_aoao-2nd_20271204",
+      "title": "【ライブレポート】AOAO、2ndツアー＜青のままで＞完走。「皆さんにとって青春の一部になれていたら」",
+      "artistNames": [
+        "AOAO"
+      ],
+      "date": "2027-12-04",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108905"
+    },
+    {
+      "externalEventId": "rss_barks_ano-mv_20271207",
+      "title": "ano、楽曲「ラブにダイブ」MVにライブ映像やオフショット",
+      "artistNames": [
+        "ano"
+      ],
+      "date": "2027-12-07",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1108935"
     }
   ]
 }
