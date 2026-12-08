@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:09:49+09:00",
+  "updatedAt": "2026-12-08T12:56:57+09:00",
   "events": [
     {
       "externalEventId": "ep_4611690001-P0030001P021001",
@@ -3634,6 +3634,15 @@
       "venue": "Spotify O-EAST",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0040180001-P0030322P021001"
+    },
+    {
+      "externalEventId": "fl_live_diga_2026_20261230",
+      "title": "LIVE DI:GA JUDGEMENT 2026",
+      "artistNames": [],
+      "date": "2026-12-30",
+      "venue": "渋谷CLUB QUATTROほか",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/live_diga_2026"
     },
     {
       "externalEventId": "fl_newyearrockfes_2026_20261231",
