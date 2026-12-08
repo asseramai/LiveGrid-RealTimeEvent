@@ -1,31 +1,45 @@
 #!/usr/bin/env node
 /**
-* LiveGrid 公演フィード収集スクリプト（APIキー完全不要 / Node ESM + cheerio のみ）
-*
-* ソース:
-* A: Festival Life フェス一覧 (https://festival-life.com/festival) + 詳細ページ。
-* 詳細ページには出演者一覧の構造化欄が無いため、「最新ニュース」欄のうち
-* 対象回のものだけから出演者リスト表記（「A、B、CらN組」等）を抽出する。
-* G: Google ニュース検索RSS（site:natalie.mu / ツアー汎用 / アーティスト別）。
-* 元記事URLの解決（batchexecute デコード）はベストエフォートで試み、
-* 失敗時は RSS タイトルからの抽出にフォールバックする。
-* B: 音楽ニュース RSS 直接（音楽ナタリー / Skream! 候補）。
-* ナタリーは AWS WAF で 405 になることがある（実測あり）。
-* R: 公開RSS補完。BARKS (https://www.barks.jp/feed/) は content:encoded に
-* 本文が入るため日程・会場抽出が可能（実在確認済み）。
-* SPICE は /rss が HTML を返すため未実装、OTOTOY は応答不安定、
-* 激ロックは RSS URL が 404 のため未実装（いずれも候補としてログのみ）。
-* C: Bandsintown は app_id 必須（実測 403）のため未実装。
-*
-* 出力: public/data/public_events.json（LiveGrid アプリ PublicEventItem 形式）
-* { updatedAt, events: [{ externalEventId, title, artistNames, date, venue, prefecture, ticketUrl}]}
-*
-* ルール:
-* - 実行日 (JST) より過去のイベントは除外、date 昇順ソート
-* - 重複は「date + 正規化 venue」が一致したら1件に統合し artistNames をマージ
-* - 一部ソースが失敗しても全体は止めない。既存JSONの未来イベントとマージして保存
-* - リクエストは同時最大3・間隔300ms以上のスロットル付き
-*/
+ * LiveGrid 公演フィード収集スクリプト（APIキー完全不要 / Node ESM + cheerio のみ）
+ *
+ * 収集方針（2026-12-08 最終整理）:
+ * 一般公開アプリとして「世の中のライブ・フェス情報をフェアに網羅収集する」ことに
+ * 統一し、特定アーティストの個別検索（旧ソースE: artists.json の登録13組を
+ * イープラスで個別検索する処理）は完全廃止した。artists.json はもう読み込まない。
+ * 収集ソースは無限定・網羅の3本のみ:
+ *
+ * A: Festival Life フェス一覧 (https://festival-life.com/festival) + 詳細ページ。
+ *    全フェスを無限定で登録する。詳細ページには出演者一覧の構造化欄が無いため、
+ *    「最新ニュース」欄のうち対象回のものだけから出演者リスト表記
+ *    （「A、B、CらN組」等）を抽出して artistNames に付ける。
+ *    高速化: 既存JSONに artistNames 入りで存在するイベントは、開催日が
+ *    直近2週間以内でない限り詳細ページの再取得をスキップし、キャッシュ値を引き継ぐ。
+ * G: イープラス 一般公演一覧（主軸）。sf/search に p_genre_filter=100
+ *    （ライブ・コンサート）+ koenKind=1（公演のみ・配信を除外）を付けた
+ *    無キーワード検索で、埋め込みJSONから全国の公演を日付順に取得する。
+ *    混雑日は先頭20件までしか取れない（HTML検索にページ送り手段が無いため）。
+ *    近日は日次で密に、遠日は7〜14日ストライドでサンプリングし、
+ *    件数・期間に上限を設ける（定数 EPLUS_GENERAL_* を参照）。
+ *    遠日のストライド分は開始日が先に決まるため並列取得する。
+ * R: 公開RSS補完。BARKS (https://www.barks.jp/feed/) は content:encoded に
+ *    本文が入るため日程・会場抽出が可能（実在確認済み）。タイトルが
+ *    ライブレポート/MV/リリース等の記事はノイズとして除外する。
+ *    SPICE は /rss が HTML を返すため未実装、OTOTOY は応答不安定、
+ *    激ロックは RSS URL が 404 のため未実装（いずれも候補としてログのみ）。
+ * （旧ソースB: 音楽ナタリーは AWS WAF で取得不可、Skream! は公式RSSなし。
+ *   旧ソースC: Bandsintown は app_id 必須（実測 403）。いずれも廃止/未実装。
+ *   旧ソースG: Google ニュース検索RSS は元記事URLを解決できず廃止した。）
+ *
+ * 出力: public/data/public_events.json（LiveGrid アプリ PublicEventItem 形式）
+ * { updatedAt, events: [{ externalEventId, title, artistNames, date, venue, prefecture, ticketUrl }]}
+ *
+ * ルール:
+ * - 実行日 (JST) より過去のイベントは除外、date 昇順ソート
+ * - 重複は「date + 正規化 venue」が一致したら1件に統合し artistNames をマージ
+ * - 一部ソースが失敗しても全体は止めない。既存JSONの未来イベントとマージして保存
+ * - リクエストはドメイン別スロットル（同ドメイン最大3並列・開始間隔180ms）
+ * - 3系統（A/G/R）は Promise.all で並列実行する
+ */
 import * as cheerio from 'cheerio';
 import { readFile, writeFile, mkdir} from 'node:fs/promises';
 import { existsSync} from 'node:fs';
@@ -33,7 +47,6 @@ import path from 'node:path';
 import { fileURLToPath} from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const ARTISTS_PATH = path.join(ROOT, 'artists.json');
 const OUT_PATH = path.join(ROOT, 'public', 'data', 'public_events.json');
 
 const UA =
@@ -80,43 +93,64 @@ return `${y}-${pad(m)}-${pad(d)}`;
 function slugify(str) {
 return normalize(str).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'event';
 }
+/** YYYY-MM-DD に n 日を加える */
+function addDaysYmd(ymd, n) {
+const dt = new Date(Date.UTC(+ymd.slice(0, 4), +ymd.slice(5, 7) - 1, +ymd.slice(8, 10) + n));
+return `${dt.getUTCFullYear()}-${pad(dt.getUTCMonth() + 1)}-${pad(dt.getUTCDate())}`;
+}
+/** YYYY-MM-DD → YYYYMMDD */
+function ymdCompact(ymd) { return ymd.replaceAll('-', ''); }
 
 // ---------------------------------------------------------------------------
-// スロットル付き fetch（同時最大3・リクエスト間隔300ms以上）
+// ドメイン別スロットル付き fetch（同ドメイン最大3並列・開始間隔180ms）
+// ドメインごとに制御するので、別ドメイン同士のリクエストは並列に進む
 // ---------------------------------------------------------------------------
-let lastReqAt = 0;
-let activeReq = 0;
-const waiters = [];
-function acquireSlot() {
-return new Promise((resolve) => {
-const tryGo = () => {
-if (activeReq < 3) { activeReq++; resolve();}
-else waiters.push(tryGo);
-};
-tryGo();
-});
+const DOMAIN_MAX_CONCURRENT = 3;
+const DOMAIN_MIN_INTERVAL_MS = 180;
+const domainGates = new Map();
+function gateFor(host) {
+  if (!domainGates.has(host)) {
+    domainGates.set(host, { active: 0, lastStart: 0, waiters: [], startChain: Promise.resolve() });
+  }
+  return domainGates.get(host);
 }
-function releaseSlot() {
-activeReq--;
-const next = waiters.shift();
-if (next) next();
+async function acquireSlot(host) {
+  const g = gateFor(host);
+  if (g.active >= DOMAIN_MAX_CONCURRENT) {
+    // 空きが出たら releaseSlot が起こす。そのまま枠を引き継ぐので active は変えない
+    await new Promise((resolve) => g.waiters.push(resolve));
+  } else {
+    g.active++;
+  }
+  // リクエスト開始時刻をドメイン内で直列化し、最小間隔を空ける
+  const turn = g.startChain.then(async () => {
+    const wait = Math.max(0, g.lastStart + DOMAIN_MIN_INTERVAL_MS - Date.now());
+    if (wait) await sleep(wait);
+    g.lastStart = Date.now();
+  });
+  g.startChain = turn.catch(() => {});
+  await turn;
 }
-async function fetchText(url, { timeoutMs = 15000} = {}) {
-await acquireSlot();
-try {
-const wait = Math.max(0, lastReqAt + 300 - Date.now());
-if (wait) await sleep(wait);
-lastReqAt = Date.now();
-const res = await fetch(url, {
-headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'ja,en;q=0.7'},
-signal: AbortSignal.timeout(timeoutMs),
-redirect: 'follow',
-});
-if (!res.ok) throw new Error(`HTTP ${res.status}`);
-return res.text();
-} finally {
-releaseSlot();
+function releaseSlot(host) {
+  const g = gateFor(host);
+  const next = g.waiters.shift();
+  if (next) next(); // 待機中の取得に枠を引き継ぐ（active は減らさない）
+  else g.active--;
 }
+async function fetchText(url, { timeoutMs = 15000 } = {}) {
+  const host = new URL(url).hostname;
+  await acquireSlot(host);
+  try {
+    const res = await fetch(url, {
+      headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'ja,en;q=0.7' },
+      signal: AbortSignal.timeout(timeoutMs),
+      redirect: 'follow',
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.text();
+  } finally {
+    releaseSlot(host);
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -191,8 +225,44 @@ const VENUE_PREFECTURE = {
 '楽天モバイルパーク宮城': '宮城県', '広島グリーンアリーナ': '広島県',
 'ZOZOマリンスタジアム': '千葉県', 'ベルーナドーム': '埼玉県',
 '明治神宮野球場': '東京都', 'ポートメッセなごや': '愛知県',
+'O-EAST': '東京都', 'O-WEST': '東京都', 'Pangea': '大阪府', 'ANIMA': '大阪府',
 };
 const VENUE_NAMES = Object.keys(VENUE_PREFECTURE).sort((a, b) => b.length - a.length);
+
+/** 都市名 → 都道府県（会場文字列が「高松DIME/他」のような複数会場表記で
+ *  todofuken_name が空の場合のフォールバック用） */
+const CITY_PREFECTURE = {
+'高松': '香川県', '広島': '広島県', '札幌': '北海道', '仙台': '宮城県',
+'名古屋': '愛知県', '大阪': '大阪府', '神戸': '兵庫県', '京都': '京都府',
+'福岡': '福岡県', '金沢': '石川県', '新潟': '新潟県', '静岡': '静岡県',
+'岡山': '岡山県', '熊本': '熊本県', '鹿児島': '鹿児島県', '那覇': '沖縄県',
+'沖縄': '沖縄県', '松山': '愛媛県', '徳島': '徳島県', '高知': '高知県',
+'佐賀': '佐賀県', '長崎': '長崎県', '大分': '大分県', '宮崎': '宮崎県',
+'盛岡': '岩手県', '秋田': '秋田県', '山形': '山形県', '郡山': '福島県',
+'福島': '福島県', '水戸': '茨城県', '宇都宮': '栃木県', '前橋': '群馬県',
+'甲府': '山梨県', '長野': '長野県', '富山': '富山県', '福井': '福井県',
+'岐阜': '岐阜県', '津': '三重県', '大津': '滋賀県', '奈良': '奈良県',
+'和歌山': '和歌山県', '鳥取': '鳥取県', '松江': '島根県', '山口': '山口県',
+'横浜': '神奈川県', '川崎': '神奈川県', '千葉': '千葉県', 'さいたま': '埼玉県',
+};
+
+/** 会場文字列から都道府県を推定する。複数会場表記は先頭の会場だけを見る。
+ *  (a) 先頭会場トークンを切り出し (b) 会場辞書で部分一致照合
+ *  (c) 都市名→都道府県の対応表で照合（先頭一致を優先し、1文字都市は先頭一致のみ） */
+function resolvePrefectureFromVenue(venue) {
+  if (!venue) return '';
+  const first = String(venue).split(/[／\/]/)[0].replace(/他.*$/, '').trim();
+  for (const name of VENUE_NAMES) {
+    if (first.includes(name)) return VENUE_PREFECTURE[name];
+  }
+  for (const [city, pref] of Object.entries(CITY_PREFECTURE)) {
+    if (first.startsWith(city)) return pref;
+  }
+  for (const [city, pref] of Object.entries(CITY_PREFECTURE)) {
+    if (city.length >= 2 && first.includes(city)) return pref;
+  }
+  return '';
+}
 
 const VENUE_RE =
 /([^\s、。・「」『』（）()【】]{2,40}?(?:ホール|アリーナ|ドーム|スタジアム|会館|劇場|メッセ|パーク|ガーデン|プラザ|センター|ライブハウス|野外音楽堂|公会堂|体育館|文化会館|PIT|LIQUIDROOM|CLUB\s*QUATTRO|Zepp\s*[A-Za-z]+))(?![ぁ-んァ-ヶーa-zA-Z0-9])/g;
@@ -232,19 +302,17 @@ const v = extractVenueMentions(text)[0];
 return v? v.venue: '';
 }
 
-/** 対象アーティスト名がテキストに含まれるものを返す */
-function matchArtists(text, targetArtists) {
-const normText = normalize(text);
-return targetArtists.filter((a) => normText.includes(normalize(a)));
-}
-
 /**
 * テキスト（記事本文など）から「日付×会場」ペアを展開してイベント化する。
 * 日付ごとに、その日付の直後〜次の日付までの範囲にある会場を対応付ける。
 * 会場が1つしか無い場合は全日程にその会場を適用する。
 */
-function extractEventsFromText({ title, text, artistNames, ticketUrl, idPrefix, refYear, dictVenuesOnly = false, fullDatesOnly = false, compactPairing = false }) {
+function extractEventsFromText({ title, text, artistNames, ticketUrl, idPrefix, refYear, dictVenuesOnly = false, fullDatesOnly = false, compactPairing = false, notBeforeYmd = null }) {
 let dates = extractDateMentions(text, refYear).filter((d) => d.ymd >= todayJst());
+if (notBeforeYmd) {
+// 記事の公開日より前の日付は採用しない（過去公演の言及を拾わないためのガード）
+dates = dates.filter((d) => d.ymd >= notBeforeYmd);
+}
 if (fullDatesOnly) {
 dates = dates.filter((d) => /\d{4}[年\/-]/.test(text.slice(Math.max(0, d.index - 6), d.index + 4)));
 }
@@ -286,7 +354,7 @@ return events;
 // ---------------------------------------------------------------------------
 // 出演者リスト表記の抽出（「A、B、CらN組」「A、B、Cに決定」等）
 // ---------------------------------------------------------------------------
-const NAME_REJECT_RE = /開催|発表|決定|追加|公演|日程|会場|チケット|主催|公式|特設|サイト|ツアー|フェス|ライブ|対バン|ワンマン|アリーナ|ホール|スタジアム|ドーム|イベント|プロジェクト|オーディション|優勝|獲得|決定権|第\d+弾/;
+const NAME_REJECT_RE = /開催|発表|決定|追加|公演|日程|会場|チケット|主催|公式|特設|サイト|ツアー|フェス|ライブ|対バン|ワンマン|アリーナ|ホール|スタジアム|ドーム|イベント|プロジェクト|オーディション|優勝|獲得|決定権|第\d+弾|主題歌|ドラマ|放送|配信スタート/;
 function cleanNameToken(raw) {
   let t = String(raw ?? '').trim();
 t = t.replace(/^\d{4}[.\/]\d{1,2}[.\/]\d{1,2}\s*/, '');
@@ -334,7 +402,12 @@ function extractLineupNames(text) {
 // ---------------------------------------------------------------------------
 // ソースA: Festival Life
 // ---------------------------------------------------------------------------
-async function fetchFestivalLife(targetArtists, stats) {
+// 詳細ページの再取得スキップ: 既存JSONに artistNames 入りで存在するイベントは、
+// 開催日が直近2週間以内でない限り詳細ページを取り直さず、キャッシュした
+// artistNames（と都道府県）を引き継ぐ。直近分は出演者情報が更新されやすいため再取得する
+const FL_DETAIL_CACHE_FRESH_DAYS = 14;
+
+async function fetchFestivalLife(stats, flCache) {
   const events = [];
   const MAX_PAGES = 3;
   const cardsAll = [];
@@ -363,7 +436,10 @@ async function fetchFestivalLife(targetArtists, stats) {
       });
     });
   }
-  // 詳細ページを並列取得（同時最大3・間隔300msは fetchText 側で制御）
+  // 詳細ページはドメイン別スロットル（最大3並列・間隔180ms）の範囲で並列取得する
+  let detailFetched = 0;
+  let detailSkipped = 0;
+  const freshLimit = addDaysYmd(todayJst(), FL_DETAIL_CACHE_FRESH_DAYS);
   const detailed = await Promise.all(cardsAll.map(async (card) => {
     const { title, detailUrl, placeText, scheduleText } = card;
     if (!title || !scheduleText) return null;
@@ -379,8 +455,18 @@ async function fetchFestivalLife(targetArtists, stats) {
       venue = placeParts.slice(1).join(' ');
     }
 
+    const slug = detailUrl.split('/').filter(Boolean).pop() ?? slugify(title);
+    const externalEventId = `fl_${slug}_${date.replaceAll('-', '')}`;
+
     let artistNames = [];
-    if (detailUrl) {
+    const cached = flCache.get(externalEventId);
+    if (cached && date > freshLimit) {
+      // キャッシュで賄えるイベントは詳細ページを再取得しない（データを落とさない）
+      artistNames = [...cached.artistNames];
+      if (cached.prefecture) prefecture = cached.prefecture;
+      detailSkipped++;
+    } else if (detailUrl) {
+      detailFetched++;
       try {
         const dHtml = await fetchText(detailUrl);
         const $d = cheerio.load(dHtml);
@@ -409,19 +495,13 @@ async function fetchFestivalLife(targetArtists, stats) {
         });
         if (keptItems.length) {
           const keptText = keptItems.map((i) => i.text).join(' ');
-          artistNames = [
-            ...new Set([
-              ...matchArtists(keptText, targetArtists),
-              ...extractLineupNames(keptText),
-            ]),
-          ].slice(0, 50);
+          artistNames = extractLineupNames(keptText).slice(0, 50);
           const addrPref = extractPrefectureFromAddress($content.text());
           if (addrPref) prefecture = addrPref;
         } else {
-          // ニュース欄が無いページは従来方式（本文の対象アーティスト照合）にフォールバック
-          const bodyText = $d('body').text();
-          artistNames = matchArtists(bodyText, targetArtists);
-          const addrPref = extractPrefectureFromAddress(bodyText);
+          // ニュース欄が無いページは本文からの出演者列挙抽出にフォールバック
+          artistNames = extractLineupNames($content.text()).slice(0, 50);
+          const addrPref = extractPrefectureFromAddress($d('body').text());
           if (addrPref) prefecture = addrPref;
         }
       } catch (e) {
@@ -429,9 +509,8 @@ async function fetchFestivalLife(targetArtists, stats) {
       }
     }
 
-    const slug = detailUrl.split('/').filter(Boolean).pop() ?? slugify(title);
     return {
-      externalEventId: `fl_${slug}_${date.replaceAll('-', '')}`,
+      externalEventId,
       title,
       artistNames,
       date,
@@ -443,188 +522,229 @@ async function fetchFestivalLife(targetArtists, stats) {
   for (const ev of detailed) if (ev) events.push(ev);
   stats.A.count = events.length;
   stats.A.withArtists = events.filter((e) => e.artistNames.length > 0).length;
+  stats.A.detailFetched = detailFetched;
+  stats.A.detailSkipped = detailSkipped;
+  log(`A Festival Life: detail pages fetched=${detailFetched} skipped(cache)=${detailSkipped}`);
   return events;
 }
 
 // ---------------------------------------------------------------------------
-// ソースG: Google ニュース検索RSS
+// ユーティリティ（イープラス埋め込みJSONのデコード／日付セグメント抽出）
+// ※ 旧ソースE「アーティスト別キーワード検索」は 2026-12-08 の最終整理で廃止した
 // ---------------------------------------------------------------------------
-function googleNewsUrl(query) {
-  return `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=ja&gl=JP&ceid=JP:ja`;
+function decodeHtmlEntities(s) {
+  return String(s ?? '')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&yen;/g, '¥')
+    .replace(/&amp;/g, '&');
 }
 
-function parseRssItems(xml) {
-  const $ = cheerio.load(xml, { xml: true });
-  const items = [];
-  $('item').each((_, el) => {
-    const $el = $(el);
-    items.push({
-      title: $el.find('title').first().text().trim(),
-      link: $el.find('link').first().text().trim(),
-      pubDate: $el.find('pubDate').first().text().trim(),
-      description: $el.find('description').first().text().replace(/<[^>]+>/g, ' ').trim(),
-      source: $el.find('source').first().text().trim(),
-    });
-  });
-  return items;
+/** 出演者テキストに日付マーカー（■12/12、12月19日 等）が複数ある場合は
+ *  対象日のセクションだけを切り出す（別日の出演者を誤登録しないため）。
+ *  マーカーが無ければ全文をそのまま返す */
+function extractDaySegment(text, ymd) {
+  const mo = +ymd.slice(5, 7);
+  const d = +ymd.slice(8, 10);
+  const markerRe = /(\d{1,2})[/月](\d{1,2})日?/g;
+  const marks = [];
+  let m;
+  while ((m = markerRe.exec(text))) marks.push({ mo: +m[1], d: +m[2], index: m.index });
+  if (marks.length < 2) return { scoped: false, text };
+  const idx = marks.findIndex((x) => x.mo === mo && x.d === d);
+  if (idx < 0) return { scoped: true, text: '' };
+  const end = idx + 1 < marks.length ? marks[idx + 1].index : text.length;
+  return { scoped: true, text: text.slice(marks[idx].index, end) };
 }
 
-/** Googleニュースの記事URLを batchexecute で実URLに解決する（ベストエフォート） */
-async function decodeGoogleNewsUrl(gnLink) {
-  const idm = gnLink.match(/articles\/([^?]+)/);
-  if (!idm) return null;
-  const id = idm[1];
-  const pageHtml = await fetchText(`https://news.google.com/rss/articles/${id}?oc=5&hl=en-US&gl=US&ceid=US:en`, { timeoutMs: 15000 });
-  const ts = pageHtml.match(/data-n-a-ts="([^"]+)"/)?.[1];
-  const sg = pageHtml.match(/data-n-a-sg="([^"]+)"/)?.[1];
-  if (!ts || !sg) return null;
-  const payload = ['garturlreq', [
-    ['en-US', 'US', ['FINANCE_TOP_INDICES', 'WEB_TEST_1_0_0'], null, null, 1, 1, 'US:en', null, 180, null, null, null, null, null, 0, null, null, [1608992183, 723341000]],
-    'en-US', 'US', 1, [1, 1, 1], 1, 1, null, 0, 0, null, 0, id, ts, sg,
-  ]];
-  const inner = JSON.stringify(['Fbv4je', JSON.stringify(payload), null, 'generic']);
-  const body = new URLSearchParams({ 'f.req': JSON.stringify([[inner]]) });
-  await acquireSlot();
-  let text;
-  try {
-    const wait = Math.max(0, lastReqAt + 300 - Date.now());
-    if (wait) await sleep(wait);
-    lastReqAt = Date.now();
-    const res = await fetch('https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je', {
-      method: 'POST',
-      headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body,
-      signal: AbortSignal.timeout(15000),
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    text = await res.text();
-  } finally {
-    releaseSlot();
-  }
-  const urls = text.match(/https?:\/\/[^\s"\\]+/g)?.filter((u) => !u.includes('google.') && !u.includes('gstatic')) ?? [];
-  return urls[0] ?? null;
+// ---------------------------------------------------------------------------
+// ソースG: イープラス 一般公演一覧（主軸・無限定の網羅収集）
+// ---------------------------------------------------------------------------
+// sf/search はキーワード無しでも埋め込みJSONを返す。p_genre_filter=100
+// （ライブ・コンサート親ジャンル）+ koenKind=1（公演のみ。配信 Streaming+
+// レコードを除外できる）を付けると、実会場の単日公演が日付昇順で並ぶ
+// （実測: 対象 10,526 件）。HTML検索にはページ/オフセット指定が無く、
+// 1回の検索で取れるのは先頭20件だけのため、koen_from_filter を進めながら
+// 日付順にサンプリングする:
+// - 実行日から30日以内: 日次で密に進める（混雑日は先頭20件まで）
+// - 31〜90日: 7日ストライド / 91日以降: 14日ストライド
+// 取り込み上限と対象期間（約6ヶ月）で総量を制御する。他ソース（A/R）の
+// 件数はこの上限とは別枠で、既存イベントが上限で押し出されることは無い。
+const EPLUS_GENERAL_MAX_EVENTS = 480; // 一般一覧からの取り込み上限（件）
+const EPLUS_GENERAL_MAX_PAGES = 90; // 検索ページ数の上限
+const EPLUS_GENERAL_WINDOW_DAYS = 183; // 実行日から約6ヶ月先まで
+const EPLUS_GENERAL_DENSE_BUDGET = 260; // 近日（密）フェーズの取り込み上限。
+// 12月のような繁忙期は密フェーズだけで上限を使い切り遠日が取れなくなるため、
+// 予算を使い切ったら残りをストライド（遠日サンプリング）に回す
+
+/** ライブ公演ではない定番ノイズ（イープラス genre=100 にはアイドル等の
+ *  ファンイベントも混ざる）。一般一覧ソースでのみタイトルで除外する */
+const NON_CONCERT_TITLE_RE = /撮影会|握手会|特典会|サイン会|お渡し会|上映会|舞台挨拶|ファンミーティング/;
+
+/** 出演者テキスト（一般公演用）から出演者名を抽出する。
+ *  日別ラインナップ表記は対象日のセクションだけを使い、【…】見出しや
+ *  (O.A.) / Guest: 等の注記は取り除く。長文は列挙パターン抽出に切り替える */
+function parsePerformerNames(shutuRaw, ymd) {
+if (!shutuRaw) return [];
+const { text } = extractDaySegment(shutuRaw, ymd);
+if (!text) return [];
+if (text.length > 1500) return extractLineupNames(text);
+const cleaned = text
+.replace(/【[^】]*】/g, ' ')
+.replace(/[（(]\s*O\.A\.\s*[）)]/gi, ' ')
+.replace(/出演者は[^。\n]*[。\n]?/g, ' ');
+const names = [];
+for (const tok of cleaned.split(/[\n、,，／\/・･＆&]+/)) {
+const t = tok.trim().replace(/^(?:Guest|GUEST|ゲスト|出演者?)\s*[:：]\s*/, '').trim();
+if (/ください|ご確認|http|オフィシャル|変更となる場合/.test(t)) continue;
+// 役割略語だけのトークン（vo/cho/ba/gt/dr/key）や閉じていない括弧を含む断片は落とす
+if (/^(?:vo|cho|ba|gt|dr|key)[.．]?$/i.test(t)) continue;
+if (/[（(]/.test(t) && !/[）)]/.test(t)) continue;
+const name = cleanNameToken(t);
+if (/^(?:vo|cho|ba|gt|dr|key)$/i.test(name)) continue;
+if (name && !names.includes(name)) names.push(name);
+}
+return names.slice(0, 30);
 }
 
-const GN_TOUR_KEYWORDS = /全国ツアー|ワンマン|対バン|アリーナツアー|来日公演|Zeppツアー|ホールツアー|ツアー|ライブ|公演|フェス/;
-const GN_ANNOUNCE_KEYWORDS = /開催決定|開催が決定|開催を発表|出演決定|日程|追加発表|決定/;
+/** イープラス一般一覧の公演レコード1件をイベントに変換する（対象外なら null） */
+function eplusGeneralRecordToEvent(rec, windowEnd) {
+const venue = rec.kanren_venue?.venue_name?.trim();
+if (!venue || venue === 'Streaming+') return null; // 会場の無い公演（配信のみ等）は対象外
+const dm = String(rec.koenbi_term ?? '').match(/^(\d{4})(\d{2})(\d{2})/);
+if (!dm) return null;
+const date = toYmd(+dm[1], +dm[2], +dm[3]); // 期間公演は初日を採用（単日レコードとマージされる）
+if (!date || date < todayJst() || date > windowEnd) return null;
 
-async function fetchGoogleNews(targetArtists, stats) {
-  const queries = [
-    { q: 'site:natalie.mu/music ("全国ツアー" OR "ワンマン" OR "対バン" OR "アリーナツアー" OR "来日公演")', hint: null },
-    { q: '("全国ツアー" OR "Zeppツアー" OR "ホールツアー") ("開催決定" OR "日程")', hint: null },
-    ...targetArtists.map((a) => ({ q: `"${a}" ("ツアー" OR "ワンマン" OR "ライブ" OR "出演")`, hint: a })),
-  ];
-  const byTitle = new Map();
-  for (const { q, hint } of queries) {
-    try {
-      const xml = await fetchText(googleNewsUrl(q));
-      const items = parseRssItems(xml);
-      log(`G query (${q.slice(0, 40)}...): ${items.length} items`);
-      for (const it of items) {
-        const key = normalize(it.title);
-        if (!key) continue;
-        if (!byTitle.has(key)) byTitle.set(key, { ...it, hintArtists: hint ? [hint] : [] });
-        else if (hint) byTitle.get(key).hintArtists.push(hint);
-      }
-    } catch (e) {
-      log(`G query failed (${q.slice(0, 40)}...): ${e.message}`);
-      stats.G.errors = (stats.G.errors ?? 0) + 1;
-    }
-  }
-  const candidates = [...byTitle.values()]
-    .filter((it) => GN_TOUR_KEYWORDS.test(it.title))
-    .sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime())
-    .slice(0, 40);
-  log(`G candidates: ${candidates.length} (unique articles ${byTitle.size})`);
-  stats.G.candidates = candidates.length;
+const kogyoName = rec.kanren_kogyo_sub?.kogyo_name_1?.trim() ?? '';
+const kogyoName2 = rec.kanren_kogyo_sub?.kogyo_name_2?.trim() ?? '';
+const tourName = rec.kanren_tour?.tour_name?.trim() ?? '';
+const title = tourName || kogyoName;
+if (title && NON_CONCERT_TITLE_RE.test(title)) return null;
 
+const shutuRaw = (rec.kanren_uketsuke_koen_list ?? [])
+.map((u) => decodeHtmlEntities(u.shutsuensha ?? ''))
+.filter(Boolean)
+.join('\n');
+const artistNames = parsePerformerNames(shutuRaw, date);
+// 出演者欄が空なら、興行名が「空白なしの短い名前」の場合に限りアーティスト名として使う
+// （ワンマン公演では興行名＝アーティスト名のことが多い。スペースを含むものは
+// イベント名・フェス名の可能性が高いので使わない）
+if (artistNames.length === 0 && kogyoName && !/\s/.test(kogyoName)) {
+const n = cleanNameToken(kogyoName);
+if (n) artistNames.push(n);
+}
+
+const slug = String(rec.koen_detail_url_pc ?? '').split('/').filter(Boolean).pop() ?? slugify(title || venue);
+return {
+externalEventId: `ep_${slug.replace(/[^A-Za-z0-9-]+/g, '-')}`,
+title: title || artistNames[0] || venue,
+artistNames: [...new Set(artistNames)].slice(0, 30),
+date,
+venue,
+prefecture: rec.kanren_venue?.todofuken_name || resolvePrefectureFromVenue(venue),
+ticketUrl: `https://eplus.jp${rec.koen_detail_url_pc}`,
+};
+}
+
+async function fetchEplusGeneral(stats) {
   const events = [];
-  const refYear = new Date().getFullYear();
-  let decodeTried = 0;
-  let decodeOk = 0;
-  for (const it of candidates) {
-    const cleanTitle = it.source && it.title.endsWith(` - ${it.source}`) ? it.title.slice(0, -(it.source.length + 3)) : it.title;
-    const artists = [...new Set([...(it.hintArtists ?? []), ...matchArtists(`${it.title} ${it.description}`, targetArtists)])];
-    // 1) タイトル (+description) からの抽出
-    let found = extractEventsFromText({
-      title: cleanTitle, text: `${it.title} ${it.description}`, artistNames: artists,
-      ticketUrl: it.link, idPrefix: 'gn', refYear,
-    });
-    // 2) 取れなければ上位10件まで元記事の解決＋本文抽出を試みる
-    if (found.length === 0 && decodeTried < 10 && GN_ANNOUNCE_KEYWORDS.test(it.title)) {
-      decodeTried++;
-      try {
-        const realUrl = await decodeGoogleNewsUrl(it.link);
-        if (realUrl) {
-          decodeOk++;
-          const html = await fetchText(realUrl, { timeoutMs: 15000 });
-          const $ = cheerio.load(html);
-          $('script, style, nav, header, footer').remove();
-          const bodyText = $('body').text().replace(/\s+/g, ' ').slice(0, 30000);
-          const bodyArtists = [...new Set([...artists, ...matchArtists(bodyText, targetArtists), ...extractLineupNames(bodyText)])].slice(0, 50);
-          found = extractEventsFromText({
-            title: cleanTitle, text: bodyText, artistNames: bodyArtists,
-            ticketUrl: realUrl, idPrefix: 'gn', refYear,
-          });
-        }
-      } catch (e) {
-        log(`G decode/article failed (${cleanTitle.slice(0, 40)}): ${e.message}`);
-      }
+  const seenUrls = new Set();
+  const today = todayJst();
+  const windowEnd = addDaysYmd(today, EPLUS_GENERAL_WINDOW_DAYS);
+  const denseUntil = addDaysYmd(today, 30);
+  const midUntil = addDaysYmd(today, 90);
+  let pages = 0;
+
+  // 1ページ分（開始日 fromYmd 以降の先頭20件）を取得してイベント化する。
+  // 失敗時は null、レコード0件なら空の結果を返す
+  async function fetchPage(fromYmd) {
+    const url = 'https://eplus.jp/sf/search?p_genre_filter=100&koenKind=1'
+      + `&koen_from_filter=${ymdCompact(fromYmd)}`;
+    let html;
+    try {
+      html = await fetchText(url, { timeoutMs: 20000 });
+    } catch (e) {
+      log(`G eplus-general (from=${fromYmd}): FETCH FAILED (${e.message})`);
+      stats.G.error = e.message;
+      return null;
     }
-    events.push(...found);
+    const jm = html.match(/<script id="json"[^>]*>([\s\S]*?)<\/script>/);
+    if (!jm) { log('G eplus-general: embedded JSON not found'); return null; }
+    let data;
+    try {
+      data = JSON.parse(jm[1].trim()).data;
+    } catch { log('G eplus-general: embedded JSON parse failed'); return null; }
+    pages++;
+    if (pages === 1) stats.G.soKensu = data?.so_kensu ?? 0;
+    const records = data?.record_list ?? [];
+    stats.G.scanned = (stats.G.scanned ?? 0) + records.length;
+    if (records.length === 0) return { records, starts: [], newEvents: 0 };
+    const starts = records
+      .map((r) => {
+        const m = String(r.koenbi_term ?? '').match(/^(\d{4})(\d{2})(\d{2})/);
+        return m ? toYmd(+m[1], +m[2], +m[3]) : null;
+      })
+      .filter(Boolean)
+      .sort();
+    if (starts.length === 0) return { records, starts, newEvents: 0 };
+    let newEvents = 0;
+    for (const rec of records) {
+      if (events.length >= EPLUS_GENERAL_MAX_EVENTS) break;
+      const detailPath = rec.koen_detail_url_pc ?? '';
+      if (!detailPath || seenUrls.has(detailPath)) continue;
+      seenUrls.add(detailPath);
+      const ev = eplusGeneralRecordToEvent(rec, windowEnd);
+      if (ev) { events.push(ev); newEvents++; }
+    }
+    log(`G eplus-general page${pages} (from=${fromYmd}): records=${records.length} range=${starts[0]}..${starts[starts.length - 1]} newEvents=${newEvents} total=${events.length}/${EPLUS_GENERAL_MAX_EVENTS}`);
+    return { records, starts, newEvents };
   }
-  stats.G.decodeTried = decodeTried;
-  stats.G.decodeOk = decodeOk;
+
+  // フェーズ1（近日・密）: 次ページの開始日が前ページの結果に依存するため逐次進める
+  let fromYmd = today;
+  while (pages < EPLUS_GENERAL_MAX_PAGES && events.length < EPLUS_GENERAL_MAX_EVENTS) {
+    if (fromYmd >= denseUntil) break;
+    if (events.length >= EPLUS_GENERAL_DENSE_BUDGET) {
+      log(`G eplus-general: dense budget (${EPLUS_GENERAL_DENSE_BUDGET}) reached, switching to stride sampling from ${denseUntil}`);
+      break;
+    }
+    const r = await fetchPage(fromYmd);
+    if (!r || r.records.length === 0 || r.starts.length === 0) break;
+    const maxStart = r.starts[r.starts.length - 1];
+    if (r.starts[0] > windowEnd) {
+      log(`G eplus-general: reached window end (${r.starts[0]} > ${windowEnd})`);
+      break;
+    }
+    // 次の開始日: 混雑日は先頭20件で埋まるため最終公演日から再開し、同日だけなら翌日へ
+    const allSameDay = r.starts.every((s) => s === maxStart);
+    let nextYmd = allSameDay && r.records.length >= 20 ? addDaysYmd(maxStart, 1) : maxStart;
+    if (nextYmd <= fromYmd) nextYmd = addDaysYmd(fromYmd, 1);
+    fromYmd = nextYmd;
+  }
+
+  // フェーズ2（遠日・ストライド）: 開始日は 7日/14日ストライドで先に決まるため並列取得する
+  // （ドメイン別スロットルで eplus.jp は最大3並列・間隔180ms に収まる）
+  if (events.length < EPLUS_GENERAL_MAX_EVENTS && pages < EPLUS_GENERAL_MAX_PAGES) {
+    const strideStarts = [];
+    let d = denseUntil;
+    while (d <= windowEnd && pages + strideStarts.length < EPLUS_GENERAL_MAX_PAGES) {
+      strideStarts.push(d);
+      d = addDaysYmd(d, d < midUntil ? 7 : 14);
+    }
+    await Promise.all(strideStarts.map((s) => fetchPage(s)));
+  }
+
+  stats.G.pages = pages;
   stats.G.count = events.length;
-  log(`G google-news: ${events.length} events (decode tried=${decodeTried} ok=${decodeOk})`);
+  stats.G.withArtists = events.filter((e) => e.artistNames.length > 0).length;
+  log(`G eplus-general: ${events.length} events (pages=${pages}, scanned=${stats.G.scanned ?? 0}, so_kensu=${stats.G.soKensu ?? '?'}, window=${today}..${windowEnd})`);
   return events;
 }
 
-// ---------------------------------------------------------------------------
-// ソースB: 音楽ニュース RSS 直接（ナタリー / Skream!）
-// ---------------------------------------------------------------------------
-const RSS_SOURCES = [
-{ name: 'natalie', url: 'https://natalie.mu/music/feed/news'},
-// Skream! は公式RSSが確認できない（/rss.xml, /feed 等は 404）。将来用に候補として残す
-{ name: 'skream', url: 'https://skream.jp/rss.xml'},
-];
-
-async function fetchRssSource(source, targetArtists, stats) {
-const events = [];
-let xml;
-try {
-xml = await fetchText(source.url);
-} catch (e) {
-// ナタリーは AWS WAF の Human Verification で自動取得が 405 になることがある（実測あり）
-log(`B ${source.name}: FETCH FAILED (${e.message}) ${source.url}`);
-stats.B[source.name] = `failed: ${e.message}`;
-return events;
-}
-if (!/^\s*<\?xml|^\s*<rss|^\s*<feed/.test(xml)) {
-log(`B ${source.name}: response is not RSS/XML (先頭: ${xml.slice(0, 60).replace(/\s+/g, ' ')})`);
-stats.B[source.name] = 'failed: not xml';
-return events;
-}
-const items = parseRssItems(xml);
-log(`B ${source.name}: ${items.length} items`);
-let candidates = 0;
-for (const it of items) {
-const text = `${it.title} ${it.description}`;
-const artists = matchArtists(text, targetArtists);
-if (artists.length === 0) continue; // 対象アーティスト以外はノイズとして除外
-const refYear = it.pubDate? new Date(it.pubDate).getFullYear(): new Date().getFullYear();
-const found = extractEventsFromText({
-title: it.title, text, artistNames: artists,
-ticketUrl: it.link, idPrefix: `rss_${source.name}`, refYear: Number.isNaN(refYear)? new Date().getFullYear(): refYear,
-});
-candidates += found.length;
-events.push(...found);
-}
-log(`B ${source.name}: ${candidates} event candidates`);
-stats.B[source.name] = `ok: ${items.length} items, ${candidates} events`;
-stats.B.count = (stats.B.count?? 0) + candidates;
-return events;
-}
+// （旧ソースB「音楽ニュースRSS直接」は 2026-12-08 の最終整理で廃止。RSSは BARKS のみに統一）
 
 // ---------------------------------------------------------------------------
 // ソースR: 公開RSS補完（BARKS）
@@ -637,7 +757,28 @@ const COMPLEMENT_RSS = [
 { name: 'barks', url: 'https://www.barks.jp/feed/'},
 ];
 
-async function fetchComplementRss(source, targetArtists, stats) {
+/** ニュース記事タイトルが「公演発表」ではなくレポート/MV/リリース等の
+ *  ノイズ記事かどうか。過去公演の日付が本文に並ぶこれらの記事からは、
+ *  年補完で未来化した誤イベントが生まれるためタイトル段階で除外する。
+ *  ただし「リリースツアー開催決定」のような公演発表は落とさない */
+function isNoiseNewsTitle(title) {
+if (/ライブレポート|レポート|インタビュー/.test(title)) return true;
+if (/主題歌|ドラマ/.test(title) && !/ツアー|ワンマン|公演|ライブ|フェス|開催/.test(title)) return true;
+if (title.includes('MV') || title.includes('リリース')) {
+const isAnnouncement = /ツアー|ワンマン|対バン|公演|開催決定|開催を発表/.test(title);
+return !isAnnouncement;
+}
+return false;
+}
+
+/** RFC822 等の日付文字列を JST の YYYY-MM-DD に変換する */
+function toJstYmd(dateStr) {
+const dt = new Date(dateStr);
+if (Number.isNaN(dt.getTime())) return null;
+return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo' }).format(dt);
+}
+
+async function fetchComplementRss(source, stats) {
 const events = [];
 let xml;
 try {
@@ -665,23 +806,39 @@ bodyText: content.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
 });
 });
 log(`R ${source.name}: ${items.length} items`);
+let droppedByTitle = 0;
+let keptItems = 0;
 for (const it of items) {
+// レポート/MV/リリース等のノイズ記事はタイトルで除外（公演発表は残す）
+if (isNoiseNewsTitle(it.title)) {
+droppedByTitle++;
+log(`R ${source.name}: dropped by title filter: ${it.title.slice(0, 60)}`);
+continue;
+}
+keptItems++;
 const text = `${it.title} ${it.bodyText}`;
 if (!/開催|ツアー|ワンマン|公演|ライブ|フェス|対バン/.test(text)) continue;
-const artists = matchArtists(text, targetArtists);
+const artists = [];
 // タイトル冒頭「アーティスト名、…」形式なら主語アーティストも候補にする
 const lead = it.title.replace(/^【[^】]*】/, '').match(/^([^、，,]{2,30})[、，,]/)?.[1]?.trim();
 if (lead &&!/開催|発表|決定|公開|発売|リリース|＜|＞/.test(lead) &&!artists.includes(lead)) artists.push(lead);
+// artistNames は付加情報: 本文中の出演者列挙（「A、B、CらN組」等）も拾う
+// （登録はアーティストで絞り込まない。絞り込みはアプリ側の表示切替で行う）
+for (const n of extractLineupNames(text)) if (!artists.includes(n)) artists.push(n);
 const refYear = it.pubDate? new Date(it.pubDate).getFullYear(): new Date().getFullYear();
 const found = extractEventsFromText({
 title: it.title, text, artistNames: artists,
 ticketUrl: it.link, idPrefix: `rss_${source.name}`, refYear: Number.isNaN(refYear)? new Date().getFullYear(): refYear,
 compactPairing: true,
+// 記事の公開日より前の日付は採用しない（過去公演への言及を拾わないガード）
+notBeforeYmd: it.pubDate? toJstYmd(it.pubDate): null,
 });
 events.push(...found);
 }
-log(`R ${source.name}: ${events.length} events`);
-stats.R[source.name] = `ok: ${items.length} items, ${events.length} events`;
+log(`R ${source.name}: ${events.length} events (title filter: dropped=${droppedByTitle}, kept=${keptItems}/${items.length})`);
+stats.R.droppedByTitle = (stats.R.droppedByTitle?? 0) + droppedByTitle;
+stats.R.keptItems = (stats.R.keptItems?? 0) + keptItems;
+stats.R[source.name] = `ok: ${items.length} items (kept ${keptItems}), ${events.length} events`;
 stats.R.count = (stats.R.count?? 0) + events.length;
 return events;
 }
@@ -689,7 +846,20 @@ return events;
 // ---------------------------------------------------------------------------
 // マージ / クレンジング
 // ---------------------------------------------------------------------------
-function mergeEvents(existing, collected, manual) {
+/** artistNames からゴミトークンを落とす（旧JSONの残存ノイズ対策）。
+ *  主題歌/ドラマ系・役割略語のみ・閉じていない括弧を含む断片を除去する */
+function scrubArtistNames(names) {
+  return [...new Set((names ?? []).filter((n) => {
+    const t = String(n ?? '').trim();
+    if (!t) return false;
+    if (NAME_REJECT_RE.test(t)) return false;
+    if (/^(?:vo|cho|ba|gt|dr|key)$/i.test(t)) return false;
+    if (/[（(]/.test(t) && !/[）)]/.test(t)) return false;
+    return true;
+  }))];
+}
+
+function mergeEvents(existing, collected) {
 const map = new Map();
 const keyOf = (ev) => `${ev.date}__${normalize(ev.venue)}`;
 const add = (ev) => {
@@ -697,17 +867,18 @@ if (!ev ||!ev.date ||!ev.venue ||!ev.title) return;
 if (ev.date < todayJst()) return; // 過去は除外
 const key = keyOf(ev);
 const cur = map.get(key);
+const names = scrubArtistNames(ev.artistNames);
 if (!cur) {
-map.set(key, {...ev, artistNames: [...new Set(ev.artistNames?? [])]});
+map.set(key, {...ev, artistNames: names});
 } else {
-cur.artistNames = [...new Set([...(cur.artistNames?? []),...(ev.artistNames?? [])])];
+cur.artistNames = [...new Set([...(cur.artistNames?? []), ...names])];
 if (!cur.prefecture && ev.prefecture) cur.prefecture = ev.prefecture;
 if (!cur.ticketUrl && ev.ticketUrl) cur.ticketUrl = ev.ticketUrl;
 }
 };
-// 既存 → manual → 新規収集 の順。externalEventId の重複もキー統合で吸収する
+// 既存 → 新規収集 の順。externalEventId の重複もキー統合で吸収する
 const byId = new Map();
-for (const ev of [...existing,...manual,...collected]) {
+for (const ev of [...existing,...collected]) {
 if (ev?.externalEventId && byId.has(ev.externalEventId)) {
 const prev = byId.get(ev.externalEventId);
 byId.set(ev.externalEventId, {...prev,...ev, artistNames: [...new Set([...(prev.artistNames?? []),...(ev.artistNames?? [])])]});
@@ -720,68 +891,74 @@ return [...map.values()].sort((a, b) => a.date.localeCompare(b.date) || a.title.
 }
 
 async function main() {
-const startedAt = Date.now();
-const stats = { A: { count: 0, error: null}, G: { count: 0}, B: { count: 0}, R: { count: 0}};
-const artistsDoc = JSON.parse(await readFile(ARTISTS_PATH, 'utf8'));
-const targetArtists = artistsDoc.artists?? [];
-const manual = artistsDoc.manual?? [];
-log(`target artists: ${targetArtists.join(', ')} / manual: ${manual.length} / today(JST): ${todayJst()}`);
+  const startedAt = Date.now();
+  const stats = { A: { count: 0, error: null }, G: { count: 0 }, R: { count: 0 } };
+  log(`today(JST): ${todayJst()}`);
 
-let existing = [];
-if (existsSync(OUT_PATH)) {
-try {
-existing = (JSON.parse(await readFile(OUT_PATH, 'utf8'))).events?? [];
-} catch { log('existing public_events.json is broken; starting empty');}
-}
+  let existing = [];
+  if (existsSync(OUT_PATH)) {
+    try {
+      const rawExisting = (JSON.parse(await readFile(OUT_PATH, 'utf8'))).events ?? [];
+      // 既存ファイルに残っている可能性があるノイズ（都道府県が空・ノイズタイトル）を
+      // 落としてからマージする（旧ノイズの残存防止）
+      const droppedExisting = rawExisting.filter((ev) => !ev?.prefecture || isNoiseNewsTitle(ev?.title ?? ''));
+      if (droppedExisting.length) log(`sanitized existing JSON: dropped ${droppedExisting.length} stale/noise events`);
+      existing = rawExisting.filter((ev) => ev?.prefecture && !isNoiseNewsTitle(ev?.title ?? ''));
+    } catch { log('existing public_events.json is broken; starting empty'); }
+  }
 
-const collected = [];
-// ソースA: Festival Life
-try {
-collected.push(...(await fetchFestivalLife(targetArtists, stats)));
-} catch (e) {
-log(`A Festival Life: UNEXPECTED ERROR (${e.message}) — continuing`);
-stats.A.error = e.message;
-}
-// ソースG: Google ニュース
-try {
-collected.push(...(await fetchGoogleNews(targetArtists, stats)));
-} catch (e) {
-log(`G google-news: UNEXPECTED ERROR (${e.message}) — continuing`);
-stats.G.error = e.message;
-}
-// ソースB: ニュースRSS直接
-for (const src of RSS_SOURCES) {
-try {
-collected.push(...(await fetchRssSource(src, targetArtists, stats)));
-} catch (e) {
-log(`B ${src.name}: UNEXPECTED ERROR (${e.message}) — continuing`);
-stats.B[src.name] = `failed: ${e.message}`;
-}
-}
-// ソースR: 公開RSS補完
-for (const src of COMPLEMENT_RSS) {
-try {
-collected.push(...(await fetchComplementRss(src, targetArtists, stats)));
-} catch (e) {
-log(`R ${src.name}: UNEXPECTED ERROR (${e.message}) — continuing`);
-stats.R[src.name] = `failed: ${e.message}`;
-}
-}
-// ソースC: Bandsintown は app_id なしでは 403（実測）のため未実装
+  // Festival Life 詳細ページの再取得スキップ用キャッシュ（既存JSONから構築する）
+  const flCache = new Map();
+  for (const ev of existing) {
+    if (ev?.externalEventId?.startsWith('fl_') && (ev.artistNames ?? []).length > 0) {
+      flCache.set(ev.externalEventId, { artistNames: ev.artistNames, prefecture: ev.prefecture ?? '' });
+    }
+  }
+  log(`FL detail cache: ${flCache.size} events with artistNames`);
 
-const events = mergeEvents(existing, collected, manual);
-const out = { updatedAt: nowJstIso(), events};
-await mkdir(path.dirname(OUT_PATH), { recursive: true});
-await writeFile(OUT_PATH, JSON.stringify(out, null, 2) + '\n', 'utf8');
+  // ソースA/G/R は互いに独立（stats もキー別）のため Promise.all で並列実行する。
+  // collected への push 順は A → G → R に保つ
+  const collected = [];
+  const tAll = Date.now();
+  const [aEvents, gEvents, rEvents] = await Promise.all([
+    (async () => {
+      try { return await fetchFestivalLife(stats, flCache); }
+      catch (e) { log(`A Festival Life: UNEXPECTED ERROR (${e.message}) — continuing`); stats.A.error = e.message; return []; }
+    })(),
+    (async () => {
+      try { return await fetchEplusGeneral(stats); }
+      catch (e) { log(`G eplus-general: UNEXPECTED ERROR (${e.message}) — continuing`); stats.G.error = e.message; return []; }
+    })(),
+    (async () => {
+      const evs = [];
+      for (const src of COMPLEMENT_RSS) {
+        try { evs.push(...(await fetchComplementRss(src, stats))); }
+        catch (e) { log(`R ${src.name}: UNEXPECTED ERROR (${e.message}) — continuing`); stats.R[src.name] = `failed: ${e.message}`; }
+      }
+      return evs;
+    })(),
+  ]);
+  collected.push(...aEvents, ...gEvents, ...rEvents);
+  log(`all sources elapsed ${((Date.now() - tAll) / 1000).toFixed(1)}s`);
 
-const withArtists = events.filter((e) => (e.artistNames?? []).length > 0).length;
-const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
-log(`DONE total=${events.length} withArtists=${withArtists} elapsed=${elapsed}s`);
-log(` A festival-life=${stats.A.count} (withArtists=${stats.A.withArtists?? 0})${stats.A.error? ` error=${stats.A.error}`: ''}`);
-log(` G google-news=${stats.G.count} (candidates=${stats.G.candidates?? 0}, decode ok/tried=${stats.G.decodeOk?? 0}/${stats.G.decodeTried?? 0})${stats.G.error? ` error=${stats.G.error}`: ''}`);
-log(` B rss-direct=${stats.B.count?? 0} ${JSON.stringify(stats.B)}`);
-log(` R rss-complement=${stats.R.count?? 0} ${JSON.stringify(stats.R)}`);
-log(`wrote ${OUT_PATH}`);
+  let events = mergeEvents(existing, collected);
+  // 最終ガード: 都道府県が空のイベントは書き出さない
+  const droppedNoPref = events.filter((e) => !e.prefecture);
+  if (droppedNoPref.length) {
+    log(`dropped ${droppedNoPref.length} events with empty prefecture: ${droppedNoPref.map((e) => `${e.date} ${e.venue}`).join(' / ')}`);
+    events = events.filter((e) => e.prefecture);
+  }
+  const out = { updatedAt: nowJstIso(), events };
+  await mkdir(path.dirname(OUT_PATH), { recursive: true });
+  await writeFile(OUT_PATH, JSON.stringify(out, null, 2) + '\n', 'utf8');
+
+  const withArtists = events.filter((e) => (e.artistNames ?? []).length > 0).length;
+  const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
+  log(`DONE total=${events.length} withArtists=${withArtists} elapsed=${elapsed}s`);
+  log(` A festival-life=${stats.A.count} (withArtists=${stats.A.withArtists ?? 0}, detailFetched=${stats.A.detailFetched ?? 0}, detailSkipped=${stats.A.detailSkipped ?? 0})${stats.A.error ? ` error=${stats.A.error}` : ''}`);
+  log(` G eplus-general=${stats.G.count} (withArtists=${stats.G.withArtists ?? 0}, pages=${stats.G.pages ?? 0}, scanned=${stats.G.scanned ?? 0}, so_kensu=${stats.G.soKensu ?? '?'})${stats.G.error ? ` error=${stats.G.error}` : ''}`);
+  log(` R rss-complement=${stats.R.count ?? 0} ${JSON.stringify(stats.R)}`);
+  log(`wrote ${OUT_PATH}`);
 }
 
 main().catch((e) => {
