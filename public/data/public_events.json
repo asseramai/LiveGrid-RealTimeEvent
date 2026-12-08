@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:56:57+09:00",
+  "updatedAt": "2026-12-08T20:50:29+09:00",
   "events": [
     {
       "externalEventId": "ep_4611690001-P0030001P021001",
@@ -3522,6 +3522,17 @@
       "ticketUrl": "https://festival-life.com/festival/magic_hour_2026"
     },
     {
+      "externalEventId": "rss_barks_tv-3rdseasonop_20261226",
+      "title": "ポルノグラフィティ、TVアニメ『シャングリラ・フロンティア』3rd Season OPテーマ担当決定",
+      "artistNames": [
+        "ポルノグラフィティ"
+      ],
+      "date": "2026-12-26",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109086"
+    },
+    {
       "externalEventId": "ep_4606820001-P0030001P021001",
       "title": "冬の日本海シリーズ 2026",
       "artistNames": [
@@ -3558,6 +3569,17 @@
       "venue": "恵比寿ガーデンホール",
       "prefecture": "東京都",
       "ticketUrl": "https://festival-life.com/festival/flows_2026"
+    },
+    {
+      "externalEventId": "rss_barks_tv-3rdseasonop_20261227",
+      "title": "ポルノグラフィティ、TVアニメ『シャングリラ・フロンティア』3rd Season OPテーマ担当決定",
+      "artistNames": [
+        "ポルノグラフィティ"
+      ],
+      "date": "2026-12-27",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109086"
     },
     {
       "externalEventId": "ep_0344660008-P0030029P021003",
@@ -3976,6 +3998,15 @@
       "ticketUrl": "https://festival-life.com/festival/thick_festival_2027"
     },
     {
+      "externalEventId": "fl_ssmc_fes_2027_20270110",
+      "title": "シンサカエマコッツサーキット2027～SSMC2027～",
+      "artistNames": [],
+      "date": "2027-01-10",
+      "venue": "DIAMOND HALLほか",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/ssmc_fes_2027"
+    },
+    {
       "externalEventId": "rss_barks_ii-6-os_20270110",
       "title": "聖飢魔II、次なる侵寇先は『ストリートファイター6』。“メカ本田”へ新曲「押忍 -Os- 」を書き下ろし",
       "artistNames": [
@@ -4145,6 +4176,17 @@
       "venue": "名古屋 COMTEC PORTBASE",
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/0044950001-P0030149P021001"
+    },
+    {
+      "externalEventId": "rss_barks_shank-thetourfinalstage-10feet-enth-dragonash_20270115",
+      "title": "SHANK、＜THE TOUR FINAL STAGE＞のゲストに10-FEET、ENTH、Dragon Ash",
+      "artistNames": [
+        "SHANK"
+      ],
+      "date": "2027-01-15",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109096"
     },
     {
       "externalEventId": "ep_0382430002-P0030474P021001",
@@ -4430,7 +4472,9 @@
     {
       "externalEventId": "fl_free_houdai_calling_2027-4_20270124",
       "title": "フリ放題コーリング 2027 東京",
-      "artistNames": [],
+      "artistNames": [
+        "SHANK"
+      ],
       "date": "2027-01-24",
       "venue": "Zepp Haneda",
       "prefecture": "東京都",
@@ -4490,6 +4534,17 @@
       "venue": "郡山hipshot Japan",
       "prefecture": "福島県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030375P021001"
+    },
+    {
+      "externalEventId": "rss_barks_2nd-ai_20270127",
+      "title": "石川晟也、2nd音楽ライブ＜イニミニレカピカ＞にAIのゲスト出演決定",
+      "artistNames": [
+        "石川晟也"
+      ],
+      "date": "2027-01-27",
+      "venue": "Zepp Namba",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109055"
     },
     {
       "externalEventId": "ep_4634400001-P0030021P021020",
@@ -4577,6 +4632,17 @@
       "venue": "LIVE ROXY SHIZUOKA",
       "prefecture": "静岡県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030376P021001"
+    },
+    {
+      "externalEventId": "rss_barks_shank-thetourfinalstage-10feet-enth-dragonash_20270130",
+      "title": "SHANK、＜THE TOUR FINAL STAGE＞のゲストに10-FEET、ENTH、Dragon Ash",
+      "artistNames": [
+        "SHANK"
+      ],
+      "date": "2027-01-30",
+      "venue": "なんばHatch",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109096"
     },
     {
       "externalEventId": "fl_under_flower_2027_20270130",
@@ -5045,6 +5111,17 @@
       "ticketUrl": "https://barks.jp/news/1108891"
     },
     {
+      "externalEventId": "rss_barks_shank-thetourfinalstage-10feet-enth-dragonash_20270217",
+      "title": "SHANK、＜THE TOUR FINAL STAGE＞のゲストに10-FEET、ENTH、Dragon Ash",
+      "artistNames": [
+        "SHANK"
+      ],
+      "date": "2027-02-17",
+      "venue": "時計台ホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109096"
+    },
+    {
       "externalEventId": "ep_4640370001-P0030001P021001",
       "title": "THE SUN ALSO RISES vol.432",
       "artistNames": [
@@ -5290,6 +5367,17 @@
       "venue": "鹿児島CAPARVOホール",
       "prefecture": "鹿児島県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030382P021001"
+    },
+    {
+      "externalEventId": "rss_barks_shank-thetourfinalstage-10feet-enth-dragonash_20270223",
+      "title": "SHANK、＜THE TOUR FINAL STAGE＞のゲストに10-FEET、ENTH、Dragon Ash",
+      "artistNames": [
+        "SHANK"
+      ],
+      "date": "2027-02-23",
+      "venue": "時計台ホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109096"
     },
     {
       "externalEventId": "ep_3685010001-P0030068P021001",
@@ -5980,6 +6068,24 @@
       "ticketUrl": "https://festival-life.com/festival/rumble_jag_2027"
     },
     {
+      "externalEventId": "fl_tenjin_ontaq_2027_20270313",
+      "title": "TENJIN ONTAQ 2027",
+      "artistNames": [],
+      "date": "2027-03-13",
+      "venue": "LIVEHOUSE CBほか",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://festival-life.com/festival/tenjin_ontaq_2027"
+    },
+    {
+      "externalEventId": "fl_eda_fes_2027_20270313",
+      "title": "エダフェス 2027",
+      "artistNames": [],
+      "date": "2027-03-13",
+      "venue": "CCO クリエイティブセンター大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/eda_fes_2027"
+    },
+    {
       "externalEventId": "ep_0382430002-P0030492P021001",
       "title": "HEY-SMITH",
       "artistNames": [
@@ -6051,6 +6157,24 @@
       "venue": "神戸ワールド記念ホール",
       "prefecture": "兵庫県",
       "ticketUrl": "https://festival-life.com/festival/mega_vegas_2027"
+    },
+    {
+      "externalEventId": "fl_sanuki_rock_colosseum_2027_20270320",
+      "title": "SANUKI ROCK COLOSSEUM 2027",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "festhalleほか",
+      "prefecture": "香川県",
+      "ticketUrl": "https://festival-life.com/festival/sanuki_rock_colosseum_2027"
+    },
+    {
+      "externalEventId": "fl_tsuta_rock_fes_2027_20270320",
+      "title": "ツタロックフェス2027",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "幕張メッセ国際展示場 1・2・3・4ホール",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://festival-life.com/festival/tsuta_rock_fes_2027"
     },
     {
       "externalEventId": "ep_4203630001-P0030003P021002",
@@ -6256,6 +6380,15 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0186410001-P0030089P021001"
     },
     {
+      "externalEventId": "fl_eightball_festival_2027_20270327",
+      "title": "EIGHT BALL FESTIVAL 2027 supported by GROP",
+      "artistNames": [],
+      "date": "2027-03-27",
+      "venue": "CONVEX岡山",
+      "prefecture": "岡山県",
+      "ticketUrl": "https://festival-life.com/festival/eightball_festival_2027"
+    },
+    {
       "externalEventId": "ep_0382430002-P0030494P021001",
       "title": "HEY-SMITH",
       "artistNames": [
@@ -6276,6 +6409,15 @@
       "venue": "クロスランドおやべ メインホール",
       "prefecture": "富山県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030387P021001"
+    },
+    {
+      "externalEventId": "fl_umeda_kaiwai_2027_20270327",
+      "title": "たとえばボクが踊ったらpresents「梅田界隈 THE CIRCUIT ’27」",
+      "artistNames": [],
+      "date": "2027-03-27",
+      "venue": "梅田 Zeelaほか",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/umeda_kaiwai_2027"
     },
     {
       "externalEventId": "fl_free_houdai_calling_2027-3_20270328",
@@ -6456,6 +6598,19 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0004490001-P0030396P021001"
     },
     {
+      "externalEventId": "fl_go_out_jamboree_2027_20270409",
+      "title": "GO OUT JAMBOREE 2027",
+      "artistNames": [
+        "HY",
+        "奇妙礼太郎",
+        "四星球"
+      ],
+      "date": "2027-04-09",
+      "venue": "ふもとっぱら",
+      "prefecture": "静岡県",
+      "ticketUrl": "https://festival-life.com/festival/go_out_jamboree_2027"
+    },
+    {
       "externalEventId": "fl_synchronicity_2027_20270410",
       "title": "SYNCHRONICITY’27",
       "artistNames": [
@@ -6624,6 +6779,17 @@
       "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
     },
     {
+      "externalEventId": "rss_barks_5-chair_20270515",
+      "title": "きゃりーぱみゅぱみゅ、約5年ぶりのニューアルバム『原宿のマザー』発売決定。明日新曲「Chair」を世界同時配信",
+      "artistNames": [
+        "きゃりーぱみゅぱみゅ"
+      ],
+      "date": "2027-05-15",
+      "venue": "北海道｜カナモトホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109175"
+    },
+    {
       "externalEventId": "ep_4573940001-P0030001P021001",
       "title": "JUN SKY WALKER(S) PRESENTS 電撃BEPPU",
       "artistNames": [
@@ -6633,6 +6799,39 @@
       "venue": "別府ビーコンプラザ コンベンションホール",
       "prefecture": "大分県",
       "ticketUrl": "https://eplus.jp/sf/detail/4573940001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_5-chair_20270530",
+      "title": "きゃりーぱみゅぱみゅ、約5年ぶりのニューアルバム『原宿のマザー』発売決定。明日新曲「Chair」を世界同時配信",
+      "artistNames": [
+        "きゃりーぱみゅぱみゅ"
+      ],
+      "date": "2027-05-30",
+      "venue": "北海道｜カナモトホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109175"
+    },
+    {
+      "externalEventId": "rss_barks_5-chair_20270612",
+      "title": "きゃりーぱみゅぱみゅ、約5年ぶりのニューアルバム『原宿のマザー』発売決定。明日新曲「Chair」を世界同時配信",
+      "artistNames": [
+        "きゃりーぱみゅぱみゅ"
+      ],
+      "date": "2027-06-12",
+      "venue": "広島｜広島文化学園HBGホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109175"
+    },
+    {
+      "externalEventId": "rss_barks_offotokyo-2_20271009",
+      "title": "Offo tokyo、ツアー追加公演で＜下北猫祭＞＆2マンツアー開催発表",
+      "artistNames": [
+        "Offo tokyo"
+      ],
+      "date": "2027-10-09",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109079"
     }
   ]
 }
