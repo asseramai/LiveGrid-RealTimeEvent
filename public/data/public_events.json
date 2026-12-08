@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:49:45+09:00",
+  "updatedAt": "2026-12-08T12:09:49+09:00",
   "events": [
     {
       "externalEventId": "ep_4611690001-P0030001P021001",
@@ -6021,6 +6021,15 @@
       "venue": "碓氷峠の森公園",
       "prefecture": "群馬県",
       "ticketUrl": "https://festival-life.com/festival/dom_annaka_2027"
+    },
+    {
+      "externalEventId": "fl_kyon_fes_2027_20270320",
+      "title": "KYON FES！45rpm COMMONS",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "国立代々木競技場 第一体育館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/kyon_fes_2027"
     },
     {
       "externalEventId": "fl_mega_vegas_2027_20270320",
