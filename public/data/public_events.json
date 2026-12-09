@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:20:33+09:00",
+  "updatedAt": "2026-12-09T21:23:15+09:00",
   "events": [
     {
       "externalEventId": "ep_4621860001-P0030001P021001",
@@ -113,6 +113,17 @@
       "venue": "GLION ARENA KOBE",
       "prefecture": "兵庫県",
       "ticketUrl": "https://eplus.jp/sf/detail/4629850001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_satoh-friends-mv-shosensei-kotori_20261209",
+      "title": "SATOH、アルバム『Friends』より表題曲のMV公開＋東阪ツアーのゲストにSHO-SENSEI!!とKOTORI",
+      "artistNames": [
+        "SATOH"
+      ],
+      "date": "2026-12-09",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109371"
     },
     {
       "externalEventId": "ep_4569840002-P0030003P021001",
@@ -3282,6 +3293,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0023710005-P0030208P021001"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20261222",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2026-12-22",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "ep_0009280003-P0030061P021003",
       "title": "The Stylistics Japan Tour 2026",
       "artistNames": [],
@@ -3438,6 +3460,17 @@
       "venue": "ホテルニューオータニ幕張 鶴の間(2階)",
       "prefecture": "千葉県",
       "ticketUrl": "https://eplus.jp/sf/detail/4617750001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20261223",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2026-12-23",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "rss_barks_enhypen-iwantyou-forengene_20261224",
@@ -4049,6 +4082,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030471P021001"
     },
     {
+      "externalEventId": "rss_barks_satoh-friends-mv-shosensei-kotori_20270110",
+      "title": "SATOH、アルバム『Friends』より表題曲のMV公開＋東阪ツアーのゲストにSHO-SENSEI!!とKOTORI",
+      "artistNames": [
+        "SATOH"
+      ],
+      "date": "2027-01-10",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109371"
+    },
+    {
       "externalEventId": "fl_thick_festival_2027_20270110",
       "title": "SECRET 7 LINE presents THICK FESTIVAL 2027",
       "artistNames": [],
@@ -4356,6 +4400,17 @@
       "venue": "EVANS CASTLE HALL",
       "prefecture": "奈良県",
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030475P021001"
+    },
+    {
+      "externalEventId": "rss_barks_satoh-friends-mv-shosensei-kotori_20270117",
+      "title": "SATOH、アルバム『Friends』より表題曲のMV公開＋東阪ツアーのゲストにSHO-SENSEI!!とKOTORI",
+      "artistNames": [
+        "SATOH"
+      ],
+      "date": "2027-01-17",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109371"
     },
     {
       "externalEventId": "ep_0044950001-P0030150P021001",
@@ -5195,6 +5250,17 @@
       "venue": "高松festhalle",
       "prefecture": "香川県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030379P021001"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270210",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-02-10",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "ep_4571300002-P0030002P021001",
@@ -6410,7 +6476,8 @@
         "アコーディオン",
         "宮坂洋生 コントラバス",
         "エレキベース",
-        "宮坂遼太郎 パーカッション”"
+        "宮坂遼太郎 パーカッション”",
+        "宮坂遼太郎 パーカッション"
       ],
       "date": "2027-03-05",
       "venue": "アマノ芸術創造センター名古屋",
@@ -7820,6 +7887,17 @@
       "ticketUrl": "https://festival-life.com/festival/orion_island_waves_2027"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270417",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-04-17",
+      "venue": "北海道立総合体育センター",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "fl_freaky_jammin_2027_20270417",
       "title": "北近江FREAKY JAMMiN’ 2027",
       "artistNames": [],
@@ -7840,6 +7918,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030393P021001"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270418",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-04-18",
+      "venue": "北海道立総合体育センター",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "fl_arabaki_rock_fes_2027_20270424",
       "title": "ARABAKI ROCK FEST.27",
       "artistNames": [],
@@ -7858,6 +7947,17 @@
       "venue": "ミュージックタウン音市場",
       "prefecture": "沖縄県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021002"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270424",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-04-24",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "fl_triangle_fes_2027_20270424",
@@ -7893,6 +7993,28 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021001"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270425",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-04-25",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_selfcover-mv_20270429",
+      "title": "須田景凪、本日配信の「愛及屋烏 (self cover)」MV公開。パシフィコ横浜公演のキービジュアル解禁も",
+      "artistNames": [
+        "須田景凪"
+      ],
+      "date": "2027-04-29",
+      "venue": "パシフィコ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109306"
+    },
+    {
       "externalEventId": "fl_sustaina_beauty_2027_20270501",
       "title": "SUSTAINABLE BEAUTY FES 2027 大阪",
       "artistNames": [],
@@ -7911,6 +8033,17 @@
       "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270515",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-05-15",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "rss_barks_5-chair_20270515",
       "title": "きゃりーぱみゅぱみゅ、約5年ぶりのニューアルバム『原宿のマザー』発売決定。明日新曲「Chair」を世界同時配信",
       "artistNames": [
@@ -7920,6 +8053,17 @@
       "venue": "北海道｜カナモトホール",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1109175"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270516",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-05-16",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "ep_4573940001-P0030001P021001",
@@ -7933,6 +8077,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4573940001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270522",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-05-22",
+      "venue": "ポートメッセなごや",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "rss_barks_20-2027_20270522",
       "title": "サカナクション、デビュー20周年の2027年に自身初のドームツアー",
       "artistNames": [
@@ -7944,6 +8099,17 @@
       "venue": "プレミストドーム",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1109194"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270523",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-05-23",
+      "venue": "ポートメッセなごや",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "rss_barks_20-2027_20270529",
@@ -7983,6 +8149,17 @@
       "ticketUrl": "https://barks.jp/news/1109194"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270612",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-06-12",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "rss_barks_5-chair_20270612",
       "title": "きゃりーぱみゅぱみゅ、約5年ぶりのニューアルバム『原宿のマザー』発売決定。明日新曲「Chair」を世界同時配信",
       "artistNames": [
@@ -8007,6 +8184,17 @@
       "ticketUrl": "https://barks.jp/news/1109194"
     },
     {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270613",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-06-13",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
       "externalEventId": "rss_barks_20-2027_20270613",
       "title": "サカナクション、デビュー20周年の2027年に自身初のドームツアー",
       "artistNames": [
@@ -8018,6 +8206,83 @@
       "venue": "東京ドーム",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109194"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270710",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-10",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270711",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-11",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270714",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-14",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270715",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-15",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270723",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-23",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270724",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-24",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270725",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "2027-07-25",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109420"
     },
     {
       "externalEventId": "rss_barks_offotokyo-2_20271009",
@@ -8042,6 +8307,17 @@
       "venue": "東京ドーム",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109194"
+    },
+    {
+      "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_5700924",
+      "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
+      "artistNames": [
+        "SEKAI NO OWARI"
+      ],
+      "date": "570-09-24",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109420"
     }
   ]
 }
