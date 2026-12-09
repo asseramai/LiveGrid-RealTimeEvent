@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:52:13+09:00",
+  "updatedAt": "2026-12-09T13:20:33+09:00",
   "events": [
     {
       "externalEventId": "ep_4621860001-P0030001P021001",
@@ -3438,6 +3438,17 @@
       "venue": "ホテルニューオータニ幕張 鶴の間(2階)",
       "prefecture": "千葉県",
       "ticketUrl": "https://eplus.jp/sf/detail/4617750001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_enhypen-iwantyou-forengene_20261224",
+      "title": "ENHYPEN、「I Want You (for ENGENE)」サプライズ公開。恋人目線の映像や手書きメッセージも",
+      "artistNames": [
+        "ENHYPEN"
+      ],
+      "date": "2026-12-24",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109280"
     },
     {
       "externalEventId": "ep_4640460001-P0030001P021001",
