@@ -21,6 +21,16 @@
  *    近日は日次で密に、遠日は7〜14日ストライドでサンプリングし、
  *    件数・期間に上限を設ける（定数 EPLUS_GENERAL_* を参照）。
  *    遠日のストライド分は開始日が先に決まるため並列取得する。
+ *    ジャンル付与: 検索レコード内にジャンル情報が無い（kanren_genre_list は
+ *    null）ため、子ジャンル絞り込み c_genre_filter の和集合検索を別途回し、
+ *    detail URL の slug で照合してイープラス公演に genre を付ける。
+ *    6ジャンル群を4ビットの重み2符号に割り当て、ビットごとの和集合検索
+ *    （c_genre_filter の複数指定は OR になることを実測確認済み）4本で
+ *    1アンカー日分のジャンルを特定する。アンカー日は既存JSONで genre 未付与の
+ *    イープラス公演が多い日付から選び、実行のたびに対象日が移るため、
+ *    回を重ねるほど付与率が上がる。対象外ジャンル（洋楽・K-POP・
+ *    ヴィジュアル系・ジャズ等）の公演と Festival Life / BARKS 由来の公演には
+ *    genre を付けない（アプリ側で「その他」/タグ判定に回る）。
  * R: 公開RSS補完。BARKS (https://www.barks.jp/feed/) は content:encoded に
  *    本文が入るため日程・会場抽出が可能（実在確認済み）。タイトルが
  *    ライブレポート/MV/リリース等の記事はノイズとして除外する。
@@ -31,7 +41,8 @@
  *   旧ソースG: Google ニュース検索RSS は元記事URLを解決できず廃止した。）
  *
  * 出力: public/data/public_events.json（LiveGrid アプリ PublicEventItem 形式）
- * { updatedAt, events: [{ externalEventId, title, artistNames, date, venue, prefecture, ticketUrl }]}
+ * { updatedAt, events: [{ externalEventId, title, artistNames, date, venue, prefecture, ticketUrl, genre? }]}
+ * （genre はジャンルが確定したイープラス公演にのみ付く任意フィールド）
  *
  * ルール:
  * - 実行日 (JST) より過去のイベントは除外、date 昇順ソート
@@ -744,6 +755,102 @@ async function fetchEplusGeneral(stats) {
   return events;
 }
 
+
+// ---------------------------------------------------------------------------
+// イープラス ジャンル付与（c_genre_filter 和集合検索による照合）
+// ---------------------------------------------------------------------------
+// アプリのジャンル区分6群への対応。配列順が複数該当時の優先順位
+// （特化したジャンルを優先し、ロック/ポップスのような広い区分は後回し）。
+// bits は4ビットの重み2符号: 各群にちょうど2ビットを割り当て、ビットごとの
+// 和集合検索4本のヒット有無で群を特定する。単一ジャンルの公演は正確に特定でき、
+// 複数ジャンル該当（実測で全体の約1%）は候補群の中から優先順位で選ぶ。
+// ビット割り当ては、ビットごとの和集合検索の対象総数が偏らないよう
+// 大ジャンル（ロック/ポップス）を互いに素なビットに置いて調整してある
+// （偏ると密な和集合の先頭20件から小ジャンルの公演が押し出されて拾えない）
+const EPLUS_GENRE_GROUPS = [
+  { genre: 'パンク・ラウド', codes: [113, 116], bits: 0b1010 }, // パンク･スカ / メタル･ハードコア
+  { genre: 'アニソン・声優', codes: [103, 108], bits: 0b0101 }, // アニソン･歌い手･ボカロ / 声優ライブ
+  { genre: 'ヒップホップ', codes: [114], bits: 0b0110 }, // ヒップホップ･ラップ
+  { genre: 'アイドル', codes: [102], bits: 0b1001 },
+  { genre: 'ロック', codes: [112], bits: 0b1100 }, // ロック･バンド･インディーズ
+  { genre: 'ポップス', codes: [111], bits: 0b0011 }, // J-POP
+];
+const EPLUS_GENRE_MAX_ANCHORS = 12; // アンカー日数の上限（×4ビット検索 = 最大48ページ）
+
+/** ジャンル検索のアンカー日を選ぶ。既存JSONで genre 未付与のイープラス公演が
+ *  多い日付を優先する（同数なら近い日付）。付与済み日付は次回以降の対象から
+ *  外れるため、定期実行を重ねるほど未付与の日付へ対象が移っていく。
+ *  既存データが無い初回は実行日からの固定オフセットを使う */
+function selectGenreAnchorDates(existing, maxAnchors) {
+  const counts = new Map();
+  for (const ev of existing) {
+    if (!ev?.externalEventId?.startsWith('ep_') || ev.genre) continue;
+    if (!ev.date || ev.date < todayJst()) continue;
+    counts.set(ev.date, (counts.get(ev.date) ?? 0) + 1);
+  }
+  const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (sorted.length > 0) return sorted.slice(0, maxAnchors).map(([d]) => d).sort();
+  return [0, 2, 4, 7, 10, 14, 20, 28, 40, 60, 90, 130]
+    .slice(0, maxAnchors)
+    .map((n) => addDaysYmd(todayJst(), n));
+}
+
+/** アンカー日ごとにビット別和集合検索を回し、externalEventId -> genre の
+ *  Map を返す。検索はアンカー日以降の先頭20件が対象のため、アンカー日当日の
+ *  公演は確実に拾えるが、それ以外の日付の公演はページ範囲に入った場合のみ
+ *  拾える（1ビットだけのヒットは特定不能として捨てる） */
+async function fetchEplusGenres(stats, anchorDates) {
+  const bitQueries = [0b1000, 0b0100, 0b0010, 0b0001].map((bit) => ({
+    bit,
+    codes: EPLUS_GENRE_GROUPS.filter((g) => g.bits & bit).flatMap((g) => g.codes),
+  }));
+  const observed = new Map(); // externalEventId -> 観測ビット
+  let pages = 0;
+  const jobs = [];
+  for (const anchor of anchorDates) {
+    for (const { bit, codes } of bitQueries) {
+      jobs.push((async () => {
+        const url = 'https://eplus.jp/sf/search?p_genre_filter=100&koenKind=1'
+          + codes.map((c) => `&c_genre_filter=${c}`).join('')
+          + `&koen_from_filter=${ymdCompact(anchor)}`;
+        let html;
+        try {
+          html = await fetchText(url, { timeoutMs: 20000 });
+        } catch (e) {
+          log(`Genre eplus-genre (anchor=${anchor} bit=${bit.toString(2)}): FETCH FAILED (${e.message})`);
+          return;
+        }
+        const jm = html.match(/<script id="json"[^>]*>([\s\S]*?)<\/script>/);
+        if (!jm) { log(`Genre eplus-genre (anchor=${anchor}): embedded JSON not found`); return; }
+        let data;
+        try {
+          data = JSON.parse(jm[1].trim()).data;
+        } catch { log(`Genre eplus-genre (anchor=${anchor}): embedded JSON parse failed`); return; }
+        pages++;
+        for (const rec of data?.record_list ?? []) {
+          const slug = String(rec.koen_detail_url_pc ?? '').split('/').filter(Boolean).pop();
+          if (!slug) continue;
+          const id = `ep_${slug.replace(/[^A-Za-z0-9-]+/g, '-')}`;
+          observed.set(id, (observed.get(id) ?? 0) | bit);
+        }
+      })());
+    }
+  }
+  await Promise.all(jobs);
+
+  const genreMap = new Map();
+  for (const [id, bits] of observed) {
+    const hit = EPLUS_GENRE_GROUPS.find((g) => (bits & g.bits) === g.bits);
+    if (hit) genreMap.set(id, hit.genre);
+  }
+  stats.Genre.anchors = anchorDates.length;
+  stats.Genre.pages = pages;
+  stats.Genre.observed = observed.size;
+  stats.Genre.resolved = genreMap.size;
+  log(`Genre eplus-genre: anchors=${anchorDates.length} pages=${pages} observed=${observed.size} resolved=${genreMap.size}`);
+  return genreMap;
+}
+
 // （旧ソースB「音楽ニュースRSS直接」は 2026-12-08 の最終整理で廃止。RSSは BARKS のみに統一）
 
 // ---------------------------------------------------------------------------
@@ -874,6 +981,7 @@ map.set(key, {...ev, artistNames: names});
 cur.artistNames = [...new Set([...(cur.artistNames?? []), ...names])];
 if (!cur.prefecture && ev.prefecture) cur.prefecture = ev.prefecture;
 if (!cur.ticketUrl && ev.ticketUrl) cur.ticketUrl = ev.ticketUrl;
+if (!cur.genre && ev.genre) cur.genre = ev.genre;
 }
 };
 // 既存 → 新規収集 の順。externalEventId の重複もキー統合で吸収する
@@ -892,7 +1000,7 @@ return [...map.values()].sort((a, b) => a.date.localeCompare(b.date) || a.title.
 
 async function main() {
   const startedAt = Date.now();
-  const stats = { A: { count: 0, error: null }, G: { count: 0 }, R: { count: 0 } };
+  const stats = { A: { count: 0, error: null }, G: { count: 0 }, R: { count: 0 }, Genre: {} };
   log(`today(JST): ${todayJst()}`);
 
   let existing = [];
@@ -920,7 +1028,11 @@ async function main() {
   // collected への push 順は A → G → R に保つ
   const collected = [];
   const tAll = Date.now();
-  const [aEvents, gEvents, rEvents] = await Promise.all([
+  // ジャンル検索のアンカー日は既存JSONから決まるため、3ソースと並列に回せる
+  // （eplus.jp のドメインスロットルは一般収集と共有する）
+  const genreAnchors = selectGenreAnchorDates(existing, EPLUS_GENRE_MAX_ANCHORS);
+  log(`Genre anchors: ${genreAnchors.join(', ')}`);
+  const [aEvents, gEvents, rEvents, genreMap] = await Promise.all([
     (async () => {
       try { return await fetchFestivalLife(stats, flCache); }
       catch (e) { log(`A Festival Life: UNEXPECTED ERROR (${e.message}) — continuing`); stats.A.error = e.message; return []; }
@@ -937,6 +1049,10 @@ async function main() {
       }
       return evs;
     })(),
+    (async () => {
+      try { return await fetchEplusGenres(stats, genreAnchors); }
+      catch (e) { log(`Genre eplus-genre: UNEXPECTED ERROR (${e.message}) — continuing`); stats.Genre.error = e.message; return new Map(); }
+    })(),
   ]);
   collected.push(...aEvents, ...gEvents, ...rEvents);
   log(`all sources elapsed ${((Date.now() - tAll) / 1000).toFixed(1)}s`);
@@ -948,6 +1064,17 @@ async function main() {
     log(`dropped ${droppedNoPref.length} events with empty prefecture: ${droppedNoPref.map((e) => `${e.date} ${e.venue}`).join(' / ')}`);
     events = events.filter((e) => e.prefecture);
   }
+  // ジャンル付与: 確定したイープラス公演にのみ genre を付ける。
+  // 既存JSONから引き継いだ genre は保持し、他ソース由来には付けない
+  let genreTaggedNow = 0;
+  for (const ev of events) {
+    if (!ev.externalEventId?.startsWith('ep_')) { delete ev.genre; continue; }
+    if (!ev.genre && genreMap.has(ev.externalEventId)) {
+      ev.genre = genreMap.get(ev.externalEventId);
+      genreTaggedNow++;
+    }
+    if (!ev.genre) delete ev.genre;
+  }
   const out = { updatedAt: nowJstIso(), events };
   await mkdir(path.dirname(OUT_PATH), { recursive: true });
   await writeFile(OUT_PATH, JSON.stringify(out, null, 2) + '\n', 'utf8');
@@ -958,6 +1085,12 @@ async function main() {
   log(` A festival-life=${stats.A.count} (withArtists=${stats.A.withArtists ?? 0}, detailFetched=${stats.A.detailFetched ?? 0}, detailSkipped=${stats.A.detailSkipped ?? 0})${stats.A.error ? ` error=${stats.A.error}` : ''}`);
   log(` G eplus-general=${stats.G.count} (withArtists=${stats.G.withArtists ?? 0}, pages=${stats.G.pages ?? 0}, scanned=${stats.G.scanned ?? 0}, so_kensu=${stats.G.soKensu ?? '?'})${stats.G.error ? ` error=${stats.G.error}` : ''}`);
   log(` R rss-complement=${stats.R.count ?? 0} ${JSON.stringify(stats.R)}`);
+  const epEvents = events.filter((e) => e.externalEventId?.startsWith('ep_'));
+  const epWithGenre = epEvents.filter((e) => e.genre);
+  const genreCounts = {};
+  for (const e of epWithGenre) genreCounts[e.genre] = (genreCounts[e.genre] ?? 0) + 1;
+  const genreRate = epEvents.length ? ((epWithGenre.length / epEvents.length) * 100).toFixed(1) : '0.0';
+  log(` Genre eplus-genre=${JSON.stringify(genreCounts)} taggedNow=${genreTaggedNow} epWithGenre=${epWithGenre.length}/${epEvents.length} (${genreRate}%) anchors=${stats.Genre.anchors ?? 0} pages=${stats.Genre.pages ?? 0}${stats.Genre.error ? ` error=${stats.Genre.error}` : ''}`);
   log(`wrote ${OUT_PATH}`);
 }
 
