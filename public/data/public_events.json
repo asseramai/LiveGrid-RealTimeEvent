@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:41:19+09:00",
+  "updatedAt": "2026-12-10T21:26:24+09:00",
   "events": [
     {
       "externalEventId": "ep_4616300001-P0030001P021001",
@@ -576,6 +576,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4188210001-P0030016P021001"
     },
     {
+      "externalEventId": "rss_barks_glay_20261212",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2026-12-12",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_0030570001-P0030460P021001",
       "title": "GOING UNDER GROUND",
       "artistNames": [],
@@ -805,6 +816,17 @@
       "venue": "Live House ANIMA/他",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4188210001-P0030018P021001"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20261213",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2026-12-13",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "ep_4595050001-P0030001P021001",
@@ -2199,6 +2221,17 @@
       "ticketUrl": "https://festival-life.com/festival/citygarden_machida_2026"
     },
     {
+      "externalEventId": "rss_barks_glay_20261219",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2026-12-19",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_4311750001-P0030002P021001",
       "title": "IWA ROCK",
       "artistNames": [
@@ -2603,6 +2636,17 @@
       "venue": "ローソン･ユナイテッドシネマ 豊洲",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4629890001-P0030014P021001"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20261220",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2026-12-20",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "ep_1398280001-P0030010P021002",
@@ -4540,6 +4584,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030009P021023"
     },
     {
+      "externalEventId": "rss_barks_glay_20270116",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-01-16",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_0382430002-P0030474P021001",
       "title": "HEY-SMITH",
       "artistNames": [
@@ -4705,6 +4760,17 @@
       "venue": "MUSE BOX",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4619430001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20270117",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-01-17",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "ep_0382430002-P0030475P021001",
@@ -5453,6 +5519,17 @@
       "ticketUrl": "https://festival-life.com/festival/fukuoka_mf_2027"
     },
     {
+      "externalEventId": "rss_barks_glay_20270130",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-01-30",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_4638060001-P0030001P021001",
       "title": "goomiey pre. glow back  -LUNA-",
       "artistNames": [
@@ -5573,6 +5650,17 @@
       "venue": "シンフォニアテクノロジー響ホール伊勢",
       "prefecture": "三重県",
       "ticketUrl": "https://eplus.jp/sf/detail/4577520001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20270131",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-01-31",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "fl_free_houdai_calling_2027_20270131",
@@ -5785,6 +5873,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030030P021023"
     },
     {
+      "externalEventId": "rss_barks_glay_20270206",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-02-06",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_4638070001-P0030001P021001",
       "title": "goomiey pre. glow back -SOL-",
       "artistNames": [
@@ -5896,6 +5995,17 @@
       "venue": "渋川市民会館 大ホール",
       "prefecture": "群馬県",
       "ticketUrl": "https://eplus.jp/sf/detail/4599840001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20270207",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-02-07",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "ep_0382430002-P0030480P021001",
@@ -6017,6 +6127,17 @@
       "venue": "Spotify O-EASTほか",
       "prefecture": "東京都",
       "ticketUrl": "https://festival-life.com/festival/dovetail_sn_2027"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20270211",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-02-11",
+      "venue": "まるなまアリーナ",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "ep_0170540001-P0030467P021001",
@@ -6857,6 +6978,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4051640001-P0030015P021001"
     },
     {
+      "externalEventId": "rss_barks_glay_20270221",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-02-21",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "ep_1736620001-P0030167P021001",
       "title": "LONGMAN",
       "artistNames": [
@@ -7034,6 +7166,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/1227010001-P0030244P021001"
     },
     {
+      "externalEventId": "rss_barks_sweetloveshower_20270226",
+      "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
+      "artistNames": [
+        "レミオロメン"
+      ],
+      "date": "2027-02-26",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109525"
+    },
+    {
       "externalEventId": "ep_0982430001-P0030323P021001",
       "title": "三山ひろし",
       "artistNames": [
@@ -7108,6 +7251,17 @@
       "venue": "DIAMOND HALL",
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/3253500001-P0030083P021001"
+    },
+    {
+      "externalEventId": "ep_4458420001-P0030027P021001",
+      "title": "nest 30th Anniversary",
+      "artistNames": [
+        "Luminous Orange"
+      ],
+      "date": "2027-02-27",
+      "venue": "Spotify O-nest",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4458420001-P0030027P021001"
     },
     {
       "externalEventId": "ep_4454270001-P0030003P021001",
@@ -7904,6 +8058,17 @@
       "venue": "岡山CRAZYMAMA KINGDOM",
       "prefecture": "岡山県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030384P021001"
+    },
+    {
+      "externalEventId": "rss_barks_sweetloveshower_20270309",
+      "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
+      "artistNames": [
+        "レミオロメン"
+      ],
+      "date": "2027-03-09",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109525"
     },
     {
       "externalEventId": "ep_0557730001-P0030385P021001",
@@ -9757,6 +9922,17 @@
       "ticketUrl": "https://barks.jp/news/1109385"
     },
     {
+      "externalEventId": "rss_barks_sweetloveshower_20270428",
+      "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
+      "artistNames": [
+        "レミオロメン"
+      ],
+      "date": "2027-04-28",
+      "venue": "カナモトホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109525"
+    },
+    {
       "externalEventId": "rss_barks_selfcover-mv_20270429",
       "title": "須田景凪、本日配信の「愛及屋烏 (self cover)」MV公開。パシフィコ横浜公演のキービジュアル解禁も",
       "artistNames": [
@@ -9848,6 +10024,17 @@
       "ticketUrl": "https://barks.jp/news/1109175"
     },
     {
+      "externalEventId": "rss_barks_sweetloveshower_20270515",
+      "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
+      "artistNames": [
+        "レミオロメン"
+      ],
+      "date": "2027-05-15",
+      "venue": "名古屋国際会議場センチュリーホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109525"
+    },
+    {
       "externalEventId": "rss_barks_sekainoowari-tbs-cdtv-supermarket_20270516",
       "title": "SEKAI NO OWARI、TBS系『CDTVライブ！ライブ！』で披露した「Supermarket」パフォーマンス映像公開",
       "artistNames": [
@@ -9857,6 +10044,17 @@
       "venue": "ぴあアリーナMM",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1109420"
+    },
+    {
+      "externalEventId": "rss_barks_sweetloveshower_20270516",
+      "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
+      "artistNames": [
+        "レミオロメン"
+      ],
+      "date": "2027-05-16",
+      "venue": "名古屋国際会議場センチュリーホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109525"
     },
     {
       "externalEventId": "ep_4573940001-P0030001P021001",
@@ -10127,6 +10325,39 @@
       "ticketUrl": "https://barks.jp/news/1109079"
     },
     {
+      "externalEventId": "rss_barks_glay_20271107",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-11-07",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20271108",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-11-08",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20271121",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-11-21",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
       "externalEventId": "rss_barks_muque-studiolive-muquecity_20271128",
       "title": "muque、自身初のスタジオライブ 「STUDIO LIVE “muque city”」公開",
       "artistNames": [
@@ -10136,6 +10367,28 @@
       "venue": "KT Zepp Yokohama",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1109449"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20271129",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-11-29",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_glay_20271205",
+      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
+      "artistNames": [
+        "GLAY"
+      ],
+      "date": "2027-12-05",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
       "externalEventId": "rss_barks_candytune-gmo-4_20271208",
