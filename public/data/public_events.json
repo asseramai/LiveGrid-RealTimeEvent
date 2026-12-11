@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:35:42+09:00",
+  "updatedAt": "2026-12-11T21:15:26+09:00",
   "events": [
     {
       "externalEventId": "ep_4605220001-P0030001P021001",
@@ -3157,6 +3157,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_backnumber_20261223",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2026-12-23",
+      "venue": "日産スタジアム",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
       "externalEventId": "ep_1743710004-P0030152P021001",
       "title": "kanekoayanoと荒地のエリカたち live",
       "artistNames": [
@@ -4892,7 +4903,8 @@
       "date": "2027-01-21",
       "venue": "Zepp Haneda(TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030373P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030373P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4448720001-P0030003P021001",
@@ -4903,7 +4915,8 @@
       "date": "2027-01-21",
       "venue": "Spotify O-EAST",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4448720001-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4448720001-P0030003P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4619060001-P0030002P021001",
@@ -4926,7 +4939,8 @@
       "date": "2027-01-21",
       "venue": "harevutai",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4186360001-P0030009P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4186360001-P0030009P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0075760001-P0030259P021001",
@@ -5581,7 +5595,8 @@
       "date": "2027-02-04",
       "venue": "博品館劇場",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4641060001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4641060001-P0030001P021002",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_0950200001-P0030333P021001",
@@ -6142,6 +6157,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0013430010-P0030229P021004"
     },
     {
+      "externalEventId": "rss_barks_1-op-noeden_20270214",
+      "title": "家入レオ、1月アニメ『いせれべ』OPテーマに新曲「No Eden」が決定",
+      "artistNames": [
+        "家入レオ"
+      ],
+      "date": "2027-02-14",
+      "venue": "東京国際フォーラム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109790"
+    },
+    {
       "externalEventId": "ep_4604880001-P0030001P021001",
       "title": "浜田省吾トリビュートバンドフェスティバル「It’s 省time ! 2」",
       "artistNames": [
@@ -6178,6 +6204,17 @@
       "venue": "Zepp Fukuoka",
       "prefecture": "福岡県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030380P021001"
+    },
+    {
+      "externalEventId": "rss_barks_1-op-noeden_20270215",
+      "title": "家入レオ、1月アニメ『いせれべ』OPテーマに新曲「No Eden」が決定",
+      "artistNames": [
+        "家入レオ"
+      ],
+      "date": "2027-02-15",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109790"
     },
     {
       "externalEventId": "ep_0382430002-P0030485P021001",
@@ -7324,6 +7361,19 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4620750001-P0030001P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "ep_2520550001-P0030005P021001",
+      "title": "LZBN × 安床武士 Presents 『ROLL IN ROCK』",
+      "artistNames": [
+        "[BAND] SHANK",
+        "KNOCK OUT MONKEY",
+        "[EXTREME] TAKESHI YASUTOKO"
+      ],
+      "date": "2027-03-07",
+      "venue": "GORILLA HALL OSAKA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/2520550001-P0030005P021001"
     },
     {
       "externalEventId": "ep_4635860001-P0030001P021001",
@@ -9275,6 +9325,94 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4573940001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_backnumber_20270614",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-06-14",
+      "venue": "日産スタジアム",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270902",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-02",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270903",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-03",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270910",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-10",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270911",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-11",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270924",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-24",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20270925",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-09-25",
+      "venue": "やまぎん県民ホール",
+      "prefecture": "山形県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20271009",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-10-09",
+      "venue": "やまぎん県民ホール",
+      "prefecture": "山形県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271107",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -9308,6 +9446,28 @@
       "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
+      "externalEventId": "rss_barks_backnumber_20271125",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-11-25",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20271126",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-11-26",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271129",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -9317,6 +9477,17 @@
       "venue": "有明アリーナ",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_backnumber_20271204",
+      "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
+      "artistNames": [
+        "back number"
+      ],
+      "date": "2027-12-04",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
       "externalEventId": "rss_barks_glay_20271205",
