@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T24:33:52+09:00",
+  "updatedAt": "2026-12-11T09:02:42+09:00",
   "events": [
     {
       "externalEventId": "ep_4605220001-P0030001P021001",
@@ -4638,7 +4638,8 @@
       "date": "2027-01-16",
       "venue": "ROCKTOWN",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3771960001-P0030008P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/3771960001-P0030008P021003",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0953380001-P0030296P021001",
@@ -4667,7 +4668,8 @@
       "date": "2027-01-17",
       "venue": "Spotify O-WEST",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2222150001-P0030114P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2222150001-P0030114P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "rss_barks_glay_20270117",
@@ -4712,7 +4714,8 @@
       "date": "2027-01-17",
       "venue": "八王子MATCH VOX",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4636900001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4636900001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2241480014-P0030033P021002",
@@ -4727,7 +4730,8 @@
       "date": "2027-01-17",
       "venue": "梅田芸術劇場シアター･ドラマシティ",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2241480014-P0030033P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/2241480014-P0030033P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4627180001-P0030002P021013",
@@ -4739,7 +4743,8 @@
       "date": "2027-01-17",
       "venue": "MoN Takanawa Box1000",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021013"
+      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021013",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4602020001-P0030004P021001",
@@ -4751,7 +4756,8 @@
       "date": "2027-01-17",
       "venue": "クレオ大阪東",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4602020001-P0030004P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4602020001-P0030004P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4648770001-P0030001P021001",
@@ -4770,7 +4776,8 @@
       "date": "2027-01-17",
       "venue": "THEATRE 1010",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4648770001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4648770001-P0030001P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4646680001-P0030001P021001",
@@ -4781,7 +4788,8 @@
       "date": "2027-01-17",
       "venue": "東京ゲストハウス王子ミュージックラウンジ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4646680001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4646680001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4632520001-P0030001P021001",
@@ -4792,7 +4800,8 @@
       "date": "2027-01-17",
       "venue": "演家(SHITORAYA)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4632520001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4632520001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0044950001-P0030150P021001",
@@ -4981,7 +4990,8 @@
       "date": "2027-01-23",
       "venue": "下北沢 440(four forty)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4568950001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4568950001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "fl_arafudo_music_2027_20270123",
@@ -5019,7 +5029,8 @@
       "date": "2027-01-23",
       "venue": "幕張メッセ 国際展示場 1～3ホール",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4569750001-P0030001P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/4569750001-P0030001P021003",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0192500001-P0030104P021001",
@@ -5042,7 +5053,8 @@
       "date": "2027-01-23",
       "venue": "cube garden",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/0038920001-P0030654P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/0038920001-P0030654P021003",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4377750001-P0030002P021001",
@@ -5068,7 +5080,8 @@
       "date": "2027-01-24",
       "venue": "LIVE HOUSE Pangea",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4639340001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4639340001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4634400001-P0030017P021023",
@@ -5089,7 +5102,8 @@
       "date": "2027-01-24",
       "venue": "吉祥寺WARP",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4608840001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4608840001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0170540001-P0030472P021001",
@@ -5107,7 +5121,8 @@
       "date": "2027-01-24",
       "venue": "オリックス劇場",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0170540001-P0030472P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0170540001-P0030472P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4569750001-P0030001P021001",
@@ -5130,7 +5145,8 @@
       "date": "2027-01-24",
       "venue": "幕張メッセ 国際展示場 1～3ホール",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4569750001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4569750001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0557730001-P0030374P021001",
@@ -5150,7 +5166,8 @@
       "date": "2027-01-24",
       "venue": "赤坂 B flat",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2301530001-P0030047P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2301530001-P0030047P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3685010001-P0030066P021001",
@@ -5203,7 +5220,8 @@
       "date": "2027-01-24",
       "venue": "出雲APOLLO",
       "prefecture": "島根県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0206690001-P0030297P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0206690001-P0030297P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0044950001-P0030151P021001",
@@ -5361,7 +5379,8 @@
       "date": "2027-01-31",
       "venue": "TACHIKAWA STAGE GARDEN",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4332440001-P0030025P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4332440001-P0030025P021002",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "rss_barks_glay_20270131",
@@ -5381,7 +5400,8 @@
       "date": "2027-01-31",
       "venue": "shibuya eggman",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4601830002-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4601830002-P0030003P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4007110001-P0030010P021002",
@@ -5398,7 +5418,8 @@
       "date": "2027-01-31",
       "venue": "大和工業アリーナ姫路",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4007110001-P0030010P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4007110001-P0030010P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3537990007-P0030029P021003",
@@ -5409,7 +5430,8 @@
       "date": "2027-01-31",
       "venue": "梅田Shangri-La",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3537990007-P0030029P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/3537990007-P0030029P021003",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4630540001-P0030001P021001",
@@ -5425,7 +5447,8 @@
       "date": "2027-01-31",
       "venue": "新栄 クラブロックンロール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4630540001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4630540001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "fl_free_houdai_calling_2027_20270131",
@@ -5469,7 +5492,8 @@
       "date": "2027-01-31",
       "venue": "科学技術館 サイエンスホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4435980005-P0030005P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4435980005-P0030005P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4646460001-P0030001P021001",
@@ -5480,7 +5504,8 @@
       "date": "2027-01-31",
       "venue": "TOKYO FMホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4646460001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4646460001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4634400001-P0030028P021020",
@@ -5617,7 +5642,8 @@
       "date": "2027-02-06",
       "venue": "金沢市アートホール/飛鳥山善興寺本堂",
       "prefecture": "石川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1227010001-P0030258P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1227010001-P0030258P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4634400001-P0030031P021023",
@@ -5659,7 +5685,8 @@
       "date": "2027-02-07",
       "venue": "COOLJAPANPARK OSAKA WWホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4396510001-P0030009P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4396510001-P0030009P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_1672680001-P0030012P021001",
@@ -5680,7 +5707,8 @@
       "date": "2027-02-07",
       "venue": "梅田クラブクアトロ",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/1672680001-P0030012P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1672680001-P0030012P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4615370001-P0030001P021001",
@@ -5707,7 +5735,8 @@
       "date": "2027-02-07",
       "venue": "GORILLA HALL OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4632850001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4632850001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4586020001-P0030001P021001",
@@ -5718,7 +5747,8 @@
       "date": "2027-02-07",
       "venue": "横須賀市はまゆう会館",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4586020001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4586020001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0009770001-P0030150P021001",
@@ -5729,7 +5759,8 @@
       "date": "2027-02-07",
       "venue": "下関市生涯学習プラザ 海のホール(大ホール)",
       "prefecture": "山口県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0009770001-P0030150P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0009770001-P0030150P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0953380001-P0030299P021001",
@@ -5757,7 +5788,8 @@
       "date": "2027-02-07",
       "venue": "博品館劇場",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4641060001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4641060001-P0030001P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_0557730001-P0030378P021001",
@@ -6047,7 +6079,8 @@
       "date": "2027-02-14",
       "venue": "南青山マンダラ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4620030001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4620030001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4640810001-P0030001P021001",
@@ -6091,7 +6124,8 @@
       "date": "2027-02-14",
       "venue": "チキンジョージ",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4604880001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4604880001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0274120001-P0030164P021001",
@@ -6102,7 +6136,8 @@
       "date": "2027-02-14",
       "venue": "Restaurant Bar CIB",
       "prefecture": "熊本県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0274120001-P0030164P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0274120001-P0030164P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0557730001-P0030380P021001",
@@ -6392,7 +6427,8 @@
       "date": "2027-02-19",
       "venue": "福岡市科学館6Fドームシアター他 全3会場",
       "prefecture": "福岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1227010001-P0030262P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1227010001-P0030262P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0156860001-P0030049P021004",
@@ -6405,7 +6441,8 @@
       "date": "2027-02-19",
       "venue": "名古屋TOKUZO",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0156860001-P0030049P021004"
+      "ticketUrl": "https://eplus.jp/sf/detail/0156860001-P0030049P021004",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3789590001-P0030041P021001",
@@ -6436,7 +6473,8 @@
       "date": "2027-02-21",
       "venue": "吉祥寺Star Pine’s Cafe",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4631450001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4631450001-P0030001P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3652720001-P0030017P021001",
@@ -6450,7 +6488,8 @@
       "date": "2027-02-21",
       "venue": "科学技術館 サイエンスホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3652720001-P0030017P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3652720001-P0030017P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4640300001-P0030001P021003",
@@ -6478,7 +6517,8 @@
       "date": "2027-02-21",
       "venue": "三越劇場",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640300001-P0030001P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640300001-P0030001P021003",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4634400001-P0030044P021023",
@@ -6521,7 +6561,8 @@
       "date": "2027-02-21",
       "venue": "output",
       "prefecture": "沖縄県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4629940001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4629940001-P0030001P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4629660001-P0030001P021001",
@@ -6532,7 +6573,8 @@
       "date": "2027-02-21",
       "venue": "下北沢CLUB Que",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4629660001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4629660001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4641870001-P0030001P021001",
@@ -6543,7 +6585,8 @@
       "date": "2027-02-21",
       "venue": "下北沢 BASEMENT BAR",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4641870001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4641870001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0071600001-P0030289P021001",
@@ -6563,7 +6606,8 @@
       "date": "2027-02-21",
       "venue": "BOAT RACE鳴門(鳴門競艇場)",
       "prefecture": "徳島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0071600001-P0030289P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0071600001-P0030289P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0013430010-P0030229P021001",
@@ -6586,7 +6630,8 @@
       "date": "2027-02-21",
       "venue": "山口市民会館 大ホール",
       "prefecture": "山口県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4487320001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4487320001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0557730001-P0030382P021001",
@@ -6747,7 +6792,8 @@
       "date": "2027-02-28",
       "venue": "GORILLA HALL OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0259050001-P0030025P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0259050001-P0030025P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0053020001-P0030067P021001",
@@ -6790,7 +6836,8 @@
       "date": "2027-02-28",
       "venue": "SPACE ODD",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4311070001-P0030006P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4311070001-P0030006P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4586030001-P0030001P021001",
@@ -6801,7 +6848,8 @@
       "date": "2027-02-28",
       "venue": "水戸市民会館ユードムホール(中ホール)",
       "prefecture": "茨城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4586030001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4586030001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4415380003-P0030003P021001",
@@ -6812,7 +6860,8 @@
       "date": "2027-02-28",
       "venue": "R’sアートコート(労音大久保会館)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4415380003-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4415380003-P0030003P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_2700860005-P0030075P021001",
@@ -6821,7 +6870,8 @@
       "date": "2027-02-28",
       "venue": "Billboard Live OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2700860005-P0030075P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2700860005-P0030075P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0013430010-P0030229P021006",
@@ -6853,7 +6903,8 @@
       "date": "2027-02-28",
       "venue": "高山市民文化会館 大ホール",
       "prefecture": "岐阜県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030028P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030028P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_snow_machine_2027_20270302",
@@ -7739,7 +7790,8 @@
       "date": "2027-03-14",
       "venue": "JACKLION",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4634160001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4634160001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4639470001-P0030001P021001",
@@ -7796,7 +7848,8 @@
       "date": "2027-03-14",
       "venue": "吉祥寺Star Pine’s Cafe",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4646400001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4646400001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0006410001-P0030534P021001",
@@ -7807,7 +7860,8 @@
       "date": "2027-03-14",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030534P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030534P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4511380001-P0030001P021009",
@@ -7834,7 +7888,8 @@
       "date": "2027-03-14",
       "venue": "昭和女子大学 人見記念講堂",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0114690001-P0031034P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0114690001-P0031034P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0050660006-P0030103P021001",
@@ -7845,7 +7900,8 @@
       "date": "2027-03-14",
       "venue": "兵庫県立芸術文化センター 阪急 中ホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0050660006-P0030103P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0050660006-P0030103P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0118220001-P0030444P021001",
@@ -7856,7 +7912,8 @@
       "date": "2027-03-14",
       "venue": "あきた芸術劇場ミルハス 中ホール",
       "prefecture": "秋田県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0118220001-P0030444P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0118220001-P0030444P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0208380001-P0030239P021001",
@@ -7869,7 +7926,8 @@
       "date": "2027-03-14",
       "venue": "愛知県芸術劇場 コンサートホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0208380001-P0030239P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0208380001-P0030239P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4632420001-P0030001P021001",
@@ -7880,7 +7938,8 @@
       "date": "2027-03-14",
       "venue": "昌賢学園まえばしホール(前橋市民文化会館)小ホール",
       "prefecture": "群馬県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4632420001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4632420001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_musashino_music_jam_2027_20270314",
@@ -7916,7 +7975,8 @@
       "date": "2027-03-14",
       "venue": "愛知県芸術劇場 大ホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030384P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030384P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4619780001-P0030001P021001",
@@ -7925,7 +7985,8 @@
       "date": "2027-03-14",
       "venue": "文化パルク城陽 プラムホール",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4619780001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4619780001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3571290001-P0030003P021002",
@@ -7939,7 +8000,8 @@
       "date": "2027-03-14",
       "venue": "よみうり大手町ホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3571290001-P0030003P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/3571290001-P0030003P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4296430001-P0030006P021001",
