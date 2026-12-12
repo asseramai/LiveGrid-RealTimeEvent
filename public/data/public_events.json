@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:31:14+09:00",
+  "updatedAt": "2026-12-12T20:56:11+09:00",
   "events": [
     {
       "externalEventId": "fl_music_bank_global_2026_20261212",
@@ -75,6 +75,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0030570001-P0030460P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20261212",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2026-12-12",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
       "externalEventId": "ep_2029630001-P0030583P021001",
@@ -353,6 +364,17 @@
       "prefecture": "神奈川県",
       "ticketUrl": "https://eplus.jp/sf/detail/4595050001-P0030001P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20261213",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2026-12-13",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
       "externalEventId": "ep_2029630001-P0030585P021001",
@@ -1844,6 +1866,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_lunasea-2days-36_20261219",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2026-12-19",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://barks.jp/news/1109944"
+    },
+    {
       "externalEventId": "ep_2029630001-P0030587P021001",
       "title": "MARQUEE祭",
       "artistNames": [
@@ -2252,6 +2285,17 @@
       "venue": "マリンメッセ福岡",
       "prefecture": "福岡県",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20261220",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2026-12-20",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
       "externalEventId": "ep_1398280001-P0030010P021002",
@@ -2959,6 +3003,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/3991030001-P0030029P021001",
       "genre": "パンク・ラウド"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20261223",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2026-12-23",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
       "externalEventId": "ep_4632540001-P0030001P021001",
@@ -6020,6 +6075,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030479P021001"
     },
     {
+      "externalEventId": "rss_barks_ki-en-2nd-2027-1_20270206",
+      "title": "KI_EN、2ndアルバム『めざめ』を2027年1月配信リリース＋東名阪ツアー決定",
+      "artistNames": [
+        "KI_EN"
+      ],
+      "date": "2027-02-06",
+      "venue": "ANIMA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109935"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030377P021001",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -6274,6 +6340,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030379P021001"
     },
     {
+      "externalEventId": "rss_barks_3rd_20270210",
+      "title": "鈴木実貴子ズ、メジャー3rdアルバム『さらば』ジャケ写＆収録曲解禁",
+      "artistNames": [
+        "鈴木実貴子ズ"
+      ],
+      "date": "2027-02-10",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109711"
+    },
+    {
       "externalEventId": "ep_4571300002-P0030002P021001",
       "title": "Bray me/キノコホテル",
       "artistNames": [],
@@ -6386,7 +6463,7 @@
     },
     {
       "externalEventId": "fl_bukurock_fes_2027_20270211",
-      "title": "ブクロックフェスティバル2027幕張～池袋Admから幕張メッセへ～",
+      "title": "ブクロックフェスティバル2027幕張",
       "artistNames": [],
       "date": "2027-02-11",
       "venue": "幕張メッセ国際展示場1・2・3ホール",
@@ -6454,6 +6531,15 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0165920001-P0030790P021002"
+    },
+    {
+      "externalEventId": "fl_espdiploma_2027_20270213",
+      "title": "ESP DIPLOMA CIRCUIT 2027 -MEE(T) THE MUSIC-",
+      "artistNames": [],
+      "date": "2027-02-13",
+      "venue": "中津福祉会館ほか",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/espdiploma_2027"
     },
     {
       "externalEventId": "ep_0382430002-P0030483P021001",
@@ -6678,6 +6764,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030485P021001"
     },
     {
+      "externalEventId": "rss_barks_lunasea-2days-36_20270216",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2027-02-16",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109944"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030380P021002",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -6710,6 +6807,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109589"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20270217",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2027-02-17",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
       "externalEventId": "rss_barks_paledusk-ep-live-2-awich-aske-agefactory-ano_20270217",
@@ -6994,6 +7102,15 @@
       "ticketUrl": "https://festival-life.com/festival/kano_fes_2027"
     },
     {
+      "externalEventId": "fl_ho_fes_2027_20270220",
+      "title": "ホ。フェス’27",
+      "artistNames": [],
+      "date": "2027-02-20",
+      "venue": "京都KBSホール",
+      "prefecture": "京都府",
+      "ticketUrl": "https://festival-life.com/festival/ho_fes_2027"
+    },
+    {
       "externalEventId": "ep_4631450001-P0030001P021002",
       "title": "「梅垣義明の青い遺言状」 ～ 天国への階段を踏み外してしまった私の物語 ～",
       "artistNames": [],
@@ -7167,7 +7284,8 @@
       "date": "2027-02-22",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3970390002-P0030018P021003"
+      "ticketUrl": "https://eplus.jp/sf/detail/3970390002-P0030018P021003",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4640300001-P0030001P021004",
@@ -7195,7 +7313,8 @@
       "date": "2027-02-22",
       "venue": "三越劇場",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640300001-P0030001P021004"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640300001-P0030001P021004",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4634400001-P0030045P021020",
@@ -7215,7 +7334,8 @@
       "date": "2027-02-22",
       "venue": "鹿児島CAPARVOホール",
       "prefecture": "鹿児島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030382P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030382P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4642930001-P0030001P021001",
@@ -7255,7 +7375,8 @@
       "date": "2027-02-22",
       "venue": "相模原市民会館 ホール",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1030640001-P0030353P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1030640001-P0030353P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3685010001-P0030068P021001",
@@ -7380,6 +7501,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4633520001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270226",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-02-26",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109942"
+    },
+    {
       "externalEventId": "rss_barks_sweetloveshower_20270226",
       "title": "レミオロメン、活動再開後初の夏フェス＜SWEET LOVE SHOWER＞より「さあはじめよう」ライブ映像公開",
       "artistNames": [
@@ -7452,6 +7584,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0053020001-P0030067P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270228",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-02-28",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1109942"
     },
     {
       "externalEventId": "ep_0856090001-P0030297P021001",
@@ -7973,6 +8116,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_breakerz-5-linecubeshibuya-20_20270305",
+      "title": "BREAKERZ、5年ぶりシングルは『名探偵コナン』オープニングテーマ＋LINE CUBE SHIBUYAにて20周年記念ライブ開催決定",
+      "artistNames": [
+        "BREAKERZ"
+      ],
+      "date": "2027-03-05",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1109921"
+    },
+    {
       "externalEventId": "ep_0214530002-P0030040P021001",
       "title": "mouse on the keys",
       "artistNames": [],
@@ -8075,6 +8229,17 @@
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/3301130001-P0030007P021003",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270307",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-03-07",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109942"
     },
     {
       "externalEventId": "ep_3253500001-P0030084P021002",
@@ -8804,6 +8969,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4645400001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_breakerz-5-linecubeshibuya-20_20270312",
+      "title": "BREAKERZ、5年ぶりシングルは『名探偵コナン』オープニングテーマ＋LINE CUBE SHIBUYAにて20周年記念ライブ開催決定",
+      "artistNames": [
+        "BREAKERZ"
+      ],
+      "date": "2027-03-12",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109921"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030386P021001",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -8927,6 +9103,17 @@
       "venue": "Music Lab.濱書房",
       "prefecture": "神奈川県",
       "ticketUrl": "https://eplus.jp/sf/detail/4639480001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270314",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-03-14",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1109942"
     },
     {
       "externalEventId": "ep_0382430002-P0030492P021001",
@@ -9121,7 +9308,8 @@
       "date": "2027-03-15",
       "venue": "神戸 太陽と虎",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4643900001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4643900001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2179150002-P0030157P021001",
@@ -9132,7 +9320,8 @@
       "date": "2027-03-15",
       "venue": "CLUB UPSET",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2179150002-P0030157P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2179150002-P0030157P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4308980002-P0030002P021001",
@@ -9146,7 +9335,8 @@
       "date": "2027-03-15",
       "venue": "日本武道館",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4308980002-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4308980002-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0832180001-P0030449P021001",
@@ -9187,7 +9377,8 @@
       "date": "2027-03-15",
       "venue": "Shibuya LOVEZ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0176920003-P0030031P021001",
@@ -9196,7 +9387,8 @@
       "date": "2027-03-15",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0176920003-P0030031P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0176920003-P0030031P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0164650006-P0030803P021001",
@@ -9207,7 +9399,8 @@
       "date": "2027-03-15",
       "venue": "甲府CONVICTION",
       "prefecture": "山梨県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030803P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030803P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4267150001-P0030007P021001",
@@ -9232,7 +9425,8 @@
       "date": "2027-03-16",
       "venue": "CONPASS",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2179150002-P0030158P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2179150002-P0030158P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0382430002-P0030493P021001",
@@ -9245,7 +9439,8 @@
       "date": "2027-03-16",
       "venue": "山形ミュージック昭和セッション",
       "prefecture": "山形県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030493P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030493P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_1974410001-P0030024P021001",
@@ -9256,7 +9451,8 @@
       "date": "2027-03-16",
       "venue": "豊洲PIT",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/1974410001-P0030024P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1974410001-P0030024P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4628710001-P0030001P021009",
@@ -9273,7 +9469,8 @@
       "date": "2027-03-16",
       "venue": "Shibuya LOVEZ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021009"
+      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021009",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3535470001-P0030069P021001",
@@ -9284,7 +9481,8 @@
       "date": "2027-03-16",
       "venue": "Zepp DiverCity(TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3535470001-P0030069P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3535470001-P0030069P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0176920003-P0030031P021002",
@@ -9293,7 +9491,8 @@
       "date": "2027-03-16",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0176920003-P0030031P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0176920003-P0030031P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0201250001-P0030129P021001",
@@ -9307,7 +9506,8 @@
       "date": "2027-03-16",
       "venue": "東京芸術劇場 コンサートホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0201250001-P0030129P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0201250001-P0030129P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3749200001-P0030065P021001",
@@ -9318,7 +9518,30 @@
       "date": "2027-03-16",
       "venue": "ペニーレーン24",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/3749200001-P0030065P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3749200001-P0030065P021001",
+      "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270318",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-03-18",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109942"
+    },
+    {
+      "externalEventId": "rss_barks_fomare-3-puzzle_20270319",
+      "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
+      "artistNames": [
+        "FOMARE"
+      ],
+      "date": "2027-03-19",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109942"
     },
     {
       "externalEventId": "fl_skyfes_2027_20270319",
@@ -9363,6 +9586,15 @@
       "ticketUrl": "https://festival-life.com/festival/mega_vegas_2027"
     },
     {
+      "externalEventId": "fl_osaka_muse_2027_20270320",
+      "title": "OSAKA MUSE 40th Anniversary Special",
+      "artistNames": [],
+      "date": "2027-03-20",
+      "venue": "SGCホール有明",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/osaka_muse_2027"
+    },
+    {
       "externalEventId": "fl_sanuki_rock_colosseum_2027_20270320",
       "title": "SANUKI ROCK COLOSSEUM 2027",
       "artistNames": [],
@@ -9390,6 +9622,26 @@
       "venue": "神戸ワールド記念ホール",
       "prefecture": "兵庫県",
       "ticketUrl": "https://eplus.jp/sf/detail/4203630001-P0030003P021002"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-2days-36_20270322",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2027-03-22",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1109944"
+    },
+    {
+      "externalEventId": "fl_pop_prism_shinjuku_2027_20270322",
+      "title": "POP PRISM SHINJUKU Fes",
+      "artistNames": [],
+      "date": "2027-03-22",
+      "venue": "新宿文化センター大ホール・小ホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/pop_prism_shinjuku_2027"
     },
     {
       "externalEventId": "ep_4528340001-P0030010P021001",
@@ -9644,6 +9896,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/2407370001-P0030265P021003",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_ki-en-2nd-2027-1_20270327",
+      "title": "KI_EN、2ndアルバム『めざめ』を2027年1月配信リリース＋東名阪ツアー決定",
+      "artistNames": [
+        "KI_EN"
+      ],
+      "date": "2027-03-27",
+      "venue": "ANIMA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109935"
     },
     {
       "externalEventId": "ep_0557730001-P0030387P021001",
@@ -10313,6 +10576,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0004490001-P0030396P021001"
     },
     {
+      "externalEventId": "rss_barks_breakerz-5-linecubeshibuya-20_20270409",
+      "title": "BREAKERZ、5年ぶりシングルは『名探偵コナン』オープニングテーマ＋LINE CUBE SHIBUYAにて20周年記念ライブ開催決定",
+      "artistNames": [
+        "BREAKERZ"
+      ],
+      "date": "2027-04-09",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109921"
+    },
+    {
       "externalEventId": "fl_go_out_jamboree_2027_20270409",
       "title": "GO OUT JAMBOREE 2027",
       "artistNames": [
@@ -10805,6 +11079,18 @@
       "ticketUrl": "https://barks.jp/news/1109525"
     },
     {
+      "externalEventId": "rss_barks_icex-2027-3-4_20270429",
+      "title": "ICEx、2027年3月に結成4周年記念コンサート開催。「ニコニコニコイチ」先行配信決定も",
+      "artistNames": [
+        "ICEx",
+        "※リリース前にPre-Add/Pre-Saveを設定しておくと"
+      ],
+      "date": "2027-04-29",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1109892"
+    },
+    {
       "externalEventId": "fl_sustaina_beauty_2027_20270501",
       "title": "SUSTAINABLE BEAUTY FES 2027 大阪",
       "artistNames": [],
@@ -10865,6 +11151,28 @@
       "venue": "別府ビーコンプラザ コンベンションホール",
       "prefecture": "大分県",
       "ticketUrl": "https://eplus.jp/sf/detail/4573940001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_3rd_20270522",
+      "title": "鈴木実貴子ズ、メジャー3rdアルバム『さらば』ジャケ写＆収録曲解禁",
+      "artistNames": [
+        "鈴木実貴子ズ"
+      ],
+      "date": "2027-05-22",
+      "venue": "Pangea",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109711"
+    },
+    {
+      "externalEventId": "rss_barks_3rd_20270529",
+      "title": "鈴木実貴子ズ、メジャー3rdアルバム『さらば』ジャケ写＆収録曲解禁",
+      "artistNames": [
+        "鈴木実貴子ズ"
+      ],
+      "date": "2027-05-29",
+      "venue": "Pangea",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1109711"
     },
     {
       "externalEventId": "rss_barks_backnumber_20270614",
