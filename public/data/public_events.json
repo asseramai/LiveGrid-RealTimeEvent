@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:44:02+09:00",
+  "updatedAt": "2026-12-13T20:58:46+09:00",
   "events": [
     {
       "externalEventId": "ep_4597760001-P0030001P021001",
@@ -50,6 +50,17 @@
       "venue": "朱鷺メッセ",
       "prefecture": "新潟県",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20261213",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2026-12-13",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
       "externalEventId": "ep_4595050001-P0030001P021001",
@@ -1564,6 +1575,17 @@
       "venue": "Zepp DiverCity TOKYO",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4311750001-P0030002P021001"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20261219",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2026-12-19",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
       "externalEventId": "ep_4623740002-P0030002P021005",
@@ -4685,7 +4707,8 @@
       "date": "2027-01-12",
       "venue": "松江AZTiC canova",
       "prefecture": "島根県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030472P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030472P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4134950001-P0030014P021001",
@@ -4696,7 +4719,8 @@
       "date": "2027-01-12",
       "venue": "下北沢シャングリラ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4134950001-P0030014P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4134950001-P0030014P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4609670001-P0030002P021001",
@@ -4728,7 +4752,8 @@
       "date": "2027-01-13",
       "venue": "米子 AZTiC laughs",
       "prefecture": "鳥取県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030473P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030473P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4638390001-P0030001P021002",
@@ -5201,6 +5226,18 @@
       "venue": "ミズ ウェルビーホール(佐賀市文化会館) 大ホール",
       "prefecture": "佐賀県",
       "ticketUrl": "https://eplus.jp/sf/detail/3877370001-P0030008P021001"
+    },
+    {
+      "externalEventId": "ep_3812750004-P0030066P021001",
+      "title": "江崎文武",
+      "artistNames": [
+        "つくりの上部は",
+        "表記"
+      ],
+      "date": "2027-01-19",
+      "venue": "Billboard Live YOKOHAMA",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/3812750004-P0030066P021001"
     },
     {
       "externalEventId": "ep_2686760008-P0030222P021001",
@@ -11297,6 +11334,18 @@
       "ticketUrl": "https://eplus.jp/sf/detail/2695400001-P0030090P021002"
     },
     {
+      "externalEventId": "ep_3812750004-P0030068P021001",
+      "title": "江崎文武",
+      "artistNames": [
+        "つくりの上部は",
+        "表記"
+      ],
+      "date": "2027-03-31",
+      "venue": "Billboard Live OSAKA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/3812750004-P0030068P021001"
+    },
+    {
       "externalEventId": "rss_barks_10feet-2027-1_20270401",
       "title": "10-FEET主催＜京都大作戦2027＞、オフィシャルサイトをリニューアル＋チケットのオフィシャル1次受付開始",
       "artistNames": [],
@@ -12052,6 +12101,17 @@
       "ticketUrl": "https://barks.jp/news/1109892"
     },
     {
+      "externalEventId": "rss_barks_jo0ji_20270429",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-04-29",
+      "venue": "札幌市教育文化会館",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
       "externalEventId": "fl_sustaina_beauty_2027_20270501",
       "title": "SUSTAINABLE BEAUTY FES 2027 大阪",
       "artistNames": [],
@@ -12224,6 +12284,28 @@
       "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
+      "externalEventId": "rss_barks_jo0ji_20271101",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-01",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20271103",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-03",
+      "venue": "Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271107",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -12246,6 +12328,28 @@
       "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
+      "externalEventId": "rss_barks_jo0ji_20271108",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-08",
+      "venue": "Zepp Namba",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20271114",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-14",
+      "venue": "Zepp Namba",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271121",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -12255,6 +12359,17 @@
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20271122",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-22",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
       "externalEventId": "rss_barks_2027-11-mm_20271123",
@@ -12290,6 +12405,17 @@
       "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
+      "externalEventId": "rss_barks_jo0ji_20271128",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-11-28",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271129",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -12321,6 +12447,17 @@
       "venue": "有明アリーナ",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji_20271205",
+      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-12-05",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
       "externalEventId": "rss_barks_lunasea-2days-36_20271212",
