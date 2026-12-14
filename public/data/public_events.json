@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:45:49+09:00",
+  "updatedAt": "2026-12-14T21:28:28+09:00",
   "events": [
     {
       "externalEventId": "ep_0802700002-P0030024P021001",
@@ -4542,6 +4542,17 @@
       "ticketUrl": "https://barks.jp/news/1109035"
     },
     {
+      "externalEventId": "rss_barks_be-first-2days_20270111",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-01-11",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110177"
+    },
+    {
       "externalEventId": "ep_4634400001-P0030004P021023",
       "title": "D’FESTA THE ORIGIN in TOKYO",
       "artistNames": [],
@@ -4716,6 +4727,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4627050001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_be-first-2days_20270112",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-01-12",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110177"
+    },
+    {
       "externalEventId": "ep_4634400001-P0030005P021020",
       "title": "D’FESTA THE ORIGIN in TOKYO",
       "artistNames": [],
@@ -4777,7 +4799,8 @@
       "date": "2027-01-13",
       "venue": "下北沢 CLUB251",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4620900001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4620900001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4592600001-P0030001P021001",
@@ -4820,7 +4843,8 @@
       "date": "2027-01-13",
       "venue": "MoN Takanawa Box1000",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021026"
+      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021026",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4630000001-P0030001P021001",
@@ -4998,6 +5022,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0044950001-P0030149P021001"
     },
     {
+      "externalEventId": "rss_barks_be-first-2days_20270116",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-01-16",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110177"
+    },
+    {
       "externalEventId": "rss_barks_glay_20270116",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -5055,6 +5090,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110085"
+    },
+    {
+      "externalEventId": "rss_barks_be-first-2days_20270117",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-01-17",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1110177"
     },
     {
       "externalEventId": "ep_4634400001-P0030010P021023",
@@ -6063,7 +6109,8 @@
       "date": "2027-01-26",
       "venue": "神戸国際会館 こくさいホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030027P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030027P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4600390001-P0030001P021001",
@@ -6133,7 +6180,8 @@
       "date": "2027-01-27",
       "venue": "神戸国際会館 こくさいホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1030640001-P0030354P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1030640001-P0030354P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0033350001-P0030619P021001",
@@ -7345,6 +7393,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0165920001-P0030790P021002"
+    },
+    {
+      "externalEventId": "rss_barks_be-first-2days_20270213",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-02-13",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1110177"
     },
     {
       "externalEventId": "fl_espdiploma_2027_20270213",
@@ -9583,6 +9642,17 @@
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/3301130001-P0030007P021003",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_be-first-2days_20270307",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-03-07",
+      "venue": "ベルーナドーム",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://barks.jp/news/1110177"
     },
     {
       "externalEventId": "rss_barks_fomare-3-puzzle_20270307",
@@ -12427,6 +12497,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4602430001-P0030011P021001"
     },
     {
+      "externalEventId": "rss_barks_be-first-2days_20270403",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-04-03",
+      "venue": "ベルーナドーム",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://barks.jp/news/1110177"
+    },
+    {
       "externalEventId": "fl_gmo_sonic_2027_20270403",
       "title": "GMO SONIC 2027",
       "artistNames": [],
@@ -12454,6 +12535,17 @@
       "venue": "南栄リース桜島広場 野外ステージ",
       "prefecture": "鹿児島県",
       "ticketUrl": "https://festival-life.com/festival/walk_inn_fes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_be-first-2days_20270404",
+      "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-04-04",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1110177"
     },
     {
       "externalEventId": "fl_brewingroove_2027_20270404",
@@ -12991,18 +13083,6 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4635140001-P0030001P021001"
     },
     {
-      "externalEventId": "ep_0084810001-P0030395P021001",
-      "title": "～清水ミチコ 40th BEST～「SHOW MUST GOING MY WAY」",
-      "artistNames": [
-        "清水ミチコ ゲスト:清水イチロウ"
-      ],
-      "date": "2027-04-14",
-      "venue": "たましんRISURU(立川市市民会館)大ホール",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030395P021001",
-      "genre": "ポップス"
-    },
-    {
       "externalEventId": "rss_barks_10feet-2027-1_20270414",
       "title": "10-FEET主催＜京都大作戦2027＞、オフィシャルサイトをリニューアル＋チケットのオフィシャル1次受付開始",
       "artistNames": [],
@@ -13103,6 +13183,18 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/3887490001-P0030046P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_0084810001-P0030395P021001",
+      "title": "清水ミチコ",
+      "artistNames": [
+        "清水ミチコ ゲスト:清水イチロウ"
+      ],
+      "date": "2027-04-14",
+      "venue": "たましんRISURU(立川市市民会館)大ホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030395P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3370760001-P0030069P021001",
