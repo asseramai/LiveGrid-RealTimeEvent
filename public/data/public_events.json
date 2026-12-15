@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:32:07+09:00",
+  "updatedAt": "2026-12-15T21:16:42+09:00",
   "events": [
     {
       "externalEventId": "ep_4635310001-P0030001P021001",
@@ -5131,6 +5131,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030474P021001"
     },
     {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270116",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-01-16",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
       "externalEventId": "ep_3771960001-P0030008P021003",
       "title": "大阪音楽大学 ミュージックビジネス専攻 presents",
       "artistNames": [
@@ -5271,6 +5282,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021013",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270117",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-01-17",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1110447"
     },
     {
       "externalEventId": "ep_4602020001-P0030004P021001",
@@ -6314,7 +6336,8 @@
       "date": "2027-01-28",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0827170003-P0030022P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0827170003-P0030022P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4610820001-P0030001P021001",
@@ -6966,6 +6989,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270206",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-02-06",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
       "externalEventId": "fl_dera_rock_2027_20270206",
       "title": "でらロックフェスティバル2027",
       "artistNames": [
@@ -7042,6 +7076,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/1672680001-P0030012P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270207",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-02-07",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1110447"
     },
     {
       "externalEventId": "ep_4615370001-P0030001P021001",
@@ -7291,6 +7336,17 @@
       "venue": "Billboard Live OSAKA",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0434550009-P0030326P021001"
+    },
+    {
+      "externalEventId": "rss_barks_zard-zardscreenharmony-35-10_20270210",
+      "title": "ZARD、フィルムコンサート＜ZARD Screen Harmony＞が35周年フィナーレとして約10年ぶり復活",
+      "artistNames": [
+        "ZARD"
+      ],
+      "date": "2027-02-10",
+      "venue": "札幌市教育文化会館",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1110456"
     },
     {
       "externalEventId": "ep_4455470001-P0030025P021001",
@@ -10777,6 +10833,17 @@
       "ticketUrl": "https://festival-life.com/festival/rumble_jag_2027"
     },
     {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270313",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-03-13",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
       "externalEventId": "fl_tenjin_ontaq_2027_20270313",
       "title": "TENJIN ONTAQ 2027",
       "artistNames": [],
@@ -10915,6 +10982,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030534P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270314",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-03-14",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1110447"
     },
     {
       "externalEventId": "ep_4511380001-P0030001P021009",
@@ -13238,6 +13316,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0727040001-P0030047P021001"
     },
     {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270410",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-04-10",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
       "externalEventId": "fl_synchronicity_2027_20270410",
       "title": "SYNCHRONICITY’27",
       "artistNames": [
@@ -13296,6 +13385,17 @@
       "prefecture": "沖縄県",
       "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030536P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270411",
+      "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
+      "artistNames": [
+        "STARGLOW"
+      ],
+      "date": "2027-04-11",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110447"
     },
     {
       "externalEventId": "ep_1385010001-P0030195P021001",
