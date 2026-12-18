@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:27:33+09:00",
+  "updatedAt": "2026-12-18T12:40:38+09:00",
   "events": [
     {
       "externalEventId": "ep_4642750001-P0030001P021001",
@@ -385,6 +385,17 @@
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/1398280001-P0030010P021003",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_penthouse-galacticcinema_20261219",
+      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
+      "artistNames": [
+        "Penthouse"
+      ],
+      "date": "2026-12-19",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110920"
     },
     {
       "externalEventId": "ep_4583460001-P0030001P021001",
@@ -5639,6 +5650,15 @@
       "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
+      "externalEventId": "ep_4637320001-P0030003P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-01-17",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030003P021020"
+    },
+    {
       "externalEventId": "ep_0382430002-P0030475P021001",
       "title": "HEY-SMITH",
       "artistNames": [
@@ -6542,6 +6562,15 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_4637320001-P0030010P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-01-24",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030010P021020"
+    },
+    {
       "externalEventId": "ep_0170540001-P0030472P021001",
       "title": "Hello! Project",
       "artistNames": [
@@ -6604,6 +6633,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/2301530001-P0030047P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_penthouse-galacticcinema_20270124",
+      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
+      "artistNames": [
+        "Penthouse"
+      ],
+      "date": "2027-01-24",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110920"
     },
     {
       "externalEventId": "ep_3685010001-P0030066P021001",
@@ -7316,6 +7356,15 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "ep_4637320001-P0030017P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-01-31",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030017P021020"
     },
     {
       "externalEventId": "ep_4601830002-P0030003P021001",
@@ -8110,6 +8159,15 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1109422"
+    },
+    {
+      "externalEventId": "ep_4637320001-P0030024P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-02-07",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030024P021020"
     },
     {
       "externalEventId": "ep_0382430002-P0030480P021001",
@@ -14952,7 +15010,8 @@
       "date": "2027-03-21",
       "venue": "GORILLA HALL OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3253500001-P0030085P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/3253500001-P0030085P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4454260001-P0030008P021001",
@@ -14961,7 +15020,8 @@
       "date": "2027-03-21",
       "venue": "名古屋ReNY limited",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4454260001-P0030008P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4454260001-P0030008P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4454260001-P0030011P021001",
@@ -14970,7 +15030,8 @@
       "date": "2027-03-21",
       "venue": "NAGOYA ReNY limited",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4454260001-P0030011P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4454260001-P0030011P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3779320001-P0030007P021001",
@@ -14979,7 +15040,8 @@
       "date": "2027-03-21",
       "venue": "能楽堂ホールtenjin9",
       "prefecture": "岡山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3779320001-P0030007P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3779320001-P0030007P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4203630001-P0030003P021002",
@@ -14996,7 +15058,8 @@
       "date": "2027-03-21",
       "venue": "神戸ワールド記念ホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4203630001-P0030003P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4203630001-P0030003P021002",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4643480001-P0030002P021001",
@@ -15012,7 +15075,8 @@
       "date": "2027-03-21",
       "venue": "SGC HALL ARIAKE",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4643480001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4643480001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4628710001-P0030001P021005",
@@ -15029,7 +15093,8 @@
       "date": "2027-03-21",
       "venue": "Shibuya LOVEZ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021005"
+      "ticketUrl": "https://eplus.jp/sf/detail/4628710001-P0030001P021005",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_2464050001-P0030019P021002",
@@ -15053,7 +15118,8 @@
       "date": "2027-03-21",
       "venue": "幕張メッセ国際展示場 1･2･3･4ホール",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2464050001-P0030019P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/2464050001-P0030019P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4635430001-P0030001P021001",
@@ -15064,7 +15130,8 @@
       "date": "2027-03-21",
       "venue": "下北沢CLUB Que",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4635430001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4635430001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0119680001-P0030120P021001",
@@ -15086,7 +15153,8 @@
       "date": "2027-03-21",
       "venue": "日本橋三井ホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4162650001-P0030006P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4162650001-P0030006P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4631920001-P0030001P021001",
@@ -15099,7 +15167,8 @@
       "date": "2027-03-21",
       "venue": "ライフピアいちじま大ホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4631920001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4631920001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4622350001-P0030001P021001",
@@ -15111,7 +15180,8 @@
       "date": "2027-03-21",
       "venue": "藍住町総合文化ホール",
       "prefecture": "徳島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4622350001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4622350001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4210100001-P0030002P021001",
@@ -15122,7 +15192,8 @@
       "date": "2027-03-21",
       "venue": "Veats Shibuya",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4210100001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4210100001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4618650001-P0030001P021001",
@@ -15133,7 +15204,8 @@
       "date": "2027-03-21",
       "venue": "サンシティ越谷市民ホール 大ホール",
       "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4618650001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4618650001-P0030001P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_0208380004-P0030242P021001",
@@ -15146,7 +15218,8 @@
       "date": "2027-03-21",
       "venue": "東京オペラシティコンサートホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0208380004-P0030242P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0208380004-P0030242P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0036090001-P0030618P021001",
@@ -15168,7 +15241,8 @@
       "date": "2027-03-21",
       "venue": "宇佐文化会館ウサノピア 大ホール",
       "prefecture": "大分県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4644430001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4644430001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_lunasea-2days-36_20270322",
@@ -16837,7 +16911,8 @@
       "date": "2027-04-04",
       "venue": "京都FANJ",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4647610001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4647610001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3809690001-P0030008P021001",
@@ -16848,7 +16923,8 @@
       "date": "2027-04-04",
       "venue": "雲州堂",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3809690001-P0030008P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3809690001-P0030008P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0557730001-P0030389P021001",
@@ -16859,7 +16935,20 @@
       "date": "2027-04-04",
       "venue": "仙台GIGS",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030389P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030389P021001",
+      "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_0006410001-P0030528P021001",
+      "title": "MISIA",
+      "artistNames": [
+        "MISIA"
+      ],
+      "date": "2027-04-04",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030528P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3491040001-P0030032P021001",
@@ -16870,7 +16959,8 @@
       "date": "2027-04-04",
       "venue": "名古屋 ハートランド",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3491040001-P0030032P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3491040001-P0030032P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4568330001-P0030003P021001",
@@ -16881,7 +16971,8 @@
       "date": "2027-04-04",
       "venue": "WWW X",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4568330001-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4568330001-P0030003P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_1385010001-P0030192P021001",
@@ -16892,7 +16983,8 @@
       "date": "2027-04-04",
       "venue": "国立代々木競技場 第一体育館",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/1385010001-P0030192P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1385010001-P0030192P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0121440001-P0030418P021002",
@@ -16903,7 +16995,8 @@
       "date": "2027-04-04",
       "venue": "広島上野学園ホール",
       "prefecture": "広島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0121440001-P0030418P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0121440001-P0030418P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0014090001-P0030476P021001",
@@ -16912,7 +17005,8 @@
       "date": "2027-04-04",
       "venue": "HEAVEN’S ROCK熊谷 VJ-1",
       "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0014090001-P0030476P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0014090001-P0030476P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3259940001-P0030009P021002",
@@ -16960,7 +17054,8 @@
       "date": "2027-04-04",
       "venue": "なんばHatch",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0011560001-P0030154P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0011560001-P0030154P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4649560001-P0030001P021001",
@@ -16985,7 +17080,8 @@
       "date": "2027-04-04",
       "venue": "Spotify O-nest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4631860001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4631860001-P0030001P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4640100001-P0030001P021001",
@@ -16996,7 +17092,8 @@
       "date": "2027-04-04",
       "venue": "MT Milly’s",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640100001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640100001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3942070007-P0030035P021002",
@@ -17033,7 +17130,8 @@
       "date": "2027-04-04",
       "venue": "新潟県民会館 大ホール",
       "prefecture": "新潟県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030386P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030386P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0557730001-P0030389P021002",
@@ -18487,6 +18585,17 @@
       "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
+      "externalEventId": "rss_barks_penthouse-galacticcinema_20270616",
+      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
+      "artistNames": [
+        "Penthouse"
+      ],
+      "date": "2027-06-16",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1110920"
+    },
+    {
       "externalEventId": "rss_barks_8th-2027-4_20270616",
       "title": "レキシ、8thフルアルバム『レキハ』を2027年4月リリース＋来春より全国ホールツアー開催も",
       "artistNames": [
@@ -18496,6 +18605,17 @@
       "venue": "メインホール",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1110619"
+    },
+    {
+      "externalEventId": "rss_barks_penthouse-galacticcinema_20270617",
+      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
+      "artistNames": [
+        "Penthouse"
+      ],
+      "date": "2027-06-17",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110920"
     },
     {
       "externalEventId": "rss_barks_direngrey-21-30-2027-4_20270620",
@@ -18903,6 +19023,17 @@
       "venue": "Zepp DiverCity",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_penthouse-galacticcinema_20271217",
+      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
+      "artistNames": [
+        "Penthouse"
+      ],
+      "date": "2027-12-17",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110920"
     }
   ]
 }
