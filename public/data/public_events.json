@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:40:38+09:00",
+  "updatedAt": "2026-12-18T20:27:07+09:00",
   "events": [
     {
       "externalEventId": "ep_4642750001-P0030001P021001",
@@ -1209,12 +1209,12 @@
     },
     {
       "externalEventId": "rss_barks_event_20261222",
-      "title": "『桑田佳祐歌詞集』本日発売。掲載順に楽曲を楽しめるプレイリスト公開も",
+      "title": "『桑田佳祐歌詞集』発売記念に歌詞世界を楽しむ「短編歌詞動画」公開",
       "artistNames": [],
       "date": "2026-12-22",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://barks.jp/news/1110501"
+      "ticketUrl": "https://barks.jp/news/1111045"
     },
     {
       "externalEventId": "ep_4578230001-P0030001P021001",
@@ -1457,12 +1457,12 @@
     },
     {
       "externalEventId": "rss_barks_event_20261223",
-      "title": "『桑田佳祐歌詞集』本日発売。掲載順に楽曲を楽しめるプレイリスト公開も",
+      "title": "『桑田佳祐歌詞集』発売記念に歌詞世界を楽しむ「短編歌詞動画」公開",
       "artistNames": [],
       "date": "2026-12-23",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://barks.jp/news/1110501"
+      "ticketUrl": "https://barks.jp/news/1111045"
     },
     {
       "externalEventId": "rss_barks_backnumber_20261223",
@@ -1776,6 +1776,17 @@
       "venue": "シアタークリエ",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4314930004-P0030005P021005"
+    },
+    {
+      "externalEventId": "rss_barks_scandal-stayholy_20261224",
+      "title": "SCANDAL、最新ライブ映像作品より「Stay Holy」公開",
+      "artistNames": [
+        "SCANDAL"
+      ],
+      "date": "2026-12-24",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1110990"
     },
     {
       "externalEventId": "ep_1682650001-P0030163P021001",
@@ -2656,12 +2667,12 @@
     },
     {
       "externalEventId": "rss_barks_event_20261228",
-      "title": "『桑田佳祐歌詞集』本日発売。掲載順に楽曲を楽しめるプレイリスト公開も",
+      "title": "『桑田佳祐歌詞集』発売記念に歌詞世界を楽しむ「短編歌詞動画」公開",
       "artistNames": [],
       "date": "2026-12-28",
       "venue": "横浜アリーナ",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://barks.jp/news/1110501"
+      "ticketUrl": "https://barks.jp/news/1111045"
     },
     {
       "externalEventId": "ep_4624260001-P0030001P021001",
@@ -3302,12 +3313,12 @@
     },
     {
       "externalEventId": "rss_barks_event_20261230",
-      "title": "『桑田佳祐歌詞集』本日発売。掲載順に楽曲を楽しめるプレイリスト公開も",
+      "title": "『桑田佳祐歌詞集』発売記念に歌詞世界を楽しむ「短編歌詞動画」公開",
       "artistNames": [],
       "date": "2026-12-30",
       "venue": "横浜アリーナ",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://barks.jp/news/1110501"
+      "ticketUrl": "https://barks.jp/news/1111045"
     },
     {
       "externalEventId": "ep_4624250001-P0030001P021001",
@@ -3692,12 +3703,12 @@
     },
     {
       "externalEventId": "rss_barks_event_20261231",
-      "title": "『桑田佳祐歌詞集』本日発売。掲載順に楽曲を楽しめるプレイリスト公開も",
+      "title": "『桑田佳祐歌詞集』発売記念に歌詞世界を楽しむ「短編歌詞動画」公開",
       "artistNames": [],
       "date": "2026-12-31",
       "venue": "横浜アリーナ",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://barks.jp/news/1110501"
+      "ticketUrl": "https://barks.jp/news/1111045"
     },
     {
       "externalEventId": "ep_4636220001-P0030001P021001",
@@ -6546,7 +6557,8 @@
       "date": "2027-01-24",
       "venue": "Veats Shibuya",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2222150001-P0030115P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2222150001-P0030115P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4608840001-P0030001P021001",
@@ -6568,7 +6580,8 @@
       "date": "2027-01-24",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030010P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030010P021020",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_0170540001-P0030472P021001",
@@ -10920,6 +10933,45 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "ep_4650910001-P0030001P021001",
+      "title": "Hyper Luv Pop 2027",
+      "artistNames": [
+        "8otto",
+        "Apes",
+        "たま実",
+        "古山菜の花",
+        "水平線",
+        "設計図",
+        "CRAZY BLUES",
+        "deddecay",
+        "Highvvater",
+        "iVy",
+        "moreru",
+        "Nagakumo",
+        "sickufo",
+        "Sundae May Club",
+        "SYAYOS",
+        "toddle",
+        "wanbed",
+        "インナージャーニー",
+        "オートコード",
+        "おそロシア革命",
+        "おとなりにぎんが計画",
+        "ゴリラ祭ーズ",
+        "ハシリコミーズ",
+        "フー",
+        "ドゥ",
+        "ユー",
+        "ラブ",
+        "ベランダ",
+        "モーモールルギャバン"
+      ],
+      "date": "2027-02-28",
+      "venue": "LIVE HOUSE ANIMA 他4会場",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/4650910001-P0030001P021001"
+    },
+    {
       "externalEventId": "ep_2093580001-P0030015P021001",
       "title": "オク･テギョン",
       "artistNames": [
@@ -11007,6 +11059,19 @@
       "prefecture": "岐阜県",
       "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030028P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "ep_3990070001-P0030012P021001",
+      "title": "藤田茜シーズン2 定期集会だよ藤田さん 2027 冬",
+      "artistNames": [
+        "藤田茜",
+        "ゲスト",
+        "夏吉ゆうこ"
+      ],
+      "date": "2027-02-28",
+      "venue": "秋葉原ハンドレッド2",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/3990070001-P0030012P021001"
     },
     {
       "externalEventId": "ep_3291800001-P0030065P021001",
@@ -17935,6 +18000,22 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_2052600001-P0030035P021001",
+      "title": "IROCKS STAND BY LACCO TOWE 2027",
+      "artistNames": [
+        "LACCO TOWER",
+        "Anna",
+        "KAKASHI",
+        "こぴ",
+        "The Gentle Flower.",
+        "秀吉"
+      ],
+      "date": "2027-04-16",
+      "venue": "メガネのイタガキ文化ホール伊勢崎 大ホール",
+      "prefecture": "群馬県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2052600001-P0030035P021001"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030392P021001",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -18159,6 +18240,28 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3370760001-P0030070P021001"
     },
     {
+      "externalEventId": "ep_2052600001-P0030035P021002",
+      "title": "IROCKS STAND BY LACCO TOWE 2027",
+      "artistNames": [
+        "LACCO TOWER",
+        "a flood of circle",
+        "アルルカン",
+        "9mm Parabellum Bullet",
+        "シンガーズハイ",
+        "DJガッツいわせ with スベリィ",
+        "マーキュリー",
+        "THE BACK HORN",
+        "ABSTRACT MASH",
+        "まとくらぶ",
+        "Rhythmic Toy World",
+        "忘れらんねえよ"
+      ],
+      "date": "2027-04-17",
+      "venue": "メガネのイタガキ文化ホール伊勢崎 大ホール",
+      "prefecture": "群馬県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2052600001-P0030035P021002"
+    },
+    {
       "externalEventId": "ep_4467590001-P0030002P021003",
       "title": "Orion Island Waves",
       "artistNames": [],
@@ -18209,6 +18312,30 @@
       "venue": "ハーモニーランド フェスティバルステージ",
       "prefecture": "大分県",
       "ticketUrl": "https://eplus.jp/sf/detail/4495420001-P0030004P021002"
+    },
+    {
+      "externalEventId": "ep_2052600001-P0030036P021002",
+      "title": "IROCKS STAND BY LACCO TOWE 2027",
+      "artistNames": [
+        "LACCO TOWER",
+        "アルカラ",
+        "UNCHAIN",
+        "片平里菜",
+        "SHAKALABBITS",
+        "DJガッツいわせ with スベリィ",
+        "マーキュリー",
+        "バックドロップシンデレラ",
+        "ビレッジマンズストア",
+        "BRADIO",
+        "LEGO BIG MORL",
+        "最新の出演者情報",
+        "www.irocks.jp",
+        "IROCKS2027"
+      ],
+      "date": "2027-04-18",
+      "venue": "メガネのイタガキ文化ホール伊勢崎 大ホール",
+      "prefecture": "群馬県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2052600001-P0030036P021002"
     },
     {
       "externalEventId": "ep_3809690001-P0030009P021001",
@@ -18737,6 +18864,17 @@
       "venue": "東京ガーデンシアター",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110320"
+    },
+    {
+      "externalEventId": "rss_barks_scandal-stayholy_20270821",
+      "title": "SCANDAL、最新ライブ映像作品より「Stay Holy」公開",
+      "artistNames": [
+        "SCANDAL"
+      ],
+      "date": "2027-08-21",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1110990"
     },
     {
       "externalEventId": "rss_barks_backnumber_20270902",
