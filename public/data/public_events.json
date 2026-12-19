@@ -1,382 +1,6 @@
 {
-  "updatedAt": "2026-12-19T21:48:07+09:00",
+  "updatedAt": "2026-12-20T08:21:24+09:00",
   "events": [
-    {
-      "externalEventId": "ep_4622750001-P0030001P021001",
-      "title": "「MIRROR vs ATATA」",
-      "artistNames": [
-        "MIRROR",
-        "ATATA"
-      ],
-      "date": "2026-12-19",
-      "venue": "shimokitazawa ERA",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4622750001-P0030001P021001",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "ep_2582290001-P0030099P021001",
-      "title": "826aska",
-      "artistNames": [
-        "826aska"
-      ],
-      "date": "2026-12-19",
-      "venue": "PLUSWIN HALL OSAKA",
-      "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2582290001-P0030099P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "fl_citygarden_machida_2026_20261219",
-      "title": "CITY GARDEN in MACHIDA",
-      "artistNames": [],
-      "date": "2026-12-19",
-      "venue": "町田市民ホール",
-      "prefecture": "神奈川県",
-      "ticketUrl": "https://festival-life.com/festival/citygarden_machida_2026"
-    },
-    {
-      "externalEventId": "rss_barks_glay_20261219",
-      "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
-      "artistNames": [
-        "GLAY"
-      ],
-      "date": "2026-12-19",
-      "venue": "マリンメッセ福岡",
-      "prefecture": "福岡県",
-      "ticketUrl": "https://barks.jp/news/1109422"
-    },
-    {
-      "externalEventId": "ep_4311750001-P0030002P021001",
-      "title": "IWA ROCK",
-      "artistNames": [
-        "ROTTENGRAFFTY"
-      ],
-      "date": "2026-12-19",
-      "venue": "Zepp DiverCity TOKYO",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4311750001-P0030002P021001"
-    },
-    {
-      "externalEventId": "rss_barks_jo0ji_20261219",
-      "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
-      "artistNames": [
-        "jo0ji"
-      ],
-      "date": "2026-12-19",
-      "venue": "Zepp DiverCity",
-      "prefecture": "東京都",
-      "ticketUrl": "https://barks.jp/news/1110010"
-    },
-    {
-      "externalEventId": "ep_4623740002-P0030002P021005",
-      "title": "KEN",
-      "artistNames": [
-        "KEN"
-      ],
-      "date": "2026-12-19",
-      "venue": "P.O.南青山ホール",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4623740002-P0030002P021005"
-    },
-    {
-      "externalEventId": "ep_4191640001-P0030013P021001",
-      "title": "Louis(from Natural Lag)",
-      "artistNames": [],
-      "date": "2026-12-19",
-      "venue": "KINGSX",
-      "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4191640001-P0030013P021001",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "rss_barks_lunasea-2days-36_20261219",
-      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
-      "artistNames": [
-        "LUNA SEA"
-      ],
-      "date": "2026-12-19",
-      "venue": "神戸ワールド記念ホール",
-      "prefecture": "兵庫県",
-      "ticketUrl": "https://barks.jp/news/1109944"
-    },
-    {
-      "externalEventId": "ep_2029630001-P0030587P021001",
-      "title": "MARQUEE祭",
-      "artistNames": [
-        "NORMiL",
-        "JAPANARIZM",
-        "I’Rink",
-        "エラバレシ",
-        "ピュアリーモンスター",
-        "MATE×MATE!",
-        "センチメンタル喫茶",
-        "EcruRare",
-        "vVibe!"
-      ],
-      "date": "2026-12-19",
-      "venue": "Spotify O-Crest",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2029630001-P0030587P021001",
-      "genre": "アイドル"
-    },
-    {
-      "externalEventId": "fl_merry_rock_parade_2026_20261219",
-      "title": "MERRY ROCK PARADE 2026",
-      "artistNames": [
-        "10-FEET",
-        "ヤバイTシャツ屋さん",
-        "Crossfaith",
-        "パスピエ",
-        "BRADIO",
-        "KEYTALK",
-        "オーラル",
-        "THE ORAL CIGARETTES"
-      ],
-      "date": "2026-12-19",
-      "venue": "ポートメッセなごや",
-      "prefecture": "愛知県",
-      "ticketUrl": "https://festival-life.com/festival/merry_rock_parade_2026"
-    },
-    {
-      "externalEventId": "ep_1398280001-P0030010P021003",
-      "title": "MERRY ROCK PARADE 2026",
-      "artistNames": [
-        "coldrain",
-        "HEY-SMITH",
-        "ヤバイTシャツ屋さん",
-        "10-FEET",
-        "あいみょん",
-        "氣志團",
-        "Saucy Dog",
-        "SiM",
-        "SHE’S",
-        "sumika",
-        "Tele",
-        "Nothing’s Carved In Stone",
-        "BIGMAMA",
-        "Fear",
-        "and Loathing in Las Vegas",
-        "BLUE ENCOUNT",
-        "My Hair is Bad",
-        "マルシィ",
-        "WurtS",
-        "Arakezuri",
-        "UNFAIR RULE",
-        "おとなりにぎんが計画",
-        "Cloudy",
-        "しな",
-        "BILLY BOO",
-        "plenty",
-        "Broken my toybox",
-        "WHITE ASH",
-        "yutori",
-        "Lavt",
-        "レトロリロン"
-      ],
-      "date": "2026-12-19",
-      "venue": "ポートメッセなごや1号館～3号館",
-      "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1398280001-P0030010P021003",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "rss_barks_penthouse-galacticcinema_20261219",
-      "title": "Penthouse、アリーナワンマン＜Galactic Cinema＞追加公演決定",
-      "artistNames": [
-        "Penthouse",
-        "CLAN QUEEN"
-      ],
-      "date": "2026-12-19",
-      "venue": "東京ガーデンシアター",
-      "prefecture": "東京都",
-      "ticketUrl": "https://barks.jp/news/1110920"
-    },
-    {
-      "externalEventId": "ep_4583460001-P0030001P021001",
-      "title": "PLUE ONEMAN ”青のラブストーリー”",
-      "artistNames": [
-        "PLUE"
-      ],
-      "date": "2026-12-19",
-      "venue": "FEVER",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4583460001-P0030001P021001",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "ep_0038920001-P0030653P021003",
-      "title": "SCOOBIE DO",
-      "artistNames": [
-        "SCOOBIE DO"
-      ],
-      "date": "2026-12-19",
-      "venue": "岡山CRAZYMAMA 2nd Room",
-      "prefecture": "岡山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0038920001-P0030653P021003",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "ep_4378700001-P0030009P021001",
-      "title": "SO×DY",
-      "artistNames": [
-        "SO×DY"
-      ],
-      "date": "2026-12-19",
-      "venue": "京都磔磔",
-      "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4378700001-P0030009P021001",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "ep_4412210002-P0030002P021001",
-      "title": "To the NEXT→ -FAB-",
-      "artistNames": [
-        "いかさん",
-        "伊礼亮",
-        "神谷玲",
-        "clear",
-        "夏代孝明",
-        "nero",
-        "ピコ",
-        "ぽむ",
-        "ホロホロ鳥"
-      ],
-      "date": "2026-12-19",
-      "venue": "CLUB SEATA",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4412210002-P0030002P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "ep_3317830001-P0030060P021001",
-      "title": "WATWING",
-      "artistNames": [
-        "WATWING"
-      ],
-      "date": "2026-12-19",
-      "venue": "竹芝ニューピアホール",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3317830001-P0030060P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "ep_0094440001-P0030532P021001",
-      "title": "ガガガSP",
-      "artistNames": [
-        "ガガガSP",
-        "アイアムアイ",
-        "四星球",
-        "セックスマシーン!!",
-        "タイガーリー",
-        "花男",
-        "フリージアン",
-        "流血ブリザード",
-        "山本聡",
-        "タカダスマイル"
-      ],
-      "date": "2026-12-19",
-      "venue": "HarborStudio",
-      "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0094440001-P0030532P021001",
-      "genre": "パンク・ラウド"
-    },
-    {
-      "externalEventId": "ep_4567690001-P0030001P021001",
-      "title": "ベイビーブー",
-      "artistNames": [
-        "ベイビーブー"
-      ],
-      "date": "2026-12-19",
-      "venue": "きゅりあん 大ホール",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4567690001-P0030001P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "ep_3744210001-P0030005P021001",
-      "title": "ラジ友プレゼンツ まっぴーバースデーパーティー2026",
-      "artistNames": [
-        "<昼の部>",
-        "<夜の部>"
-      ],
-      "date": "2026-12-19",
-      "venue": "雷5656会館 ときわホール",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3744210001-P0030005P021001",
-      "genre": "アニソン・声優"
-    },
-    {
-      "externalEventId": "ep_0017970001-P0030177P021001",
-      "title": "佐藤竹善",
-      "artistNames": [
-        "佐藤竹善"
-      ],
-      "date": "2026-12-19",
-      "venue": "THE CLUB NAGASAKI",
-      "prefecture": "長崎県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0017970001-P0030177P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "rss_barks_43-al-15thanniversarybest_20261219",
-      "title": "家入レオ、全43曲のタイアップ曲を収録したベストAL『15th Anniversary Best』発売決定",
-      "artistNames": [
-        "家入レオ"
-      ],
-      "date": "2026-12-19",
-      "venue": "豊洲PIT",
-      "prefecture": "東京都",
-      "ticketUrl": "https://barks.jp/news/1110025"
-    },
-    {
-      "externalEventId": "ep_4598600001-P0030001P021001",
-      "title": "東野純直 X’mas LIVE 2026 with Friends From 音GRAPH",
-      "artistNames": [
-        "東野純直"
-      ],
-      "date": "2026-12-19",
-      "venue": "Live House Hearts",
-      "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4598600001-P0030001P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "ep_0234910001-P0030023P021001",
-      "title": "松平健",
-      "artistNames": [
-        "松平健"
-      ],
-      "date": "2026-12-19",
-      "venue": "ザ･ヒロサワ･シティ会館 大ホール",
-      "prefecture": "茨城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0234910001-P0030023P021001",
-      "genre": "ポップス"
-    },
-    {
-      "externalEventId": "ep_4636000001-P0030001P021001",
-      "title": "湊あかね",
-      "artistNames": [
-        "湊あかね"
-      ],
-      "date": "2026-12-19",
-      "venue": "A Talk Club WOOFER",
-      "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4636000001-P0030001P021001",
-      "genre": "ロック"
-    },
-    {
-      "externalEventId": "ep_4594680001-P0030001P021001",
-      "title": "荒川夏蓮 クリスマスライブショー",
-      "artistNames": [
-        "荒川夏蓮"
-      ],
-      "date": "2026-12-19",
-      "venue": "祇園JTN",
-      "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4594680001-P0030001P021001",
-      "genre": "ポップス"
-    },
     {
       "externalEventId": "ep_4629890001-P0030002P021001",
       "title": "&lt;12/20&gt;すとろべりーめもりー Vol.10th anniversary ディレイ･ビューイング",
@@ -1988,7 +1612,9 @@
         "ヤングスキニー",
         "UNICORN",
         "RADIO KINGDOM ～You are my buddy～",
-        "スペシャルバンド"
+        "スペシャルバンド",
+        "また",
+        "12月27日（日）18:30か"
       ],
       "date": "2026-12-26",
       "venue": "インテックス大阪",
@@ -4520,6 +4146,233 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_4647780001-P0030001P021001",
+      "title": "“NEW YAER ONE-MAN LIVE「今年も奪いにいきます2027」”",
+      "artistNames": [
+        "東京花嫁"
+      ],
+      "date": "2027-01-05",
+      "venue": "西荻BETTYROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4647780001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4647400001-P0030001P021001",
+      "title": "Admさん新春コピーバンド大会 2027 2日目",
+      "artistNames": [
+        "Vo:石栗",
+        "Ba:安田もん",
+        "怪盗モノマネBAND",
+        "デッドボール",
+        "G:Takeshi",
+        "Dr:なっちゃん",
+        "オーシャンズ",
+        "ささけん(スランプガール)と仲間たち"
+      ],
+      "date": "2027-01-05",
+      "venue": "池袋LiveGarage Adm",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4647400001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4233610001-P0030037P021001",
+      "title": "IMATANIZM",
+      "artistNames": [
+        "カナタ×the cibo"
+      ],
+      "date": "2027-01-05",
+      "venue": "ALMIGHTY",
+      "prefecture": "広島県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4233610001-P0030037P021001"
+    },
+    {
+      "externalEventId": "ep_4621510001-P0030001P021001",
+      "title": "KAITO",
+      "artistNames": [
+        "KAITO"
+      ],
+      "date": "2027-01-05",
+      "venue": "白金高輪 セレネスタジオ SELENE b2",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4621510001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_3853050001-P0030045P021001",
+      "title": "NANIMONO",
+      "artistNames": [
+        "NANIMONO"
+      ],
+      "date": "2027-01-05",
+      "venue": "Zepp DiverCity(TOKYO)",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/3853050001-P0030045P021001"
+    },
+    {
+      "externalEventId": "ep_4314930004-P0030006P021018",
+      "title": "Naoto Kaiho Concert “ever after”",
+      "artistNames": [
+        "レギュラーキャスト:海宝直人",
+        "井上花菜",
+        "蟹々々エミ",
+        "感音",
+        "斎藤准一郎",
+        "清水彩花",
+        "高橋莉瑚",
+        "村井成仁",
+        "スペシャルゲスト(五十音順):",
+        "[sun]",
+        "清水美依紗",
+        "ルミーナ",
+        "[mon]",
+        "5[tue]",
+        "朝夏まなと",
+        "昆夏美"
+      ],
+      "date": "2027-01-05",
+      "venue": "シアタークリエ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4314930004-P0030006P021018"
+    },
+    {
+      "externalEventId": "ep_2490090001-P0030229P021001",
+      "title": "TENDOUJI",
+      "artistNames": [
+        "TENDOUJI"
+      ],
+      "date": "2027-01-05",
+      "venue": "livehouse nano",
+      "prefecture": "京都府",
+      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030229P021001"
+    },
+    {
+      "externalEventId": "ep_2490090001-P0030230P021001",
+      "title": "TENDOUJI",
+      "artistNames": [
+        "TENDOUJI"
+      ],
+      "date": "2027-01-05",
+      "venue": "岡山PEPPERLAND",
+      "prefecture": "岡山県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030230P021001"
+    },
+    {
+      "externalEventId": "ep_4646630001-P0030001P021001",
+      "title": "UNTIL’D ASH presents THREEMAN  『新春絢爛』",
+      "artistNames": [
+        "UNTIL’D ASH",
+        "GERTENA",
+        "MeltyCΛlt"
+      ],
+      "date": "2027-01-05",
+      "venue": "今池 CLUB 3STAR",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4646630001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4469550002-P0030005P021001",
+      "title": "ナナコロビヤオキ",
+      "artistNames": [
+        "ナナコロビヤオキ"
+      ],
+      "date": "2027-01-05",
+      "venue": "Zepp Shinjuku (TOKYO)",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4469550002-P0030005P021001"
+    },
+    {
+      "externalEventId": "ep_2695110001-P0030004P021001",
+      "title": "まみれた",
+      "artistNames": [
+        "まみれた",
+        "アーバンギャルド"
+      ],
+      "date": "2027-01-05",
+      "venue": "EDGE ikebukuro",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/2695110001-P0030004P021001"
+    },
+    {
+      "externalEventId": "ep_4641090001-P0030001P021001",
+      "title": "ヤミテラ",
+      "artistNames": [
+        "ヤミテラ"
+      ],
+      "date": "2027-01-05",
+      "venue": "BlackHole",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4641090001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_2126730001-P0030018P021001",
+      "title": "ラブリーサマーちゃん",
+      "artistNames": [
+        "ラブリーサマーちゃん"
+      ],
+      "date": "2027-01-05",
+      "venue": "大阪府･心斎橋Music Club JANUS",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/2126730001-P0030018P021001"
+    },
+    {
+      "externalEventId": "ep_0011560001-P0030156P021001",
+      "title": "嘉門タツオ",
+      "artistNames": [
+        "嘉門タツオ"
+      ],
+      "date": "2027-01-05",
+      "venue": "東大阪市文化創造館多目的室",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0011560001-P0030156P021001"
+    },
+    {
+      "externalEventId": "ep_0011560001-P0030153P021001",
+      "title": "嘉門タツオ",
+      "artistNames": [
+        "嘉門タツオ"
+      ],
+      "date": "2027-01-05",
+      "venue": "東大阪市文化創造館ジャトーハーモニー小ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0011560001-P0030153P021001"
+    },
+    {
+      "externalEventId": "ep_2481820001-P0030121P021001",
+      "title": "宮川大聖",
+      "artistNames": [
+        "宮川大聖"
+      ],
+      "date": "2027-01-05",
+      "venue": "Zepp Haneda(TOKYO)",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/2481820001-P0030121P021001"
+    },
+    {
+      "externalEventId": "ep_2974560001-P0030108P021001",
+      "title": "宮本浩次",
+      "artistNames": [
+        "宮本浩次"
+      ],
+      "date": "2027-01-05",
+      "venue": "クロコくんホール(日本ガイシホール)",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2974560001-P0030108P021001"
+    },
+    {
+      "externalEventId": "ep_0256520001-P0030034P021003",
+      "title": "新春!南吠える!!",
+      "artistNames": [
+        "<1",
+        "5(火)>",
+        "木村充揮",
+        "近藤房之助",
+        "香西かおり"
+      ],
+      "date": "2027-01-05",
+      "venue": "BIGCAT",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0256520001-P0030034P021003"
+    },
+    {
       "externalEventId": "ep_4628840001-P0030002P021001",
       "title": "AMPTAKx侵略計画レインボーロード中93%～REVIVAL～ ライブ･ビューイング",
       "artistNames": [
@@ -6279,6 +6132,15 @@
       "genre": "アイドル"
     },
     {
+      "externalEventId": "ep_4637320001-P0030005P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-01-19",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030005P021020"
+    },
+    {
       "externalEventId": "ep_0382430002-P0030476P021001",
       "title": "HEY-SMITH",
       "artistNames": [
@@ -7245,6 +7107,15 @@
       "genre": "パンク・ラウド"
     },
     {
+      "externalEventId": "ep_4637320001-P0030012P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-01-26",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030012P021020"
+    },
+    {
       "externalEventId": "ep_4455470001-P0030022P021001",
       "title": "Zeke Deux",
       "artistNames": [
@@ -8029,6 +7900,15 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030026P021020"
     },
     {
+      "externalEventId": "ep_4637320001-P0030019P021020",
+      "title": "Heartrium 賀喜遥香 個展",
+      "artistNames": [],
+      "date": "2027-02-02",
+      "venue": "GALLERY X BY PARCO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030019P021020"
+    },
+    {
       "externalEventId": "ep_4635890001-P0030001P021001",
       "title": "tami × muro presents 『WINNER 1000 FES』",
       "artistNames": [
@@ -8458,6 +8338,17 @@
       "ticketUrl": "https://barks.jp/news/1110447"
     },
     {
+      "externalEventId": "rss_barks_super-dragon-2nd-star-mv-2027_20270206",
+      "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
+      "artistNames": [
+        "SUPER★DRAGON"
+      ],
+      "date": "2027-02-06",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111204"
+    },
+    {
       "externalEventId": "ep_3967990001-P0030002P021001",
       "title": "TAKE A BATH !!!",
       "artistNames": [
@@ -8807,6 +8698,19 @@
       "venue": "大宮ソニックシティ 大ホール",
       "prefecture": "埼玉県",
       "ticketUrl": "https://eplus.jp/sf/detail/3637880001-P0030017P021001"
+    },
+    {
+      "externalEventId": "ep_0384580002-P0030010P021001",
+      "title": "【追加公演】Stick Men",
+      "artistNames": [
+        "Tony Levin",
+        "Pat Mastelotto",
+        "Markus Reuter"
+      ],
+      "date": "2027-02-09",
+      "venue": "Billboard Live TOKYO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0384580002-P0030010P021001"
     },
     {
       "externalEventId": "ep_4634400001-P0030033P021020",
@@ -9435,6 +9339,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_super-dragon-2nd-star-mv-2027_20270214",
+      "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
+      "artistNames": [
+        "SUPER★DRAGON"
+      ],
+      "date": "2027-02-14",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111204"
+    },
+    {
       "externalEventId": "ep_2490090001-P0030269P021001",
       "title": "TENDOUJI",
       "artistNames": [
@@ -9683,7 +9598,8 @@
         "亮平",
         "ManhattanDayBreak",
         "ミケ",
-        "mag."
+        "mag.",
+        "黎-KURO-椿"
       ],
       "date": "2027-02-16",
       "venue": "心斎橋soma",
@@ -10272,6 +10188,15 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "fl_koka_fes_2027_20270220",
+      "title": "Kagoshima見っどナイト presents コカフェス2027",
+      "artistNames": [],
+      "date": "2027-02-20",
+      "venue": "SSプラザせんだい",
+      "prefecture": "鹿児島県",
+      "ticketUrl": "https://festival-life.com/festival/koka_fes_2027"
+    },
+    {
       "externalEventId": "ep_4644940001-P0030001P021001",
       "title": "Output Revolution 1部",
       "artistNames": [
@@ -10712,6 +10637,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030046P021023"
     },
     {
+      "externalEventId": "ep_4370560001-P0030009P021001",
+      "title": "TALK&amp;LIVE ザ･ゴールデンステージ produced by Japanet",
+      "artistNames": [
+        "藤あや子"
+      ],
+      "date": "2027-02-23",
+      "venue": "HAPPINESS ARENA",
+      "prefecture": "長崎県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4370560001-P0030009P021001"
+    },
+    {
       "externalEventId": "ep_3685010001-P0030068P021001",
       "title": "The Ravens",
       "artistNames": [
@@ -10794,7 +10730,9 @@
         "秘めごと",
         "セブンス",
         "ベガ",
-        "and more..."
+        "and more...",
+        "終活クラブ",
+        "Broken my toybox"
       ],
       "date": "2027-02-23",
       "venue": "なんばHatch",
@@ -11629,6 +11567,18 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_4653160001-P0030001P021001",
+      "title": "kobore / Cloudy",
+      "artistNames": [
+        "kobore",
+        "Cloudy"
+      ],
+      "date": "2027-03-02",
+      "venue": "水戸LIGHT HOUSE",
+      "prefecture": "茨城県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4653160001-P0030001P021001"
+    },
+    {
       "externalEventId": "ep_4569190001-P0030011P021001",
       "title": "NICOLAS ONEMAN TOUR 2026-2027",
       "artistNames": [],
@@ -11708,6 +11658,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030799P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_0723550001-P0030159P021001",
+      "title": "セックスマシーン!!",
+      "artistNames": [
+        "セックスマシーン!!"
+      ],
+      "date": "2027-03-02",
+      "venue": "KOBE BLUEPORT",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0723550001-P0030159P021001"
     },
     {
       "externalEventId": "ep_4637410001-P0030001P021001",
@@ -15279,11 +15240,38 @@
     {
       "externalEventId": "fl_skyfes_2027_20270319",
       "title": "HY SKY Fes 2027 &前夜祭",
-      "artistNames": [],
+      "artistNames": [
+        "DAY1には",
+        "ano",
+        "キタニタツヤ",
+        "ゴスペラーズ",
+        "チョコレートプラネット",
+        "DAY2には",
+        "HY",
+        "OZworld",
+        "GADORO",
+        "肝高の阿麻和利",
+        "女王蜂",
+        "中島美嘉"
+      ],
       "date": "2027-03-19",
       "venue": "沖縄県総合運動公園 多目的広場",
       "prefecture": "沖縄県",
       "ticketUrl": "https://festival-life.com/festival/skyfes_2027"
+    },
+    {
+      "externalEventId": "fl_jazz_not_only_jazz_2027-2_20270319",
+      "title": "JAZZ NOT ONLY JAZZ Ⅲ 東京",
+      "artistNames": [
+        "Hiatus Kaiyote",
+        "アイナ・ジ・エンド",
+        "UA",
+        "田島貴男"
+      ],
+      "date": "2027-03-19",
+      "venue": "東京国際フォーラム ホールA",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/jazz_not_only_jazz_2027-2"
     },
     {
       "externalEventId": "ep_0209180001-P0030010P021002",
@@ -16258,6 +16246,185 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3681710001-P0030014P021001"
     },
     {
+      "externalEventId": "fl_jazz_not_only_jazz_2027_20270323",
+      "title": "JAZZ NOT ONLY JAZZ Ⅲ 神戸",
+      "artistNames": [
+        "Hiatus Kaiyote",
+        "アイナ・ジ・エンド",
+        "UA",
+        "田島貴男"
+      ],
+      "date": "2027-03-23",
+      "venue": "神戸国際会館こくさいホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://festival-life.com/festival/jazz_not_only_jazz_2027"
+    },
+    {
+      "externalEventId": "ep_0209180001-P0030011P021002",
+      "title": "MR.JIMMY",
+      "artistNames": [
+        "MR.JIMMY"
+      ],
+      "date": "2027-03-23",
+      "venue": "原宿クロコダイル",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0209180001-P0030011P021002"
+    },
+    {
+      "externalEventId": "ep_2367220001-P0030118P021001",
+      "title": "Saucy Dog",
+      "artistNames": [
+        "Saucy Dog"
+      ],
+      "date": "2027-03-23",
+      "venue": "奈良NEVERLAND",
+      "prefecture": "奈良県",
+      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030118P021001"
+    },
+    {
+      "externalEventId": "ep_4645950001-P0030001P021001",
+      "title": "Swim Deep",
+      "artistNames": [
+        "and more"
+      ],
+      "date": "2027-03-23",
+      "venue": "FEVER",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4645950001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_3166860001-P0030003P021001",
+      "title": "THE HU",
+      "artistNames": [
+        "THE HU"
+      ],
+      "date": "2027-03-23",
+      "venue": "The Garden Hall",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/3166860001-P0030003P021001"
+    },
+    {
+      "externalEventId": "ep_0520940001-P0030048P021001",
+      "title": "TOTO",
+      "artistNames": [
+        "TOTO"
+      ],
+      "date": "2027-03-23",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0520940001-P0030048P021001"
+    },
+    {
+      "externalEventId": "ep_3591740005-P0030043P021001",
+      "title": "かつしかトリオ",
+      "artistNames": [
+        "かつしかトリオ"
+      ],
+      "date": "2027-03-23",
+      "venue": "Billboard Live OSAKA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/3591740005-P0030043P021001"
+    },
+    {
+      "externalEventId": "ep_4472730001-P0030003P021001",
+      "title": "ザ･ジャントニオ",
+      "artistNames": [
+        "HAWAIIAN6",
+        "STOMPIN’BIRD"
+      ],
+      "date": "2027-03-23",
+      "venue": "川崎CLUB CITTA’特設リングステージ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4472730001-P0030003P021001"
+    },
+    {
+      "externalEventId": "ep_0723550001-P0030161P021001",
+      "title": "セックスマシーン!!",
+      "artistNames": [
+        "セックスマシーン!!"
+      ],
+      "date": "2027-03-23",
+      "venue": "池袋LiveGarage Adm",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0723550001-P0030161P021001"
+    },
+    {
+      "externalEventId": "ep_4633110001-P0030001P021001",
+      "title": "堀内孝雄･新沼謙治･中村美律子",
+      "artistNames": [
+        "堀内孝雄",
+        "新沼謙治",
+        "中村美律子",
+        "三遊亭遊子"
+      ],
+      "date": "2027-03-23",
+      "venue": "ミズ ウェルビーホール(佐賀市文化会館) 大ホール",
+      "prefecture": "佐賀県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4633110001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4633110001-P0030002P021001",
+      "title": "堀内孝雄･新沼謙治･中村美律子",
+      "artistNames": [
+        "堀内孝雄",
+        "新沼謙治",
+        "中村美律子",
+        "三遊亭遊子"
+      ],
+      "date": "2027-03-23",
+      "venue": "久留米シティプラザ ザ･グランドホール",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4633110001-P0030002P021001"
+    },
+    {
+      "externalEventId": "ep_4253060005-P0030007P021001",
+      "title": "徳光和夫 人生の名曲に喝采を!コンサート2027",
+      "artistNames": [
+        "タブレット純 ドリアン",
+        "ロロブリジーダ 中西保志 ベイビーブー and more…",
+        "徳光和夫 石川みゆき 上柳昌彦",
+        "音楽監督",
+        "ピアノ:大貫祐一郎"
+      ],
+      "date": "2027-03-23",
+      "venue": "東京国際フォーラム ホールA",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4253060005-P0030007P021001"
+    },
+    {
+      "externalEventId": "ep_0033350001-P0030624P021001",
+      "title": "舟木一夫",
+      "artistNames": [
+        "舟木一夫"
+      ],
+      "date": "2027-03-23",
+      "venue": "フェスティバルホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0033350001-P0030624P021001"
+    },
+    {
+      "externalEventId": "ep_4569930001-P0030001P021002",
+      "title": "錦織一清",
+      "artistNames": [
+        "錦織一清 他"
+      ],
+      "date": "2027-03-23",
+      "venue": "EX THEATER ROPPONGI",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4569930001-P0030001P021002"
+    },
+    {
+      "externalEventId": "ep_4630470001-P0030001P021001",
+      "title": "鮮血A子ちゃん単独ツアー",
+      "artistNames": [
+        "鮮血A子ちゃん"
+      ],
+      "date": "2027-03-23",
+      "venue": "EDGE ikebukuro",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4630470001-P0030001P021001"
+    },
+    {
       "externalEventId": "rss_barks_bialystocks-al-savanna_20270324",
       "title": "Bialystocks、初の日本武道館公演を収めた映像作品＆AL『Savanna』アナログ盤リリース決定",
       "artistNames": [
@@ -16267,6 +16434,53 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110320"
+    },
+    {
+      "externalEventId": "ep_4643650001-P0030001P021001",
+      "title": "ゼラ7周年記念ワンマンツアー『VII -THE LEGACY-』",
+      "artistNames": [
+        "ゼラ"
+      ],
+      "date": "2027-03-24",
+      "venue": "横浜ReNY beta",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4643650001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4633110001-P0030003P021001",
+      "title": "堀内孝雄･新沼謙治･中村美律子",
+      "artistNames": [
+        "堀内孝雄",
+        "新沼謙治",
+        "中村美律子",
+        "三遊亭遊子"
+      ],
+      "date": "2027-03-24",
+      "venue": "市民会館シアーズホーム夢ホール(熊本市民会館)",
+      "prefecture": "熊本県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4633110001-P0030003P021001"
+    },
+    {
+      "externalEventId": "ep_2652360002-P0030030P021001",
+      "title": "大橋ちっぽけ",
+      "artistNames": [
+        "大橋ちっぽけ"
+      ],
+      "date": "2027-03-24",
+      "venue": "Billboard Live OSAKA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/2652360002-P0030030P021001"
+    },
+    {
+      "externalEventId": "ep_0033350001-P0030625P021001",
+      "title": "舟木一夫",
+      "artistNames": [
+        "舟木一夫"
+      ],
+      "date": "2027-03-24",
+      "venue": "神戸国際会館 こくさいホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0033350001-P0030625P021001"
     },
     {
       "externalEventId": "ep_4528340001-P0030010P021001",
@@ -16484,6 +16698,26 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4633420001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_bts_20270327",
+      "title": "BTS、ワールドツアー追加開催決定",
+      "artistNames": [
+        "BTS"
+      ],
+      "date": "2027-03-27",
+      "venue": "札幌ドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111214"
+    },
+    {
+      "externalEventId": "fl_cdtv_fes_2027_20270327",
+      "title": "CDTVライブ！ライブ！春の大感謝祭2027",
+      "artistNames": [],
+      "date": "2027-03-27",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://festival-life.com/festival/cdtv_fes_2027"
+    },
+    {
       "externalEventId": "fl_eightball_festival_2027_20270327",
       "title": "EIGHT BALL FESTIVAL 2027 supported by GROP",
       "artistNames": [
@@ -16513,6 +16747,15 @@
       "venue": "桜坂セントラル",
       "prefecture": "沖縄県",
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030494P021001"
+    },
+    {
+      "externalEventId": "fl_hot_de_good_2027_20270327",
+      "title": "HOT de GOOD fest. 2027",
+      "artistNames": [],
+      "date": "2027-03-27",
+      "venue": "名古屋 COMTEC PORTBASE",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/hot_de_good_2027"
     },
     {
       "externalEventId": "ep_2407370001-P0030265P021003",
@@ -16558,6 +16801,22 @@
       "ticketUrl": "https://festival-life.com/festival/miminokorock_fes_japan_osaka_2027-2"
     },
     {
+      "externalEventId": "fl_harukaze_asia_2027_20270327",
+      "title": "Spring Love 春風 2027",
+      "artistNames": [
+        "ermhoi",
+        "CHITTA",
+        "Daikichi Yoshida×Opitope",
+        "YOGURT",
+        "Dachmbo",
+        "MOKU"
+      ],
+      "date": "2027-03-27",
+      "venue": "代々木公園イベント広場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/harukaze_asia_2027"
+    },
+    {
       "externalEventId": "fl_uooo_2027_20270327",
       "title": "UOOO!!2027",
       "artistNames": [],
@@ -16583,6 +16842,21 @@
       "venue": "東京オーヴァル京王閣",
       "prefecture": "東京都",
       "ticketUrl": "https://festival-life.com/festival/pan_ongaku_antique_2027"
+    },
+    {
+      "externalEventId": "fl_the_performance_2027_20270327",
+      "title": "マイナビ presents The Performance 神戸",
+      "artistNames": [
+        "G）I-DLE",
+        "ATEEZ",
+        "xikers",
+        "GENERATIONS",
+        "NEXZ"
+      ],
+      "date": "2027-03-27",
+      "venue": "ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://festival-life.com/festival/the_performance_2027"
     },
     {
       "externalEventId": "ep_3778130001-P0030005P021002",
@@ -18357,6 +18631,50 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_0036930001-P0030819P021001",
+      "title": "MUCC",
+      "artistNames": [
+        "MUCC"
+      ],
+      "date": "2027-04-07",
+      "venue": "KYOTO MUSE",
+      "prefecture": "京都府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0036930001-P0030819P021001"
+    },
+    {
+      "externalEventId": "ep_4638920001-P0030001P021001",
+      "title": "OLD CIRCUS結成5周年単独公演 「色褪せないパレード」",
+      "artistNames": [
+        "OLD CIRCUS"
+      ],
+      "date": "2027-04-07",
+      "venue": "KICHIJOJI SHUFFLE",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4638920001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4640830001-P0030001P021001",
+      "title": "チセツナガラツアー「それいけ!ゆうれいせん」",
+      "artistNames": [
+        "チセツナガラ"
+      ],
+      "date": "2027-04-07",
+      "venue": "TOONICE",
+      "prefecture": "香川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4640830001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_4053030001-P0030023P021002",
+      "title": "なとり",
+      "artistNames": [
+        "なとり"
+      ],
+      "date": "2027-04-07",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4053030001-P0030023P021002"
+    },
+    {
       "externalEventId": "ep_4602430001-P0030007P021001",
       "title": "五木ひろし･由紀さおり",
       "artistNames": [
@@ -18368,6 +18686,39 @@
       "venue": "フェニックス･プラザ エルピス 大ホール",
       "prefecture": "福井県",
       "ticketUrl": "https://eplus.jp/sf/detail/4602430001-P0030007P021001"
+    },
+    {
+      "externalEventId": "ep_0271230001-P0030460P021001",
+      "title": "山内惠介",
+      "artistNames": [
+        "山内惠介"
+      ],
+      "date": "2027-04-07",
+      "venue": "市川市文化会館 大ホール",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0271230001-P0030460P021001"
+    },
+    {
+      "externalEventId": "ep_4640430001-P0030001P021001",
+      "title": "歌う詩人",
+      "artistNames": [
+        "歌う詩人"
+      ],
+      "date": "2027-04-07",
+      "venue": "南青山マンダラ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4640430001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_bts_20270408",
+      "title": "BTS、ワールドツアー追加開催決定",
+      "artistNames": [
+        "BTS"
+      ],
+      "date": "2027-04-08",
+      "venue": "国立競技場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111214"
     },
     {
       "externalEventId": "ep_1012130001-P0030004P021001",
@@ -18472,6 +18823,32 @@
       "venue": "ふもとっぱら",
       "prefecture": "静岡県",
       "ticketUrl": "https://festival-life.com/festival/go_out_jamboree_2027"
+    },
+    {
+      "externalEventId": "fl_the_performance_2027-2_20270409",
+      "title": "マイナビ presents The Performance 横浜",
+      "artistNames": [
+        "G）I-DLE",
+        "ATEEZ",
+        "xikers",
+        "GENERATIONS",
+        "NEXZ"
+      ],
+      "date": "2027-04-09",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://festival-life.com/festival/the_performance_2027-2"
+    },
+    {
+      "externalEventId": "rss_barks_bts_20270410",
+      "title": "BTS、ワールドツアー追加開催決定",
+      "artistNames": [
+        "BTS"
+      ],
+      "date": "2027-04-10",
+      "venue": "国立競技場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111214"
     },
     {
       "externalEventId": "fl_dead_pop_fes_2027_20270410",
@@ -19889,7 +20266,12 @@
     {
       "externalEventId": "fl_arabaki_rock_fes_2027_20270424",
       "title": "ARABAKI ROCK FEST.27",
-      "artistNames": [],
+      "artistNames": [
+        "浅井健一",
+        "ACIDMAN",
+        "⻤の右腕",
+        "サバシスター"
+      ],
       "date": "2027-04-24",
       "venue": "みちのく公園北地区エコキャンプみちのく",
       "prefecture": "宮城県",
@@ -20234,6 +20616,25 @@
       "ticketUrl": "https://barks.jp/news/1110459"
     },
     {
+      "externalEventId": "fl_aco_chill_camp_2027_20270515",
+      "title": "ACO CHiLL CAMP 2027",
+      "artistNames": [
+        "ストレイテナー",
+        "俊春",
+        "⼤橋ちっぽけ",
+        "SHISHAMO",
+        "木村カエラ",
+        "通称",
+        "OAU",
+        "HY",
+        "ORANGE RANGE"
+      ],
+      "date": "2027-05-15",
+      "venue": "富士山樹空の森",
+      "prefecture": "静岡県",
+      "ticketUrl": "https://festival-life.com/festival/aco_chill_camp_2027"
+    },
+    {
       "externalEventId": "fl_arifuji_weekenders_2027_20270515",
       "title": "ARIFUJI WEEKENDERS 2027",
       "artistNames": [],
@@ -20410,7 +20811,9 @@
     {
       "externalEventId": "fl_1000_rock_fes_2027_20270529",
       "title": "1000人ROCK FES.GUNMA 2027",
-      "artistNames": [],
+      "artistNames": [
+        "今年の演奏曲は"
+      ],
       "date": "2027-05-29",
       "venue": "伊香保グリーン牧場",
       "prefecture": "群馬県",
@@ -20927,7 +21330,18 @@
     {
       "externalEventId": "fl_join_alive_2027_20270717",
       "title": "JOIN ALIVE 2027",
-      "artistNames": [],
+      "artistNames": [
+        "10-FEET",
+        "川崎鷹也",
+        "go!go!vanillas",
+        "あいみょん",
+        "FUNKY MONKEY BΛBY’S",
+        "AKASAKI",
+        "ELLEGARDEN",
+        "森高千里",
+        "GENERATIONS",
+        "CUTIE STREET"
+      ],
       "date": "2027-07-17",
       "venue": "北海道 いわみざわ公園 野外音楽堂キタオン＆北海道グリーンランド遊園地",
       "prefecture": "北海道",
@@ -21013,7 +21427,7 @@
       "artistNames": [],
       "date": "2027-07-31",
       "venue": "LaLa arena TOKYO-BAY",
-      "prefecture": "東京都",
+      "prefecture": "千葉県",
       "ticketUrl": "https://festival-life.com/festival/triangle_fes_tokyo_2027"
     },
     {
@@ -21480,6 +21894,17 @@
       "venue": "東京ガーデンシアター",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110920"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-takuya-uverworld-gackt_20271219",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞追加出演者にTAKUYA∞（UVERworld）、GACKT",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2027-12-19",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://barks.jp/news/1111206"
     }
   ]
 }
