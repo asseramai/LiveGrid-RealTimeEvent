@@ -368,7 +368,7 @@ return events;
 // ---------------------------------------------------------------------------
 // 出演者リスト表記の抽出（「A、B、CらN組」「A、B、Cに決定」等）
 // ---------------------------------------------------------------------------
-const NAME_REJECT_RE = /開催|発表|決定|追加|公演|日程|会場|チケット|主催|公式|特設|サイト|ツアー|フェス|ライブ|対バン|ワンマン|アリーナ|ホール|スタジアム|ドーム|イベント|プロジェクト|オーディション|優勝|獲得|決定権|第\d+弾|主題歌|ドラマ|放送|配信スタート/;
+const NAME_REJECT_RE = /開催|発表|決定|追加|公演|日程|会場|チケット|主催|公式|特設|サイト|ツアー|フェス|ライブ|対バン|ワンマン|アリーナ|ホール|スタジアム|ドーム|イベント|プロジェクト|オーディション|優勝|獲得|決定権|第\d+弾|主題歌|ドラマ|放送|配信スタート|^(今年|今回|昨年|来年|本日|当日|同日)は?$|特徴で|並ぶのが|ラインナップに/;
 function cleanNameToken(raw) {
   let t = String(raw ?? '').trim();
 t = t.replace(/^\d{4}[.\/]\d{1,2}[.\/]\d{1,2}\s*/, '');
@@ -430,12 +430,25 @@ const FL_DETAIL_CACHE_FRESH_DAYS = 14;
 const FL_MAX_PAGES = 9;
 const FL_WINDOW_DAYS = 183;
 const FL_LIST_TIMEOUT_MS = 20000;
-// 詳細ページ取得は1実行あたり上限を設ける（ページ数拡大で新規カードが
-// 増え、応答が遅い日に詳細取得が実行時間を支配するため）。開催日が近い
-// 順に取得し、上限を超えた分は artistNames 空で登録して次回以降に回す
-// （取得済みはキャッシュでスキップされるため、回を重ねると行き渡る）
-const FL_DETAIL_MAX_FETCH = 45;
-const FL_DETAIL_TIMEOUT_MS = 10000;
+// 詳細ページ取得は1実行あたり上限を設ける（定期実行は10分まで許容）。
+// artistNames 空の公演を最優先し、日付シードのハッシュ順で回すことで
+// 遠い日付のフェスも回を重ねれば試行が行き渡る。直近分の再取得
+// （キャッシュあり・14日以内）は後回し。全体の時間予算を超えたら打ち切る
+const FL_DETAIL_MAX_FETCH = 150;
+const FL_DETAIL_TIMEOUT_MS = 20000;
+const FL_NEWS_MAX_FETCH = 60; // 詳細ページ内ニュース記事本文の取得上限
+const RUN_BUDGET_MS = 540000; // 定期実行10分枠に対する全体予算（書き出し余裕込み）
+let runStartedAtMs = Date.now();
+function withinBudget(marginMs = 30000) {
+  return Date.now() - runStartedAtMs < RUN_BUDGET_MS - marginMs;
+}
+function rotationKey(str) {
+  // 日付シード付き簡易ハッシュ。実行日ごとに順序が回る
+  const s = `${todayJst()}|${str}`;
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = ((h * 31) + s.charCodeAt(i)) >>> 0;
+  return h;
+}
 
 async function fetchFestivalLife(stats, flCache) {
   const events = [];
@@ -493,51 +506,101 @@ async function fetchFestivalLife(stats, flCache) {
     }
   }
   stats.A.pages = pagesFetched;
-  // 詳細ページはドメイン別スロットル（最大3並列・間隔180ms）の範囲で並列取得する
-  let detailFetched = 0;
-  let detailSkipped = 0;
-  let detailDeferred = 0;
+  // カードを公演情報へ変換し、詳細取得の優先順位を付ける。
+  // 優先度1: artistNames 空（キャッシュなし）— 日付シードのハッシュ順で回し、
+  //          遠い日付のフェスも回を重ねれば試行が行き渡る
+  // 優先度2: キャッシュありだが開催直近（14日以内）の再取得
+  // キャッシュあり・直近でない公演は詳細を再取得しない
   const freshLimit = addDaysYmd(todayJst(), FL_DETAIL_CACHE_FRESH_DAYS);
-  const detailed = await Promise.all(cardsAll.map(async (card) => {
+  const infos = [];
+  for (const card of cardsAll) {
     const { title, detailUrl, placeText, scheduleText } = card;
-    if (!title || !scheduleText) return null;
+    if (!title || !scheduleText) continue;
     const dm = scheduleText.match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/);
-    if (!dm) return null;
+    if (!dm) continue;
     const date = toYmd(+dm[1], +dm[2], +dm[3]);
-    if (!date || date < todayJst()) return null;
-
+    if (!date || date < todayJst()) continue;
     const placeParts = placeText.split(/[\s　]+/).filter(Boolean);
     let venue = placeText;
     let prefecture = extractPrefecture(placeText);
     if (placeParts.length >= 2 && prefecture && normalize(placeParts[0]) === normalize(prefecture.replace(/[県府都道]$/, ''))) {
       venue = placeParts.slice(1).join(' ');
     }
-
     const slug = detailUrl.split('/').filter(Boolean).pop() ?? slugify(title);
     const externalEventId = `fl_${slug}_${date.replaceAll('-', '')}`;
-
-    let artistNames = [];
     const cached = flCache.get(externalEventId);
-    if (cached && date > freshLimit) {
-      // キャッシュで賄えるイベントは詳細ページを再取得しない（データを落とさない）
-      artistNames = [...cached.artistNames];
-      if (cached.prefecture) prefecture = cached.prefecture;
-      detailSkipped++;
-    } else if (detailUrl && detailFetched < FL_DETAIL_MAX_FETCH) {
+    infos.push({ title, detailUrl, date, venue, prefecture, externalEventId, cached });
+  }
+  const queue = infos
+    .filter((i) => i.detailUrl && (!i.cached || i.date <= freshLimit))
+    .sort((a, b) => {
+      const pa = a.cached ? 1 : 0;
+      const pb = b.cached ? 1 : 0;
+      if (pa !== pb) return pa - pb;
+      if (pa === 0) return rotationKey(a.externalEventId) - rotationKey(b.externalEventId);
+      return a.date.localeCompare(b.date);
+    });
+  let detailFetched = 0;
+  let detailSkipped = 0;
+  let detailDeferred = 0;
+  let newsFetched = 0;
+  const results = new Map();
+  const toEvent = (info, artistNames, prefecture) => ({
+    externalEventId: info.externalEventId,
+    title: info.title,
+    artistNames,
+    date: info.date,
+    venue: info.venue,
+    prefecture,
+    ticketUrl: info.detailUrl,
+  });
+  // 詳細取得が不要な公演（キャッシュで賄える／詳細URLなし）は即確定
+  const queueIds = new Set(queue.map((i) => i.externalEventId));
+  for (const info of infos) {
+    if (queueIds.has(info.externalEventId)) continue;
+    if (info.cached) detailSkipped++;
+    results.set(info.externalEventId, toEvent(info, info.cached ? [...info.cached.artistNames] : [], info.cached?.prefecture || info.prefecture));
+  }
+  // 詳細取得は3ワーカーでキューを処理し、取得開始前に時間予算を確認する
+  // （全件を一斉に投入すると予算チェックが投入時点で通過してしまうため）
+  const fetchQueue = queue.slice(0, FL_DETAIL_MAX_FETCH);
+  for (const info of queue.slice(FL_DETAIL_MAX_FETCH)) {
+    detailDeferred++;
+    results.set(info.externalEventId, toEvent(info, info.cached ? [...info.cached.artistNames] : [], info.cached?.prefecture || info.prefecture));
+  }
+  let qIndex = 0;
+  async function detailWorker() {
+    while (qIndex < fetchQueue.length) {
+      const info = fetchQueue[qIndex++];
+      const { detailUrl, date, cached } = info;
+      let prefecture = info.prefecture;
+      let artistNames = cached ? [...cached.artistNames] : [];
+      if (!withinBudget()) {
+        detailDeferred++;
+        results.set(info.externalEventId, toEvent(info, artistNames, cached?.prefecture || prefecture));
+        continue;
+      }
       detailFetched++;
-      try {
-        const dHtml = await fetchText(detailUrl, { timeoutMs: FL_DETAIL_TIMEOUT_MS });
+      let dHtml = null;
+      for (let attempt = 1; attempt <= 2 && !dHtml; attempt++) {
+        try {
+          dHtml = await fetchText(detailUrl, { timeoutMs: FL_DETAIL_TIMEOUT_MS });
+        } catch (e) {
+          log(`A detail fetch failed (${detailUrl}) attempt${attempt}: ${e.message}`);
+          if (attempt === 1 && withinBudget()) await sleep(1000);
+        }
+      }
+      if (dHtml) {
         const $d = cheerio.load(dHtml);
         const $content = $d('.entry-content');
-        // 「最新ニュース」欄（.news-item）から、対象回に関係するものだけを使う。
-        // 過去回の記事（例: 2016年開催時の発表）を拾うと誤った出演者になるため、
-        // 記事日付が公演日の400日前より古いもの・過去の開催日を明記したものは除外する。
+        // 「最新ニュース」欄から対象回に関係するものだけを使う（過去回記事の除外条件は従来どおり）
         const newsItems = [];
         $content.find('.news-item').each((_, el) => {
           const $el = $d(el);
           const itemDateRaw = $el.find('.date').first().text().trim();
           const text = $el.text().replace(/\s+/g, ' ').trim();
-          newsItems.push({ itemDateRaw, text });
+          const href = $el.find('a').first().attr('href') ?? $el.closest('a').attr('href') ?? '';
+          newsItems.push({ itemDateRaw, text, href });
         });
         const eventTime = new Date(`${date}T00:00:00+09:00`).getTime();
         const keptItems = newsItems.filter(({ itemDateRaw, text }) => {
@@ -546,46 +609,66 @@ async function fetchFestivalLife(stats, flCache) {
             const itemTime = new Date(`${im[1]}-${pad(+im[2])}-${pad(+im[3])}T00:00:00+09:00`).getTime();
             if (eventTime - itemTime > 400 * 86400000) return false;
           }
-          // 過去の開催日（今年より前の公演日）を明記した記事は前回開催の話として除外
           const explicit = extractDates(text, +date.slice(0, 4));
           if (explicit.some((d) => d < todayJst() && d !== date)) return false;
           return true;
         });
+        let extracted = [];
         if (keptItems.length) {
-          const keptText = keptItems.map((i) => i.text).join(' ');
-          artistNames = extractLineupNames(keptText).slice(0, 50);
+          extracted = extractLineupNames(keptItems.map((i) => i.text).join(' ')).slice(0, 50);
           const addrPref = extractPrefectureFromAddress($content.text());
           if (addrPref) prefecture = addrPref;
+          // ニュース見出しだけで取れなければ記事本文まで追う（上限・予算内のみ）
+          if (extracted.length === 0) {
+            for (const item of keptItems.slice(0, 2)) {
+              if (!item.href || newsFetched >= FL_NEWS_MAX_FETCH || !withinBudget()) break;
+              newsFetched++;
+              try {
+                const aHtml = await fetchText(item.href, { timeoutMs: FL_DETAIL_TIMEOUT_MS });
+                const $a = cheerio.load(aHtml);
+                const bodyText = $a('.entry-content').text().replace(/\s+/g, ' ');
+                // 誤紐付け防止: 記事本文に公演名（年号除く）か開催日が含まれ、
+                // かつ開催年と異なる年の日付だけを扱う記事（過去回・まとめ記事）は除外する
+                // 年号込みの公演名か開催日そのものが本文にある場合のみ対象回とみなす
+                // （前回開催やまとめ記事の出演者を拾わないため）
+                const fullTitle = normalize(info.title);
+                const bodyDates = extractDates(bodyText, +date.slice(0, 4));
+                const mentionsEvent = (fullTitle.length >= 5 && normalize(bodyText).includes(fullTitle))
+                  || bodyDates.includes(date);
+                const wrongYearOnly = bodyDates.length > 0
+                  && !bodyDates.some((d) => d.slice(0, 4) === date.slice(0, 4));
+                if (!mentionsEvent || wrongYearOnly) {
+                  log(`A news article skipped (no event mention/wrong year): ${item.href} for ${info.title}`);
+                  continue;
+                }
+                const names = extractLineupNames(bodyText).slice(0, 50);
+                if (names.length) { extracted = names; break; }
+              } catch (e) {
+                log(`A news fetch failed (${item.href}): ${e.message}`);
+              }
+            }
+          }
         } else {
-          // ニュース欄が無いページは本文からの出演者列挙抽出にフォールバック
-          artistNames = extractLineupNames($content.text()).slice(0, 50);
+          extracted = extractLineupNames($content.text()).slice(0, 50);
           const addrPref = extractPrefectureFromAddress($d('body').text());
           if (addrPref) prefecture = addrPref;
         }
-      } catch (e) {
-        log(`A detail fetch failed (${detailUrl}): ${e.message}`);
+        if (extracted.length) {
+          artistNames = [...new Set([...artistNames, ...extracted])].slice(0, 50);
+        }
       }
-    } else if (detailUrl) {
-      detailDeferred++; // 上限到達分は次回実行へ（イベント自体は登録する）
+      results.set(info.externalEventId, toEvent(info, artistNames, prefecture));
     }
-
-    return {
-      externalEventId,
-      title,
-      artistNames,
-      date,
-      venue,
-      prefecture,
-      ticketUrl: detailUrl,
-    };
-  }));
+  }
+  await Promise.all([detailWorker(), detailWorker(), detailWorker()]);
+  const detailed = infos.map((i) => results.get(i.externalEventId)).filter(Boolean);
   for (const ev of detailed) if (ev) events.push(ev);
   stats.A.count = events.length;
   stats.A.withArtists = events.filter((e) => e.artistNames.length > 0).length;
   stats.A.detailFetched = detailFetched;
   stats.A.detailSkipped = detailSkipped;
   stats.A.detailDeferred = detailDeferred;
-  log(`A Festival Life: detail pages fetched=${detailFetched} skipped(cache)=${detailSkipped} deferred(cap)=${detailDeferred}`);
+  log(`A Festival Life: detail pages fetched=${detailFetched} skipped(cache)=${detailSkipped} deferred(cap/budget)=${detailDeferred} newsFetched=${newsFetched}`);
   return events;
 }
 
@@ -1045,11 +1128,32 @@ byId.set(ev.externalEventId, ev);
 }
 }
 for (const ev of byId.values()) add(ev);
-return [...map.values()].sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
+const merged = [...map.values()];
+// BARKS等のニュース記事由来イベントが既存公演の発表記事である場合、
+// 記事タイトルに公演名（正規化6文字以上）が含まれ開催日が一致すれば、
+// 記事から抽出した出演者を該当公演へ付与する（誤紐付け防止に日付一致を必須とする）
+let rssAttached = 0;
+for (const ev of merged) {
+  if (!ev.externalEventId?.startsWith('rss_') || !(ev.artistNames ?? []).length) continue;
+  const rssTitle = normalize(ev.title);
+  for (const target of merged) {
+    if (target === ev || target.externalEventId?.startsWith('rss_')) continue;
+    if (target.date !== ev.date) continue;
+    const t = normalize(target.title);
+    if (t.length >= 6 && rssTitle.includes(t)) {
+      const before = (target.artistNames ?? []).length;
+      target.artistNames = [...new Set([...(target.artistNames ?? []), ...ev.artistNames])];
+      if (target.artistNames.length > before) rssAttached++;
+    }
+  }
+}
+if (rssAttached) log(`merge: rss artistNames attached to ${rssAttached} existing events`);
+return merged.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title));
 }
 
 async function main() {
   const startedAt = Date.now();
+  runStartedAtMs = startedAt;
   const stats = { A: { count: 0, error: null }, G: { count: 0 }, R: { count: 0 }, Genre: {} };
   log(`today(JST): ${todayJst()}`);
 
@@ -1108,6 +1212,30 @@ async function main() {
   log(`all sources elapsed ${((Date.now() - tAll) / 1000).toFixed(1)}s`);
 
   let events = mergeEvents(existing, collected);
+  // イープラス公演の出演者補足: 詳細ページに静的な出演者情報が無いため、
+  // タイトル自体がアーティスト名／対バン表記の場合に限り補う。
+  // イベント系キーワードを含むタイトルは対象外（誤認防止）
+  const EP_TITLE_EVENT_RE = /ツアー|フェス|FES|FEST|LIVE|ライブ|公演|presents|祭|202\d|ワンマン|ONEMAN|コンサート|PARTY|パーティー|生誕|周年|発表会|EXPO|SUMMIT|JAM|SONIC|COUNTDOWN|CIRCUIT|サーキット|対バン|vs|VS|〜|～|「|」|「|」|\(|（|\/|・|tour|Tour|TOUR|Show|SHOW|Night|NIGHT|Vol|vol|第\d|記念|特別|単独|来日|凱旋|卒業|引退|デビュー|リリース|発売|映画|舞台|朗読|落語|お笑い|寄席|演劇|ミュージカル|バレエ|オペラ|交響|管弦|ピアノ|リサイタル|歌謡|演歌|民謡|ジャズ|JAZZ|クラシック|個展|イベント|MARKET|フィルム|歌劇|Prod\.|20th|PLUS|Christmas|クリスマス|Birthday|Anniversary|anniversary|Premium|PREMIUM|Billboard|Dinner|ディナー/i;
+  let epTitleFilled = 0;
+  for (const ev of events) {
+    if (!ev.externalEventId?.startsWith('ep_')) continue;
+    const title = String(ev.title ?? '').replace(/\s+/g, ' ').trim();
+    const names = ev.artistNames ?? [];
+    // 対バン表記「A × B」で片方しか入っていないケースを補う
+    const xm = title.match(/^(.{2,30}?)\s+×\s+(.{2,30})$/);
+    if (xm && !EP_TITLE_EVENT_RE.test(title)) {
+      const parts = [xm[1].trim(), xm[2].trim()].map((p) => cleanNameToken(p)).filter(Boolean);
+      if (parts.length === 2) {
+        const mergedNames = [...new Set([...names, ...parts])];
+        if (mergedNames.length > names.length) { ev.artistNames = mergedNames; epTitleFilled++; continue; }
+      }
+    }
+    if (names.length === 0 && title.length >= 2 && title.length <= 32 && !EP_TITLE_EVENT_RE.test(title)) {
+      const n = cleanNameToken(title.replace(/&amp;/g, '&'));
+      if (n) { ev.artistNames = [n]; epTitleFilled++; }
+    }
+  }
+  if (epTitleFilled) log(`ep title fallback: filled artistNames for ${epTitleFilled} events`);
   // 最終ガード: 都道府県が空のイベントは書き出さない
   const droppedNoPref = events.filter((e) => !e.prefecture);
   if (droppedNoPref.length) {
