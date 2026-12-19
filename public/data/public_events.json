@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:01:42+09:00",
+  "updatedAt": "2026-12-19T21:17:13+09:00",
   "events": [
     {
       "externalEventId": "ep_4622750001-P0030001P021001",
@@ -32,7 +32,7 @@
       "artistNames": [],
       "date": "2026-12-19",
       "venue": "町田市民ホール",
-      "prefecture": "東京都",
+      "prefecture": "神奈川県",
       "ticketUrl": "https://festival-life.com/festival/citygarden_machida_2026"
     },
     {
@@ -19308,6 +19308,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3370760001-P0030070P021001"
     },
     {
+      "externalEventId": "rss_barks_homecomings-2027-2-9_20270417",
+      "title": "Homecomings、2027年2月にニューアルバムリリース決定。全国9都市でリリースツアーも開催",
+      "artistNames": [
+        "Homecomings"
+      ],
+      "date": "2027-04-17",
+      "venue": "Zepp Shinjuku",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111159"
+    },
+    {
       "externalEventId": "ep_2052600001-P0030035P021002",
       "title": "IROCKS STAND BY LACCO TOWE 2027",
       "artistNames": [
@@ -19381,6 +19392,17 @@
       "prefecture": "大分県",
       "ticketUrl": "https://eplus.jp/sf/detail/4495420001-P0030004P021002",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_homecomings-2027-2-9_20270418",
+      "title": "Homecomings、2027年2月にニューアルバムリリース決定。全国9都市でリリースツアーも開催",
+      "artistNames": [
+        "Homecomings"
+      ],
+      "date": "2027-04-18",
+      "venue": "Zepp Shinjuku",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111159"
     },
     {
       "externalEventId": "ep_2052600001-P0030036P021002",
@@ -19551,7 +19573,8 @@
       "date": "2027-04-20",
       "venue": "LIQUIDROOM",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4599650001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4599650001-P0030001P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_2967560001-P0030098P021001",
@@ -19562,7 +19585,8 @@
       "date": "2027-04-20",
       "venue": "JANUS",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2967560001-P0030098P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2967560001-P0030098P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0036930001-P0030821P021001",
@@ -19585,7 +19609,8 @@
       "date": "2027-04-20",
       "venue": "Spotify O-nest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4428850001-P0030007P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4428850001-P0030007P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0084810001-P0030385P021001",
@@ -19596,7 +19621,8 @@
       "date": "2027-04-20",
       "venue": "カナモトホール(札幌市民ホール)",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030385P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030385P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_2686760029-P0030229P021001",
@@ -19714,6 +19740,17 @@
       "venue": "カナモトホール",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1109525"
+    },
+    {
+      "externalEventId": "rss_barks_homecomings-2027-2-9_20270429",
+      "title": "Homecomings、2027年2月にニューアルバムリリース決定。全国9都市でリリースツアーも開催",
+      "artistNames": [
+        "Homecomings"
+      ],
+      "date": "2027-04-29",
+      "venue": "Zepp Shinjuku",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111159"
     },
     {
       "externalEventId": "rss_barks_icex-2027-3-4_20270429",
