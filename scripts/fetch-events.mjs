@@ -9,6 +9,9 @@
  * 収集ソースは無限定・網羅の3本のみ:
  *
  * A: Festival Life フェス一覧 (https://festival-life.com/festival) + 詳細ページ。
+ *    一覧は開催日順のため上限9ページまで読み、ページ内の最古日が収集
+ *    ウィンドウ（183日）の終端を超えたら打ち切る（先頭3ページだけでは
+ *    春以降のフェスが漏れる。2026-12-19実測で拡大）。
  *    全フェスを無限定で登録する。詳細ページには出演者一覧の構造化欄が無いため、
  *    「最新ニュース」欄のうち対象回のものだけから出演者リスト表記
  *    （「A、B、CらN組」等）を抽出して artistNames に付ける。
@@ -417,39 +420,83 @@ function extractLineupNames(text) {
 // 開催日が直近2週間以内でない限り詳細ページを取り直さず、キャッシュした
 // artistNames（と都道府県）を引き継ぐ。直近分は出演者情報が更新されやすいため再取得する
 const FL_DETAIL_CACHE_FRESH_DAYS = 14;
+// 一覧は開催日順。先頭3ページだけでは春以降のフェスが漏れるため
+// （2026-12-19実測: 2ページ目=2027年1〜2月、6ページ目=4月中旬〜5月、
+// DEAD POP FESTiVAL 2027（4/10-11）は5ページ目付近）、上限9ページまで
+// 読み、ページ内の最古日が収集ウィンドウ（イープラスと同じ183日）の
+// 終端を超えたら打ち切る。応答が遅いことがあるため一覧取得は
+// タイムアウト30秒・ページ単位リトライ1回・失敗しても次ページへ継続し、
+// 3ページずつ並列に取る（ドメイン別スロットル最大3並列の範囲内）
+const FL_MAX_PAGES = 9;
+const FL_WINDOW_DAYS = 183;
+const FL_LIST_TIMEOUT_MS = 20000;
+// 詳細ページ取得は1実行あたり上限を設ける（ページ数拡大で新規カードが
+// 増え、応答が遅い日に詳細取得が実行時間を支配するため）。開催日が近い
+// 順に取得し、上限を超えた分は artistNames 空で登録して次回以降に回す
+// （取得済みはキャッシュでスキップされるため、回を重ねると行き渡る）
+const FL_DETAIL_MAX_FETCH = 45;
+const FL_DETAIL_TIMEOUT_MS = 10000;
 
 async function fetchFestivalLife(stats, flCache) {
   const events = [];
-  const MAX_PAGES = 3;
   const cardsAll = [];
-  for (let page = 1; page <= MAX_PAGES; page++) {
-    const url = page === 1 ? 'https://festival-life.com/festival' : `https://festival-life.com/festival/page/${page}`;
-    let html;
-    try {
-      html = await fetchText(url);
-    } catch (e) {
-      log(`A Festival Life page${page}: FETCH FAILED (${e.message})`);
-      stats.A.error = e.message;
-      break;
-    }
-    const $ = cheerio.load(html);
-    const cards = $('.card-festival');
-    log(`A Festival Life page${page}: ${cards.length} cards`);
-    if (cards.length === 0) break;
-    // $ はページごとに使い捨てるので、カード情報（文字列）だけを先に抜いておく
-    cards.each((_, el) => {
-      const $el = $(el);
-      cardsAll.push({
-        title: $el.find('.entry-title a').first().text().trim(),
-        detailUrl: $el.find('.entry-title a').first().attr('href') ?? '',
-        placeText: $el.find('.fest-place').first().text().trim(),
-        scheduleText: $el.find('.fest-schedule').first().text().trim(),
+  const windowEnd = addDaysYmd(todayJst(), FL_WINDOW_DAYS);
+  let pagesFetched = 0;
+  outer:
+  for (let batchStart = 1; batchStart <= FL_MAX_PAGES; batchStart += 3) {
+    const batchPages = [batchStart, batchStart + 1, batchStart + 2].filter((p) => p <= FL_MAX_PAGES);
+    const batchHtml = await Promise.all(batchPages.map(async (page) => {
+      const url = page === 1 ? 'https://festival-life.com/festival' : `https://festival-life.com/festival/page/${page}`;
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        try {
+          return await fetchText(url, { timeoutMs: FL_LIST_TIMEOUT_MS });
+        } catch (e) {
+          log(`A Festival Life page${page}: FETCH FAILED attempt${attempt} (${e.message})`);
+          if (attempt === 2) { stats.A.error = e.message; return null; }
+          await sleep(1000);
+        }
+      }
+      return null;
+    }));
+    for (let i = 0; i < batchPages.length; i++) {
+      const page = batchPages[i];
+      const html = batchHtml[i];
+      if (!html) continue; // 取得失敗ページは飛ばして次ページへ（全体は落とさない）
+      pagesFetched++;
+      const $ = cheerio.load(html);
+      const cards = $('.card-festival');
+      // $ はページごとに使い捨てるので、カード情報（文字列）だけを先に抜いておく
+      const pageCards = [];
+      cards.each((_, el) => {
+        const $el = $(el);
+        pageCards.push({
+          title: $el.find('.entry-title a').first().text().trim(),
+          detailUrl: $el.find('.entry-title a').first().attr('href') ?? '',
+          placeText: $el.find('.fest-place').first().text().trim(),
+          scheduleText: $el.find('.fest-schedule').first().text().trim(),
+        });
       });
-    });
+      const pageDates = pageCards
+        .map((c) => c.scheduleText.match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/))
+        .filter(Boolean)
+        .map((m) => toYmd(+m[1], +m[2], +m[3]))
+        .filter(Boolean)
+        .sort();
+      log(`A Festival Life page${page}: ${cards.length} cards dates=${pageDates[0] ?? '?'}..${pageDates[pageDates.length - 1] ?? '?'}`);
+      if (cards.length === 0) break outer;
+      cardsAll.push(...pageCards);
+      // 開催日順のため、ページ内の最古日がウィンドウ終端を超えたら以降は対象外
+      if (pageDates.length && pageDates[0] > windowEnd) {
+        log(`A Festival Life: page${page} earliest ${pageDates[0]} > windowEnd ${windowEnd}, stop paging`);
+        break outer;
+      }
+    }
   }
+  stats.A.pages = pagesFetched;
   // 詳細ページはドメイン別スロットル（最大3並列・間隔180ms）の範囲で並列取得する
   let detailFetched = 0;
   let detailSkipped = 0;
+  let detailDeferred = 0;
   const freshLimit = addDaysYmd(todayJst(), FL_DETAIL_CACHE_FRESH_DAYS);
   const detailed = await Promise.all(cardsAll.map(async (card) => {
     const { title, detailUrl, placeText, scheduleText } = card;
@@ -476,10 +523,10 @@ async function fetchFestivalLife(stats, flCache) {
       artistNames = [...cached.artistNames];
       if (cached.prefecture) prefecture = cached.prefecture;
       detailSkipped++;
-    } else if (detailUrl) {
+    } else if (detailUrl && detailFetched < FL_DETAIL_MAX_FETCH) {
       detailFetched++;
       try {
-        const dHtml = await fetchText(detailUrl);
+        const dHtml = await fetchText(detailUrl, { timeoutMs: FL_DETAIL_TIMEOUT_MS });
         const $d = cheerio.load(dHtml);
         const $content = $d('.entry-content');
         // 「最新ニュース」欄（.news-item）から、対象回に関係するものだけを使う。
@@ -518,6 +565,8 @@ async function fetchFestivalLife(stats, flCache) {
       } catch (e) {
         log(`A detail fetch failed (${detailUrl}): ${e.message}`);
       }
+    } else if (detailUrl) {
+      detailDeferred++; // 上限到達分は次回実行へ（イベント自体は登録する）
     }
 
     return {
@@ -535,7 +584,8 @@ async function fetchFestivalLife(stats, flCache) {
   stats.A.withArtists = events.filter((e) => e.artistNames.length > 0).length;
   stats.A.detailFetched = detailFetched;
   stats.A.detailSkipped = detailSkipped;
-  log(`A Festival Life: detail pages fetched=${detailFetched} skipped(cache)=${detailSkipped}`);
+  stats.A.detailDeferred = detailDeferred;
+  log(`A Festival Life: detail pages fetched=${detailFetched} skipped(cache)=${detailSkipped} deferred(cap)=${detailDeferred}`);
   return events;
 }
 
@@ -1082,7 +1132,7 @@ async function main() {
   const withArtists = events.filter((e) => (e.artistNames ?? []).length > 0).length;
   const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
   log(`DONE total=${events.length} withArtists=${withArtists} elapsed=${elapsed}s`);
-  log(` A festival-life=${stats.A.count} (withArtists=${stats.A.withArtists ?? 0}, detailFetched=${stats.A.detailFetched ?? 0}, detailSkipped=${stats.A.detailSkipped ?? 0})${stats.A.error ? ` error=${stats.A.error}` : ''}`);
+  log(` A festival-life=${stats.A.count} (withArtists=${stats.A.withArtists ?? 0}, pages=${stats.A.pages ?? 0}, detailFetched=${stats.A.detailFetched ?? 0}, detailSkipped=${stats.A.detailSkipped ?? 0})${stats.A.error ? ` error=${stats.A.error}` : ''}`);
   log(` G eplus-general=${stats.G.count} (withArtists=${stats.G.withArtists ?? 0}, pages=${stats.G.pages ?? 0}, scanned=${stats.G.scanned ?? 0}, so_kensu=${stats.G.soKensu ?? '?'})${stats.G.error ? ` error=${stats.G.error}` : ''}`);
   log(` R rss-complement=${stats.R.count ?? 0} ${JSON.stringify(stats.R)}`);
   const epEvents = events.filter((e) => e.externalEventId?.startsWith('ep_'));
