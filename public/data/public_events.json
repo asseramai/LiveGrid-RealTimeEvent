@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:33:41+09:00",
+  "updatedAt": "2026-12-19T20:18:39+09:00",
   "events": [
     {
       "externalEventId": "ep_4622750001-P0030001P021001",
@@ -313,7 +313,8 @@
       "date": "2026-12-19",
       "venue": "THE CLUB NAGASAKI",
       "prefecture": "長崎県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0017970001-P0030177P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0017970001-P0030177P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_43-al-15thanniversarybest_20261219",
@@ -335,7 +336,8 @@
       "date": "2026-12-19",
       "venue": "Live House Hearts",
       "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4598600001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4598600001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0234910001-P0030023P021001",
@@ -358,7 +360,8 @@
       "date": "2026-12-19",
       "venue": "A Talk Club WOOFER",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4636000001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4636000001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4594680001-P0030001P021001",
@@ -369,7 +372,8 @@
       "date": "2026-12-19",
       "venue": "祇園JTN",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4594680001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4594680001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4629890001-P0030002P021001",
@@ -4307,6 +4311,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4314930004-P0030006P021020",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270104",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-01-04",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111185"
     },
     {
       "externalEventId": "ep_0752210001-P0030006P021001",
@@ -11453,6 +11468,18 @@
       "genre": "アニソン・声優"
     },
     {
+      "externalEventId": "ep_4653240001-P0030001P021001",
+      "title": "kobore / Cloudy",
+      "artistNames": [
+        "kobore",
+        "Cloudy"
+      ],
+      "date": "2027-03-01",
+      "venue": "千葉LOOK",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4653240001-P0030001P021001"
+    },
+    {
       "externalEventId": "ep_3291800001-P0030065P021001",
       "title": "リュックと添い寝ごはん",
       "artistNames": [
@@ -13030,6 +13057,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "ep_3173040001-P0030125P021001",
+      "title": "オレンジスパイニクラブ",
+      "artistNames": [
+        "オレンジスパイニクラブ"
+      ],
+      "date": "2027-03-09",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/3173040001-P0030125P021001"
+    },
+    {
       "externalEventId": "ep_0164650006-P0030801P021001",
       "title": "ザ･クロマニヨンズ",
       "artistNames": [
@@ -13813,7 +13851,11 @@
     {
       "externalEventId": "fl_rumble_jag_2027_20270313",
       "title": "RUMBLE x JAG 2027",
-      "artistNames": [],
+      "artistNames": [
+        "マキシマム ザ ホルモン",
+        "Dragon Ash",
+        "¥ellow Bucks"
+      ],
       "date": "2027-03-13",
       "venue": "Aichi Sky Expo 展示ホールA",
       "prefecture": "愛知県",
@@ -18226,6 +18268,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0727040001-P0030047P021001"
     },
     {
+      "externalEventId": "rss_barks_specialothers-10-specialothersiii_20270410",
+      "title": "SPECIAL OTHERS、10年ぶりにコラボプロジェクト始動。『SPECIAL OTHERS Ⅲ』発売＋歴代ゲストを招いた公演開催へ",
+      "artistNames": [
+        "SPECIAL OTHERS"
+      ],
+      "date": "2027-04-10",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111095"
+    },
+    {
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270410",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
@@ -18792,6 +18845,17 @@
       "prefecture": "鹿児島県",
       "ticketUrl": "https://eplus.jp/sf/detail/1067550001-P0030311P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270415",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-04-15",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111185"
     },
     {
       "externalEventId": "ep_2367220001-P0030126P021001",
@@ -19455,6 +19519,17 @@
       "ticketUrl": "https://barks.jp/news/1109589"
     },
     {
+      "externalEventId": "rss_barks_specialothers-10-specialothersiii_20270508",
+      "title": "SPECIAL OTHERS、10年ぶりにコラボプロジェクト始動。『SPECIAL OTHERS Ⅲ』発売＋歴代ゲストを招いた公演開催へ",
+      "artistNames": [
+        "SPECIAL OTHERS"
+      ],
+      "date": "2027-05-08",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111095"
+    },
+    {
       "externalEventId": "rss_barks_15-11_20270511",
       "title": "ゲスの極み乙女、結成15周年記念公演＜ゲス乙女大集会〜11年ぶりの武道館編〜＞開催決定",
       "artistNames": [
@@ -19609,6 +19684,17 @@
       "ticketUrl": "https://barks.jp/news/1110459"
     },
     {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270613",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-06-13",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111185"
+    },
+    {
       "externalEventId": "rss_barks_backnumber_20270614",
       "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
       "artistNames": [
@@ -19708,6 +19794,28 @@
       "ticketUrl": "https://barks.jp/news/1110459"
     },
     {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270630",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-06-30",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111185"
+    },
+    {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270701",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-07-01",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111185"
+    },
+    {
       "externalEventId": "rss_barks_6thal-2-cd_20270703",
       "title": "あいみょん、6th ALより2曲の先行配信決定。弾き語りCDのビハインド映像＆新アー写解禁も",
       "artistNames": [
@@ -19728,6 +19836,17 @@
       "venue": "マリンメッセ福岡",
       "prefecture": "福岡県",
       "ticketUrl": "https://barks.jp/news/1110459"
+    },
+    {
+      "externalEventId": "rss_barks_jo0ji-2027-12-7-2nd_20270714",
+      "title": "jo0ji、2027年12月に初の日本武道館ワンマン決定。7月には2ndアルバムリリースも",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-07-14",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111181"
     },
     {
       "externalEventId": "rss_barks_8th-2027-4_20270715",
@@ -19829,6 +19948,17 @@
       "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270911",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-09-11",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111185"
+    },
+    {
       "externalEventId": "rss_barks_ai-who-sai_20270912",
       "title": "AI、ニューアルバム『Who’s AI』発売日＆収録詳細を発表",
       "artistNames": [
@@ -19838,6 +19968,17 @@
       "venue": "横浜アリーナ",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1110080"
+    },
+    {
+      "externalEventId": "rss_barks_mi-2027-5-horuz_20270912",
+      "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
+      "artistNames": [
+        "ØMI"
+      ],
+      "date": "2027-09-12",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111185"
     },
     {
       "externalEventId": "rss_barks_backnumber_20270924",
@@ -20071,6 +20212,17 @@
       "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
+      "externalEventId": "rss_barks_jo0ji-2027-12-7-2nd_20271211",
+      "title": "jo0ji、2027年12月に初の日本武道館ワンマン決定。7月には2ndアルバムリリースも",
+      "artistNames": [
+        "jo0ji"
+      ],
+      "date": "2027-12-11",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111181"
+    },
+    {
       "externalEventId": "rss_barks_lunasea-2days-36_20271212",
       "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞を横浜アリーナ2DAYS開催決定＋出演者第一弾発表に36名",
       "artistNames": [
@@ -20091,6 +20243,17 @@
       "venue": "Zepp DiverCity",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_lunasea-takuya-uverworld-gackt_20271213",
+      "title": "LUNA SEA、トリビュートライヴ＜真矢祭＞追加出演者にTAKUYA∞（UVERworld）、GACKT",
+      "artistNames": [
+        "LUNA SEA"
+      ],
+      "date": "2027-12-13",
+      "venue": "神戸ワールド記念ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://barks.jp/news/1111206"
     },
     {
       "externalEventId": "rss_barks_penthouse-galacticcinema_20271217",
