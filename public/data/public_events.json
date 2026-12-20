@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:33:56+09:00",
+  "updatedAt": "2026-12-20T20:19:13+09:00",
   "events": [
     {
       "externalEventId": "ep_4629890001-P0030002P021001",
@@ -248,7 +248,22 @@
         "名誉伝説",
         "『ユイカ』",
         "Laughing Hick",
-        "www.merryrockparade.jp"
+        "www.merryrockparade.jp",
+        "Aooo",
+        "CLAN QUEEN",
+        "クリープハイプ",
+        "GLIM SPANKY",
+        "go!go!vanillas",
+        "サバシスター",
+        "超能力戦士ドリアン",
+        "10-FEET",
+        "Novelbright",
+        "ハンブレッダーズ",
+        "04 Limited Sazabys",
+        "フレデリック",
+        "HEY-SMITH",
+        "ヤバイTシャツ屋さん",
+        "緑黄色社会"
       ],
       "date": "2026-12-20",
       "venue": "ポートメッセなごや1号館～3号館",
@@ -14644,6 +14659,23 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_4638670001-P0030001P021001",
+      "title": "JOE BIRTHDAY LIVE EVENT「WELCOME TO THE FACE 2027」",
+      "artistNames": [
+        "CAST:DASEIN",
+        "ーASSOCIATE MUSICIANー",
+        "Gt:朝井’SCOTTIE’泰生",
+        "Mnp:山田巧",
+        "ーGUEST MUSICIANー",
+        "Gt:PANTHER",
+        "Ba:寺沢功一"
+      ],
+      "date": "2027-03-16",
+      "venue": "渋谷REX",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4638670001-P0030001P021001"
+    },
+    {
       "externalEventId": "ep_3991060001-P0030077P021001",
       "title": "the奥歯’s",
       "artistNames": [
@@ -15519,6 +15551,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/3253500001-P0030085P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270320",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-03-20",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_kyon_fes_2027_20270320",
@@ -18287,6 +18330,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270404",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-04-04",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "ep_3809690001-P0030008P021001",
       "title": "ISEKI(キマグレン)/Rake",
       "artistNames": [
@@ -18689,7 +18743,8 @@
       "date": "2027-04-07",
       "venue": "TOONICE",
       "prefecture": "香川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640830001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640830001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4053030001-P0030023P021002",
@@ -18700,7 +18755,8 @@
       "date": "2027-04-07",
       "venue": "KT Zepp Yokohama",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4053030001-P0030023P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4053030001-P0030023P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4602430001-P0030007P021001",
@@ -18735,7 +18791,8 @@
       "date": "2027-04-07",
       "venue": "南青山マンダラ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640430001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640430001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_bts_20270408",
@@ -20315,6 +20372,17 @@
       "ticketUrl": "https://festival-life.com/festival/girls_groove_innovation_2027"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270424",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-04-24",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030394P021002",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -20360,6 +20428,17 @@
       "venue": "VARIT.ほか",
       "prefecture": "兵庫県",
       "ticketUrl": "https://festival-life.com/festival/acoustic_festival_2027"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270425",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-04-25",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_playback_fes_2027_20270425",
@@ -20502,6 +20581,17 @@
       "ticketUrl": "https://festival-life.com/festival/sustaina_beauty_2027"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270502",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-05-02",
+      "venue": "セキスイハイムスーパーアリーナ",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "fl_onefes_2027_20270502",
       "title": "ONEFES 2027",
       "artistNames": [],
@@ -20547,6 +20637,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109589"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270508",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-05-08",
+      "venue": "セキスイハイムスーパーアリーナ",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_okinawa_fes_milafete_2027_20270508",
@@ -20670,6 +20771,17 @@
       "venue": "有馬富士公園 休養ゾーン",
       "prefecture": "兵庫県",
       "ticketUrl": "https://festival-life.com/festival/arifuji_weekenders_2027"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270515",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-05-15",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_nerd_odyssey_2027_20270515",
@@ -20817,6 +20929,17 @@
       "venue": "飛騨の里",
       "prefecture": "岐阜県",
       "ticketUrl": "https://festival-life.com/festival/hidatakayama_jazz_2027"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270523",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-05-23",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_met_jazz_tokyo_2027_20270528",
@@ -21071,6 +21194,17 @@
       "ticketUrl": "https://festival-life.com/festival/festival_fruezinho_2027"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270612",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-06-12",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "fl_miminoko_fes_kichijoji_2027_20270612",
       "title": "MiMiNOKOROCK FES JAPAN in 吉祥寺 2027",
       "artistNames": [],
@@ -21089,6 +21223,17 @@
       "venue": "日本ガイシホール",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1110459"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270613",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-06-13",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "rss_barks_mi-2027-5-horuz_20270613",
@@ -21193,6 +21338,17 @@
       "ticketUrl": "https://barks.jp/news/1110533"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270620",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-06-20",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "rss_barks_6thal-2-cd_20270622",
       "title": "あいみょん、6th ALより2曲の先行配信決定。弾き語りCDのビハインド映像＆新アー写解禁も",
       "artistNames": [
@@ -21226,6 +21382,17 @@
       "ticketUrl": "https://barks.jp/news/1110533"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270626",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-06-26",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "fl_soraon_2027_20270626",
       "title": "SORAON2027",
       "artistNames": [
@@ -21248,6 +21415,17 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1110459"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270627",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-06-27",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "fl_mihoudai_nagoya_2027_20270627",
@@ -21281,6 +21459,17 @@
       "ticketUrl": "https://barks.jp/news/1111185"
     },
     {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270703",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-07-03",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
       "externalEventId": "rss_barks_6thal-2-cd_20270703",
       "title": "あいみょん、6th ALより2曲の先行配信決定。弾き語りCDのビハインド映像＆新アー写解禁も",
       "artistNames": [
@@ -21299,6 +21488,28 @@
       "venue": "立山城総合運動公園 太陽が丘特設野外ステージ",
       "prefecture": "京都府",
       "ticketUrl": "https://festival-life.com/festival/kyoto_daisakusen_2027"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270704",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-07-04",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
+      "externalEventId": "rss_barks_hana-tv-mashle-op_20270710",
+      "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
+      "artistNames": [
+        "HANA"
+      ],
+      "date": "2027-07-10",
+      "venue": "さいたまスーパーアリーナ",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
       "externalEventId": "rss_barks_6thal-2-cd_20270710",
