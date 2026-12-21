@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:50:21+09:00",
+  "updatedAt": "2026-12-21T20:36:53+09:00",
   "events": [
     {
       "externalEventId": "ep_0799180001-P0030004P021001",
@@ -171,6 +171,17 @@
       "venue": "梅田クラブクアトロ",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0062600001-P0030733P021001"
+    },
+    {
+      "externalEventId": "rss_barks_psychicfever-5_20261221",
+      "title": "PSYCHIC FEVER、デビュー5周年を記念した初の日本武道館公演開催決定",
+      "artistNames": [
+        "PSYCHIC FEVER"
+      ],
+      "date": "2026-12-21",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111459"
     },
     {
       "externalEventId": "ep_0009280003-P0030061P021002",
@@ -9857,6 +9868,18 @@
       "genre": "パンク・ラウド"
     },
     {
+      "externalEventId": "ep_4457970001-P0030023P021001",
+      "title": "WORSTRASH",
+      "artistNames": [
+        "WORSTRASH"
+      ],
+      "date": "2027-02-18",
+      "venue": "SPREAD",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4457970001-P0030023P021001",
+      "genre": "ロック"
+    },
+    {
       "externalEventId": "rss_barks_event_20270218",
       "title": "キュウソネコカミ、ミニアルバム『チルノーチル』収録曲＆ジャケ写解禁",
       "artistNames": [
@@ -13245,6 +13268,17 @@
       "genre": "パンク・ラウド"
     },
     {
+      "externalEventId": "ep_3521070001-P0030050P021001",
+      "title": "Bray me",
+      "artistNames": [
+        "bacho"
+      ],
+      "date": "2027-03-10",
+      "venue": "Yogibo HOLY MOUNTAIN",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/3521070001-P0030050P021001"
+    },
+    {
       "externalEventId": "ep_0557730001-P0030385P021001",
       "title": "MAN WITH A MISSION",
       "artistNames": [
@@ -14296,7 +14330,8 @@
       "externalEventId": "ep_0006410001-P0030534P021001",
       "title": "MISIA",
       "artistNames": [
-        "MISIA"
+        "MISIA",
+        "Aぇ! group"
       ],
       "date": "2027-03-14",
       "venue": "大阪城ホール",
@@ -16971,6 +17006,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4633420001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270327",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-03-27",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
       "externalEventId": "rss_barks_bts_20270327",
       "title": "BTS、ワールドツアー追加開催決定",
       "artistNames": [
@@ -17130,6 +17176,17 @@
       "venue": "ワールド記念ホール",
       "prefecture": "兵庫県",
       "ticketUrl": "https://festival-life.com/festival/the_performance_2027"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270328",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-03-28",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "ep_3778130001-P0030005P021002",
@@ -17368,6 +17425,17 @@
       "venue": "松山市民会館 大ホール",
       "prefecture": "愛媛県",
       "ticketUrl": "https://eplus.jp/sf/detail/0012400001-P0030311P021001"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270329",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-03-29",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "ep_1067550001-P0030306P021001",
@@ -17646,6 +17714,17 @@
       "venue": "Music Club JANUS",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4063910001-P0030045P021002"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270331",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-03-31",
+      "venue": "朱鷺メッセ",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "ep_0174910001-P0030004P021001",
@@ -19005,7 +19084,8 @@
       "date": "2027-04-08",
       "venue": "よこすか芸術劇場",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4199370001-P0030017P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4199370001-P0030017P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_bts_20270408",
@@ -19053,7 +19133,8 @@
       "date": "2027-04-08",
       "venue": "アメリカ村 DROP",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4645290001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4645290001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_1831700001-P0030006P021001",
@@ -19076,7 +19157,8 @@
       "date": "2027-04-08",
       "venue": "厚木市文化会館 大ホール",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030809P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030809P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4643020001-P0030001P021001",
@@ -19137,7 +19219,8 @@
       "date": "2027-04-08",
       "venue": "仙台 FLYING SON",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0033960001-P0030724P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0033960001-P0030724P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4638380001-P0030001P021001",
@@ -19148,7 +19231,8 @@
       "date": "2027-04-08",
       "venue": "Music Club JANUS",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4638380001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4638380001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4640430001-P0030001P021002",
@@ -19159,7 +19243,8 @@
       "date": "2027-04-08",
       "venue": "南青山マンダラ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640430001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640430001-P0030001P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_breakerz-5-linecubeshibuya-20_20270409",
@@ -20860,6 +20945,17 @@
       "ticketUrl": "https://festival-life.com/festival/sustaina_beauty_2027"
     },
     {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270502",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-02",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
       "externalEventId": "rss_barks_hana-tv-mashle-op_20270502",
       "title": "HANA、新曲がTVアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』OPテーマに",
       "artistNames": [
@@ -20889,6 +20985,17 @@
       "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
     },
     {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270503",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-03",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
       "externalEventId": "fl_takatsuki_jazz_street_2027_20270503",
       "title": "第29回高槻ジャズストリート",
       "artistNames": [],
@@ -20896,6 +21003,17 @@
       "venue": "芥川商店街特設会場ほか",
       "prefecture": "大阪府",
       "ticketUrl": "https://festival-life.com/festival/takatsuki_jazz_street_2027"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270504",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-04",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "fl_kobe_mellow_cruise_2027_20270504",
@@ -21117,6 +21235,28 @@
       "venue": "名古屋国際会議場センチュリーホール",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1109525"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270517",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-17",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270518",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-18",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "fl_greenroom_fes_2027_20270522",
@@ -21353,6 +21493,17 @@
       "ticketUrl": "https://barks.jp/news/1110080"
     },
     {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270530",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-05-30",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
       "externalEventId": "fl_itumademo_sekaiha_2027_20270530",
       "title": "いつまでも世界は…第十三回",
       "artistNames": [],
@@ -21360,6 +21511,26 @@
       "venue": "河原町エリア各会場",
       "prefecture": "京都府",
       "ticketUrl": "https://festival-life.com/festival/itumademo_sekaiha_2027"
+    },
+    {
+      "externalEventId": "rss_barks_anosora-liquidroom-1st_20270601",
+      "title": "新アイドル・ANOSORAが満を持してデビューライブ開催。 LIQUIDROOMでの1stワンマンも発表",
+      "artistNames": [],
+      "date": "2027-06-01",
+      "venue": "LIQUIDROOM",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111503"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270605",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-06-05",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "fl_fuji_sun_2027_20270605",
@@ -21422,6 +21593,17 @@
       "venue": "産業展示館",
       "prefecture": "石川県",
       "ticketUrl": "https://festival-life.com/festival/million_rock_2027"
+    },
+    {
+      "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270606",
+      "title": "Aぇ! group、3rdアルバム『ENJOYN』リリース決定。全国アリーナツアーも開催",
+      "artistNames": [
+        "Aぇ! group"
+      ],
+      "date": "2027-06-06",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
       "externalEventId": "rss_barks_8th-2027-4_20270609",
@@ -22119,6 +22301,17 @@
       "ticketUrl": "https://festival-life.com/festival/ah_one_2027"
     },
     {
+      "externalEventId": "rss_barks_psychicfever-5_20270923",
+      "title": "PSYCHIC FEVER、デビュー5周年を記念した初の日本武道館公演開催決定",
+      "artistNames": [
+        "PSYCHIC FEVER"
+      ],
+      "date": "2027-09-23",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111459"
+    },
+    {
       "externalEventId": "rss_barks_backnumber_20270924",
       "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
       "artistNames": [
@@ -22359,6 +22552,17 @@
       "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20271206",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2027-12-06",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
       "externalEventId": "rss_barks_jo0ji-2027-12-7-2nd_20271211",
       "title": "jo0ji、2027年12月に初の日本武道館ワンマン決定。7月には2ndアルバムリリースも",
       "artistNames": [
@@ -22423,6 +22627,61 @@
       "venue": "神戸ワールド記念ホール",
       "prefecture": "兵庫県",
       "ticketUrl": "https://barks.jp/news/1111206"
+    },
+    {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20280129",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2028-01-29",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20280130",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2028-01-30",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20280226",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2028-02-26",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20280227",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2028-02-27",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_official-dism-2027-11-5_20280401",
+      "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
+      "artistNames": [
+        "Official髭男dism"
+      ],
+      "date": "2028-04-01",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111505"
     }
   ]
 }
