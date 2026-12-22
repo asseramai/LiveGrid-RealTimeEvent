@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:44:23+09:00",
+  "updatedAt": "2026-12-22T20:30:26+09:00",
   "events": [
     {
       "externalEventId": "ep_4633660001-P0030001P021001",
@@ -3669,7 +3669,7 @@
         "ナナコロビヤオキ"
       ],
       "date": "2027-01-05",
-      "venue": "Zepp Shinjuku (TOKYO)",
+      "venue": "Zepp Shinjuku",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4469550002-P0030005P021001",
       "genre": "アイドル"
@@ -20769,7 +20769,8 @@
       "date": "2027-04-22",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_1718770001-P0030109P021002",
@@ -20780,7 +20781,8 @@
       "date": "2027-04-22",
       "venue": "日本ガイシホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1718770001-P0030109P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/1718770001-P0030109P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4396660001-P0030004P021001",
@@ -20792,7 +20794,8 @@
       "date": "2027-04-22",
       "venue": "福島LIVE SQUARE 2nd LINE",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4396660001-P0030004P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4396660001-P0030004P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0025110001-P0030168P021001",
@@ -20814,7 +20817,8 @@
       "date": "2027-04-22",
       "venue": "神戸国際会館 こくさいホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030813P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030813P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0017720001-P0030400P021001",
@@ -20858,7 +20862,8 @@
       "date": "2027-04-22",
       "venue": "仙台darwin",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4639760001-P0030005P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4639760001-P0030005P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4654440001-P0030001P021001",
@@ -20878,7 +20883,8 @@
       "date": "2027-04-23",
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0764940001-P0030210P021001",
@@ -20911,7 +20917,8 @@
       "date": "2027-04-23",
       "venue": "border-live music&amp;drinks-",
       "prefecture": "福岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3667270001-P0030020P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3667270001-P0030020P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4652940001-P0030001P021001",
@@ -21086,6 +21093,15 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1109986"
+    },
+    {
+      "externalEventId": "rss_barks_asobiexpoosaka2027_20270427",
+      "title": "ミュージック＆カルチャーフェス＜ASOBIEXPO OSAKA 2027＞開催決定",
+      "artistNames": [],
+      "date": "2027-04-27",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1004041"
     },
     {
       "externalEventId": "rss_barks_zilqy-2027-duality-deviloof-sablehills-koiai-2_20270428",
