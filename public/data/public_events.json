@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:28:35+09:00",
+  "updatedAt": "2026-12-22T12:44:23+09:00",
   "events": [
     {
       "externalEventId": "ep_4633660001-P0030001P021001",
@@ -5995,7 +5995,8 @@
       "date": "2027-01-21",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030007P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030007P021020",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_0557730001-P0030373P021002",
@@ -7736,7 +7737,19 @@
       "date": "2027-02-04",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030021P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030021P021020",
+      "genre": "アイドル"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270204",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-02-04",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "ep_0982430001-P0030322P021001",
@@ -8446,6 +8459,17 @@
       "prefecture": "長崎県",
       "ticketUrl": "https://eplus.jp/sf/detail/0382430002-P0030481P021001",
       "genre": "パンク・ラウド"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270209",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-02-09",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "ep_4647100001-P0030001P021001",
@@ -10293,6 +10317,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270222",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-02-22",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111611"
+    },
+    {
       "externalEventId": "ep_4642930001-P0030001P021001",
       "title": "アサガオRan生誕主催『Happy UNBIRTHDAY To U』",
       "artistNames": [
@@ -11652,6 +11687,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270303",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-03-03",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111611"
+    },
+    {
       "externalEventId": "ep_4621140001-P0030002P021001",
       "title": "WESTSIDE COWBOY",
       "artistNames": [
@@ -12632,6 +12678,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/2520550001-P0030005P021001"
     },
     {
+      "externalEventId": "rss_barks_soala_20270307",
+      "title": "Soala、大阪にて無料ワンマンライブ開催決定「メジャーデビューを経た今だからこそ覚悟を持って挑みたい」",
+      "artistNames": [
+        "Soala"
+      ],
+      "date": "2027-03-07",
+      "venue": "Zepp Namba",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111626"
+    },
+    {
       "externalEventId": "ep_4635860001-P0030001P021001",
       "title": "タブレット純･つボイノリオ･藤岡藤巻",
       "artistNames": [
@@ -12816,6 +12873,17 @@
       "venue": "渋谷CLUB QUATTRO",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0843820001-P0030035P021001"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270308",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-03-08",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "ep_0164650006-P0030800P021001",
@@ -13236,7 +13304,8 @@
       "date": "2027-03-11",
       "venue": "福島県･いわき市文化センター大ホール",
       "prefecture": "福島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0042180001-P0030304P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0042180001-P0030304P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4625530001-P0030001P021001",
@@ -13320,7 +13389,8 @@
       "date": "2027-03-11",
       "venue": "EX THEATER ROPPONGI",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3443330001-P0030012P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3443330001-P0030012P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4347630001-P0030044P021001",
@@ -15026,7 +15096,8 @@
       "date": "2027-03-18",
       "venue": "京都 磔磔",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4652620001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4652620001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0120630001-P0030231P021001",
@@ -15271,6 +15342,17 @@
       "venue": "梅田Shangri-La",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0195850001-P0030006P021001"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270319",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-03-19",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "ep_4628710001-P0030001P021003",
@@ -16692,6 +16774,17 @@
       "venue": "渋谷クラブクアトロ",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4409120001-P0030005P021001"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270325",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-03-25",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "ep_0114690001-P0031042P021001",
@@ -20668,6 +20761,197 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3489620001-P0030063P021001"
     },
     {
+      "externalEventId": "ep_0006410001-P0030535P021001",
+      "title": "MISIA",
+      "artistNames": [
+        "MISIA"
+      ],
+      "date": "2027-04-22",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021001"
+    },
+    {
+      "externalEventId": "ep_1718770001-P0030109P021002",
+      "title": "あいみょん",
+      "artistNames": [
+        "あいみょん"
+      ],
+      "date": "2027-04-22",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/1718770001-P0030109P021002"
+    },
+    {
+      "externalEventId": "ep_4396660001-P0030004P021001",
+      "title": "ガラスの靴は落とさない",
+      "artistNames": [
+        "ガラスの靴は落とさない",
+        "and more"
+      ],
+      "date": "2027-04-22",
+      "venue": "福島LIVE SQUARE 2nd LINE",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/4396660001-P0030004P021001"
+    },
+    {
+      "externalEventId": "ep_0025110001-P0030168P021001",
+      "title": "ザ･グレン･ミラーオーケストラ",
+      "artistNames": [
+        "ザ･グレン･ミラーオーケストラ"
+      ],
+      "date": "2027-04-22",
+      "venue": "かつしかシンフォニーヒルズ モーツァルトホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0025110001-P0030168P021001"
+    },
+    {
+      "externalEventId": "ep_0164650006-P0030813P021001",
+      "title": "ザ･クロマニヨンズ",
+      "artistNames": [
+        "ザ･クロマニヨンズ"
+      ],
+      "date": "2027-04-22",
+      "venue": "神戸国際会館 こくさいホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030813P021001"
+    },
+    {
+      "externalEventId": "ep_0017720001-P0030400P021001",
+      "title": "南こうせつ",
+      "artistNames": [
+        "南こうせつ"
+      ],
+      "date": "2027-04-22",
+      "venue": "田川文化センター",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0017720001-P0030400P021001"
+    },
+    {
+      "externalEventId": "ep_4650180001-P0030001P021001",
+      "title": "坂本冬美コンサート2027",
+      "artistNames": [
+        "坂本冬美"
+      ],
+      "date": "2027-04-22",
+      "venue": "函館サーモン･まるなまホール 大ホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://eplus.jp/sf/detail/4650180001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_0036090001-P0030617P021001",
+      "title": "氷川きよし",
+      "artistNames": [
+        "氷川きよし"
+      ],
+      "date": "2027-04-22",
+      "venue": "Niterra日本特殊陶業市民会館フォレストホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0036090001-P0030617P021001"
+    },
+    {
+      "externalEventId": "ep_4639760001-P0030005P021001",
+      "title": "田中聖",
+      "artistNames": [
+        "田中聖"
+      ],
+      "date": "2027-04-22",
+      "venue": "仙台darwin",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4639760001-P0030005P021001"
+    },
+    {
+      "externalEventId": "ep_4654440001-P0030001P021001",
+      "title": "黒蜜47都道府県ONEMAN TOUR「2回目の告白」～千葉～",
+      "artistNames": [],
+      "date": "2027-04-22",
+      "venue": "柏Thumb Up",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4654440001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_0006410001-P0030535P021002",
+      "title": "MISIA",
+      "artistNames": [
+        "MISIA"
+      ],
+      "date": "2027-04-23",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021002"
+    },
+    {
+      "externalEventId": "ep_0764940001-P0030210P021001",
+      "title": "Ms.OOJA",
+      "artistNames": [
+        "Ms.OOJA"
+      ],
+      "date": "2027-04-23",
+      "venue": "Zepp DiverCity TOKYO",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0764940001-P0030210P021001"
+    },
+    {
+      "externalEventId": "ep_4648850001-P0030004P021001",
+      "title": "PAUL SIMON",
+      "artistNames": [
+        "PAUL SIMON"
+      ],
+      "date": "2027-04-23",
+      "venue": "広島上野学園ホール",
+      "prefecture": "広島県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4648850001-P0030004P021001"
+    },
+    {
+      "externalEventId": "ep_3667270001-P0030020P021001",
+      "title": "YU",
+      "artistNames": [
+        "YU"
+      ],
+      "date": "2027-04-23",
+      "venue": "border-live music&amp;drinks-",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://eplus.jp/sf/detail/3667270001-P0030020P021001"
+    },
+    {
+      "externalEventId": "ep_4652940001-P0030001P021001",
+      "title": "アドフェス",
+      "artistNames": [
+        "GOTCHAROCKA",
+        "CHAQLA.",
+        "ユナイト",
+        "0.1gの誤算",
+        "FASHION SHOW by SHINO"
+      ],
+      "date": "2027-04-23",
+      "venue": "渋谷ストリームホール",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4652940001-P0030001P021001"
+    },
+    {
+      "externalEventId": "ep_0025110001-P0030169P021001",
+      "title": "ザ･グレン･ミラー オーケストラ",
+      "artistNames": [
+        "The Glenn Miller Orchestra"
+      ],
+      "date": "2027-04-23",
+      "venue": "東大阪市文化創造館Dream House 大ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0025110001-P0030169P021001"
+    },
+    {
+      "externalEventId": "ep_4644220002-P0030001P021001",
+      "title": "夜の音楽会～今夜は箏×ジャズ～",
+      "artistNames": [
+        "箏 LEO",
+        "ピアノ 林正樹"
+      ],
+      "date": "2027-04-23",
+      "venue": "兵庫県立芸術文化センター KOBELCO大ホール",
+      "prefecture": "兵庫県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4644220002-P0030001P021001"
+    },
+    {
       "externalEventId": "fl_arabaki_rock_fes_2027_20270424",
       "title": "ARABAKI ROCK FEST.27",
       "artistNames": [
@@ -20782,6 +21066,17 @@
       "venue": "ミュージックタウン音市場",
       "prefecture": "沖縄県",
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021001"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20270425",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-04-25",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "rss_barks_10feet-2027-1_20270427",
@@ -21216,7 +21511,15 @@
     {
       "externalEventId": "fl_greenroom_fes_2027_20270522",
       "title": "GREENROOM FESTIVAL 2027 横浜",
-      "artistNames": [],
+      "artistNames": [
+        "Blood Orange",
+        "NUBIYAN TWIS",
+        "UA",
+        "Dragon Ash",
+        "Ben Harper",
+        "ELMIENE",
+        "SEKOU"
+      ],
       "date": "2027-05-22",
       "venue": "横浜赤レンガ倉庫",
       "prefecture": "神奈川県",
@@ -21371,7 +21674,15 @@
     {
       "externalEventId": "fl_greenroom_fes_2027-2_20270529",
       "title": "GREENROOM FESTIVAL 2027 神戸",
-      "artistNames": [],
+      "artistNames": [
+        "Blood Orange",
+        "NUBIYAN TWIS",
+        "UA",
+        "Dragon Ash",
+        "Ben Harper",
+        "ELMIENE",
+        "SEKOU"
+      ],
       "date": "2027-05-29",
       "venue": "神戸メリケンパーク",
       "prefecture": "兵庫県",
@@ -22109,7 +22420,7 @@
     },
     {
       "externalEventId": "fl_earth_celebration_2027_20270820",
-      "title": "アース・セレブレーション 2026",
+      "title": "アース・セレブレーション 2027",
       "artistNames": [
         "The Voices of South Africa",
         "蓮沼執太",
@@ -22165,6 +22476,17 @@
       "ticketUrl": "https://festival-life.com/festival/treasure05x_2027"
     },
     {
+      "externalEventId": "rss_barks_juju-undressed-1_20270908",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-09-08",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
       "externalEventId": "rss_barks_backnumber_20270910",
       "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
       "artistNames": [
@@ -22218,6 +22540,17 @@
       "ticketUrl": "https://barks.jp/news/1110080"
     },
     {
+      "externalEventId": "rss_barks_juju-undressed-1_20270912",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-09-12",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
       "externalEventId": "rss_barks_mi-2027-5-horuz_20270912",
       "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
       "artistNames": [
@@ -22256,6 +22589,28 @@
       "ticketUrl": "https://festival-life.com/festival/ah_one_2027"
     },
     {
+      "externalEventId": "rss_barks_juju-undressed-1_20270919",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-09-19",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
+      "externalEventId": "rss_barks_juju-undressed-1_20270920",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-09-20",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
       "externalEventId": "rss_barks_psychicfever-5_20270923",
       "title": "PSYCHIC FEVER、デビュー5周年を記念した初の日本武道館公演開催決定",
       "artistNames": [
@@ -22276,6 +22631,17 @@
       "venue": "Zepp Osaka Bayside",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_juju-undressed-1_20270924",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-09-24",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111605"
     },
     {
       "externalEventId": "rss_barks_backnumber_20270925",
@@ -22307,6 +22673,39 @@
       "venue": "やまぎん県民ホール",
       "prefecture": "山形県",
       "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_juju-undressed-1_20271009",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-10-09",
+      "venue": "東京国際フォーラム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
+      "externalEventId": "rss_barks_juju-undressed-1_20271010",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-10-10",
+      "venue": "東京国際フォーラム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
+      "externalEventId": "rss_barks_juju-undressed-1_20271011",
+      "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
+      "artistNames": [
+        "JUJU"
+      ],
+      "date": "2027-10-11",
+      "venue": "東京国際フォーラム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111605"
     },
     {
       "externalEventId": "rss_barks_famien2026_20271011",
@@ -22593,6 +22992,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1111459"
+    },
+    {
+      "externalEventId": "rss_barks_uverworld-2027-4_20271221",
+      "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
+      "artistNames": [
+        "UVERworld"
+      ],
+      "date": "2027-12-21",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
       "externalEventId": "rss_barks_official-dism-2027-11-5_20280129",
