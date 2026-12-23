@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:28:20+09:00",
+  "updatedAt": "2026-12-23T12:44:54+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261223",
@@ -1730,7 +1730,10 @@
         "the dadadadys",
         "ルサンチマン",
         "虎の子ラミー",
-        "ユタ州"
+        "ユタ州",
+        "CAT ATE HOTDOGS",
+        "ANABANTFULLS",
+        "Hammer Head Shark"
       ],
       "date": "2026-12-29",
       "venue": "Spotify O-Crest",
@@ -6052,6 +6055,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030016P021023"
     },
     {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20270123",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-01-23",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111807"
+    },
+    {
       "externalEventId": "fl_hype_like_it_2027_20270123",
       "title": "Hype Like it!",
       "artistNames": [
@@ -6840,7 +6854,8 @@
       "date": "2027-01-29",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030015P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030015P021020",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_0003110004-P0030119P021001",
@@ -13571,6 +13586,18 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4632330001-P0030001P021002"
     },
     {
+      "externalEventId": "ep_0020240001-P0030298P021001",
+      "title": "SPARKS GO GO",
+      "artistNames": [
+        "SPARKS GO GO"
+      ],
+      "date": "2027-03-12",
+      "venue": "DRUM Be-1",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0020240001-P0030298P021001",
+      "genre": "ロック"
+    },
+    {
       "externalEventId": "ep_4652890001-P0030001P021002",
       "title": "theatrebrook 40th Anniversary Tour 「Never Die Tour」",
       "artistNames": [
@@ -13579,7 +13606,8 @@
       "date": "2027-03-12",
       "venue": "京都 磔磔",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4652890001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4652890001-P0030001P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4573520001-P0030002P021001",
@@ -13675,7 +13703,8 @@
       "date": "2027-03-12",
       "venue": "Billboard Live YOKOHAMA",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030051P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030051P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0478940001-P0030008P021001",
@@ -16799,7 +16828,8 @@
       "date": "2027-03-26",
       "venue": "豊洲PIT",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3764800001-P0030014P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3764800001-P0030014P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4528340001-P0030012P021001",
@@ -16811,7 +16841,8 @@
       "date": "2027-03-26",
       "venue": "奈良ネバーランド",
       "prefecture": "奈良県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4528340001-P0030012P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4528340001-P0030012P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_1353020001-P0030074P021001",
@@ -16845,7 +16876,8 @@
       "date": "2027-03-26",
       "venue": "Shibuya Milkyway",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4279610001-P0030006P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4279610001-P0030006P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4418500001-P0030005P021001",
@@ -16856,7 +16888,8 @@
       "date": "2027-03-26",
       "venue": "WWW",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4418500001-P0030005P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4418500001-P0030005P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0015220001-P0030054P021001",
@@ -16867,7 +16900,8 @@
       "date": "2027-03-26",
       "venue": "SGC HALL ARIAKE",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0015220001-P0030054P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0015220001-P0030054P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4415010001-P0030008P021001",
@@ -16878,7 +16912,8 @@
       "date": "2027-03-26",
       "venue": "cube garden",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/4415010001-P0030008P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4415010001-P0030008P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0036930001-P0030814P021001",
@@ -16936,6 +16971,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4640740001-P0030001P021001"
     },
     {
+      "externalEventId": "ep_0271230001-P0030464P021001",
+      "title": "山内惠介",
+      "artistNames": [
+        "山内惠介"
+      ],
+      "date": "2027-03-26",
+      "venue": "かぬまケーブルテレビホール 大ホール",
+      "prefecture": "栃木県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0271230001-P0030464P021001"
+    },
+    {
       "externalEventId": "ep_4626820001-P0030001P021001",
       "title": "木村家ファミリーコンサート2027",
       "artistNames": [
@@ -16969,7 +17015,8 @@
       "date": "2027-03-26",
       "venue": "仙台市戦災復興記念館",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0493000001-P0030346P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0493000001-P0030346P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0186410001-P0030089P021001",
@@ -19267,7 +19314,8 @@
       "date": "2027-04-09",
       "venue": "Zepp DiverCity(TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0234990001-P0030197P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0234990001-P0030197P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_breakerz-5-linecubeshibuya-20_20270409",
@@ -19287,7 +19335,8 @@
       "date": "2027-04-09",
       "venue": "THE BOTTOM LINE",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4650660001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4650660001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_1395630001-P0030305P021001",
@@ -19298,7 +19347,8 @@
       "date": "2027-04-09",
       "venue": "仙台MACANA",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1395630001-P0030305P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1395630001-P0030305P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_3366890001-P0030030P021001",
@@ -19309,7 +19359,8 @@
       "date": "2027-04-09",
       "venue": "ペニーレーン24",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/3366890001-P0030030P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3366890001-P0030030P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_go_out_jamboree_2027_20270409",
@@ -19336,7 +19387,8 @@
       "date": "2027-04-09",
       "venue": "EX THEATRE ROPPONGI(東京)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0001580002-P0030115P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0001580002-P0030115P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0273960001-P0030163P021001",
@@ -19347,7 +19399,8 @@
       "date": "2027-04-09",
       "venue": "仙台darwin",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0273960001-P0030163P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0273960001-P0030163P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2197340001-P0030090P021001",
@@ -19358,7 +19411,8 @@
       "date": "2027-04-09",
       "venue": "アマノ芸術創造センター名古屋",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2197340001-P0030090P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2197340001-P0030090P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0764940001-P0030208P021001",
@@ -19393,7 +19447,8 @@
       "date": "2027-04-09",
       "venue": "やまと芸術文化ホール メインホール",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0039470001-P0030093P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0039470001-P0030093P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_the_performance_2027-2_20270409",
@@ -19430,7 +19485,8 @@
       "date": "2027-04-09",
       "venue": "SGC HALL ARIAKE",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0166020001-P0030256P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0166020001-P0030256P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0271230001-P0030461P021001",
@@ -19454,7 +19510,8 @@
       "date": "2027-04-09",
       "venue": "広島文化学園HBGホール(広島市文化交流会館)",
       "prefecture": "広島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4197280001-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4197280001-P0030003P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4635120001-P0030001P021001",
@@ -20502,6 +20559,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3370760001-P0030070P021001"
     },
     {
+      "externalEventId": "rss_barks_asiankungfugeneration_20270417",
+      "title": "ASIAN KUNG-FU GENERATION、タワレコの最新ポスターで岸大介（ダイアン・ユースケ）とのコラボ実現",
+      "artistNames": [
+        "ASIAN KUNG-FU GENERATION"
+      ],
+      "date": "2027-04-17",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111811"
+    },
+    {
       "externalEventId": "rss_barks_homecomings-2027-2-9_20270417",
       "title": "Homecomings、2027年2月にニューアルバムリリース決定。全国9都市でリリースツアーも開催",
       "artistNames": [
@@ -20623,6 +20691,17 @@
       "venue": "結城市北部市街",
       "prefecture": "茨城県",
       "ticketUrl": "https://festival-life.com/festival/yuinooto_2027"
+    },
+    {
+      "externalEventId": "rss_barks_asiankungfugeneration_20270418",
+      "title": "ASIAN KUNG-FU GENERATION、タワレコの最新ポスターで岸大介（ダイアン・ユースケ）とのコラボ実現",
+      "artistNames": [
+        "ASIAN KUNG-FU GENERATION"
+      ],
+      "date": "2027-04-18",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1111811"
     },
     {
       "externalEventId": "ep_4495420001-P0030004P021002",
@@ -22893,6 +22972,17 @@
       "ticketUrl": "https://barks.jp/news/1110992"
     },
     {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271101",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-01",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111807"
+    },
+    {
       "externalEventId": "rss_barks_jo0ji_20271101",
       "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
       "artistNames": [
@@ -22902,6 +22992,17 @@
       "venue": "KT Zepp Yokohama",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271103",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-03",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111807"
     },
     {
       "externalEventId": "rss_barks_jo0ji_20271103",
@@ -22926,6 +23027,17 @@
       "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271107",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-07",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111807"
+    },
+    {
       "externalEventId": "rss_barks_glay_20271108",
       "title": "GLAY、初のイタリア・ヴェネツィア公演を収めたライブ映像作品リリース決定",
       "artistNames": [
@@ -22946,6 +23058,17 @@
       "venue": "Zepp Namba",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271114",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-14",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111807"
     },
     {
       "externalEventId": "rss_barks_jo0ji_20271114",
@@ -22970,6 +23093,17 @@
       "ticketUrl": "https://barks.jp/news/1109422"
     },
     {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271121",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-21",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1111807"
+    },
+    {
       "externalEventId": "rss_barks_jo0ji_20271122",
       "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
       "artistNames": [
@@ -22979,6 +23113,17 @@
       "venue": "Zepp Sapporo",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_humpback-cm-movetogether_20271123",
+      "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
+      "artistNames": [
+        "Hump Back"
+      ],
+      "date": "2027-11-23",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111807"
     },
     {
       "externalEventId": "rss_barks_2027-11-mm_20271123",
