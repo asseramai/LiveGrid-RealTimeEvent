@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:44:54+09:00",
+  "updatedAt": "2026-12-23T20:31:10+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261223",
@@ -3473,7 +3473,7 @@
         "嘉門タツオ"
       ],
       "date": "2027-01-05",
-      "venue": "東大阪市文化創造館ジャトーハーモニー小ホール",
+      "venue": "東大阪市文化創造館 ジャトーハーモニー 小ホール",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0011560001-P0030153P021001",
       "genre": "ポップス"
@@ -18360,6 +18360,17 @@
       "genre": "パンク・ラウド"
     },
     {
+      "externalEventId": "rss_barks_onen-only-3rd_20270403",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-04-03",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111879"
+    },
+    {
       "externalEventId": "ep_4568330001-P0030002P021001",
       "title": "Rainy。",
       "artistNames": [
@@ -18703,6 +18714,17 @@
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/3491040001-P0030032P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_onen-only-3rd_20270404",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-04-04",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
       "externalEventId": "ep_4568330001-P0030003P021001",
@@ -20612,6 +20634,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/2052600001-P0030035P021002"
     },
     {
+      "externalEventId": "rss_barks_onen-only-3rd_20270417",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-04-17",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111879"
+    },
+    {
       "externalEventId": "ep_4467590001-P0030002P021003",
       "title": "Orion Island Waves",
       "artistNames": [
@@ -21517,6 +21550,28 @@
       "ticketUrl": "https://festival-life.com/festival/kobe_mellow_cruise_2027"
     },
     {
+      "externalEventId": "rss_barks_mazzel-2027_20270504",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-05-04",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
+      "externalEventId": "rss_barks_mazzel-2027_20270505",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-05-05",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
       "externalEventId": "rss_barks_afloodofcircle-20_20270506",
       "title": "a flood of circle、20周年の集大成となった日本武道館公演が映像化。映画館での限定上映も決定",
       "artistNames": [
@@ -21751,6 +21806,28 @@
       "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
+      "externalEventId": "rss_barks_mazzel-2027_20270519",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-05-19",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
+      "externalEventId": "rss_barks_mazzel-2027_20270520",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-05-20",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
       "externalEventId": "fl_greenroom_fes_2027_20270522",
       "title": "GREENROOM FESTIVAL 2027 横浜",
       "artistNames": [
@@ -21789,6 +21866,17 @@
       "venue": "ルネッサながと",
       "prefecture": "山口県",
       "ticketUrl": "https://festival-life.com/festival/nagato_dawn_2027"
+    },
+    {
+      "externalEventId": "rss_barks_onen-only-3rd_20270522",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-05-22",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
       "externalEventId": "fl_shiosai_rock_fes_2027_20270522",
@@ -21859,6 +21947,17 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
+      "externalEventId": "rss_barks_onen-only-3rd_20270523",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-05-23",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
       "externalEventId": "fl_met_jazz_tokyo_2027_20270528",
@@ -21948,6 +22047,17 @@
       "venue": "葡萄浪漫館",
       "prefecture": "岡山県",
       "ticketUrl": "https://festival-life.com/festival/hoshioto_2027"
+    },
+    {
+      "externalEventId": "rss_barks_onen-only-3rd_20270529",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-05-29",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
       "externalEventId": "fl_sustaina_beauty_2027-2_20270529",
@@ -22054,6 +22164,17 @@
       "ticketUrl": "https://festival-life.com/festival/fuji_sun_2027"
     },
     {
+      "externalEventId": "rss_barks_mazzel-2027_20270605",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-06-05",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
       "externalEventId": "fl_sakae_sp_ring_2027_20270605",
       "title": "SAKAE SP-RING 2027",
       "artistNames": [],
@@ -22112,6 +22233,17 @@
       "venue": "真駒内セキスイハイムアイスアリーナ",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1111497"
+    },
+    {
+      "externalEventId": "rss_barks_mazzel-2027_20270606",
+      "title": "MAZZEL、2027年春に初のドームツアー開催決定",
+      "artistNames": [
+        "MAZZEL"
+      ],
+      "date": "2027-06-06",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1111953"
     },
     {
       "externalEventId": "rss_barks_8th-2027-4_20270609",
@@ -22616,6 +22748,17 @@
       "ticketUrl": "https://barks.jp/news/1110320"
     },
     {
+      "externalEventId": "rss_barks_onen-only-3rd_20270730",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-07-30",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111879"
+    },
+    {
       "externalEventId": "fl_lucky_fes_2027_20270731",
       "title": "LuckyFes’27",
       "artistNames": [
@@ -22628,6 +22771,17 @@
       "venue": "国営ひたち海浜公園",
       "prefecture": "茨城県",
       "ticketUrl": "https://festival-life.com/festival/lucky_fes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_onen-only-3rd_20270731",
+      "title": "ONE N’ ONLY、メジャー3rdシングル発売＆全国ツアー開催決定",
+      "artistNames": [
+        "ONE N’ ONLY"
+      ],
+      "date": "2027-07-31",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
       "externalEventId": "fl_triangle_fes_tokyo_2027_20270731",
