@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T12:44:40+09:00",
+  "updatedAt": "2026-12-24T20:33:38+09:00",
   "events": [
+    {
+      "externalEventId": "rss_barks_misamo-fc_20261224",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2026-12-24",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112139"
+    },
     {
       "externalEventId": "ep_4314930004-P0030005P021005",
       "title": "Naoto Kaiho Concert “ever after”",
@@ -3052,6 +3063,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4621510001-P0030001P021001",
       "genre": "アニソン・声優"
+    },
+    {
+      "externalEventId": "rss_barks_misamo-fc_20270105",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2027-01-05",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112139"
     },
     {
       "externalEventId": "ep_3853050001-P0030045P021001",
@@ -7790,7 +7812,8 @@
       "externalEventId": "rss_barks_super-dragon-2nd-star-mv-2027_20270206",
       "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
       "artistNames": [
-        "SUPER★DRAGON"
+        "SUPER★DRAGON",
+        "ヒグチアイ"
       ],
       "date": "2027-02-06",
       "venue": "愛知県芸術劇場",
@@ -9808,7 +9831,10 @@
       "externalEventId": "ep_3223430001-P0030063P021001",
       "title": "ロマンス&amp;バカンス",
       "artistNames": [
-        "ロマンス&amp;バカンス"
+        "ロマンス&amp;バカンス",
+        "ロマンス",
+        "バカンス",
+        "O.A)性闘士☆準矢 featuring 性闘士☆ターボ"
       ],
       "date": "2027-02-20",
       "venue": "LiveHouse 栄R.A.D",
@@ -21882,6 +21908,17 @@
       "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
+      "externalEventId": "rss_barks_10-2-ii_20270503",
+      "title": "ヒグチアイ、メジャーデビュー10周年を記念して2枚目のベストアルバム『樋口愛Ⅱ』発売決定。新ツアーも発表",
+      "artistNames": [
+        "ヒグチアイ"
+      ],
+      "date": "2027-05-03",
+      "venue": "EX THEATER ROPPONGI",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112096"
+    },
+    {
       "externalEventId": "fl_takatsuki_jazz_street_2027_20270503",
       "title": "第29回高槻ジャズストリート",
       "artistNames": [],
@@ -22321,6 +22358,17 @@
       "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
+      "externalEventId": "rss_barks_misamo-fc_20270525",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2027-05-25",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112139"
+    },
+    {
       "externalEventId": "fl_met_jazz_tokyo_2027_20270528",
       "title": "MET JAZZ TOKYO FESTIVAL 2027",
       "artistNames": [],
@@ -22408,6 +22456,17 @@
       "venue": "葡萄浪漫館",
       "prefecture": "岡山県",
       "ticketUrl": "https://festival-life.com/festival/hoshioto_2027"
+    },
+    {
+      "externalEventId": "rss_barks_misamo-fc_20270529",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2027-05-29",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112139"
     },
     {
       "externalEventId": "rss_barks_onen-only-3rd_20270529",
@@ -22943,6 +23002,17 @@
       "ticketUrl": "https://festival-life.com/festival/mihoudai_nagoya_2027"
     },
     {
+      "externalEventId": "rss_barks_misamo-fc_20270630",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2027-06-30",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112139"
+    },
+    {
       "externalEventId": "rss_barks_mi-2027-5-horuz_20270630",
       "title": "ØMI、2027年アリーナツアー開催＋5年ぶりフルアルバム『HORUZ』を自身の誕生日にリリース",
       "artistNames": [
@@ -22963,6 +23033,17 @@
       "venue": "東京ガーデンシアター",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1111994"
+    },
+    {
+      "externalEventId": "rss_barks_misamo-fc_20270701",
+      "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
+      "artistNames": [
+        "MISAMO"
+      ],
+      "date": "2027-07-01",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112139"
     },
     {
       "externalEventId": "rss_barks_mi-2027-5-horuz_20270701",
