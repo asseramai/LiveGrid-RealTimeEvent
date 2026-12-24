@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:30:13+09:00",
+  "updatedAt": "2026-12-24T12:44:40+09:00",
   "events": [
     {
       "externalEventId": "ep_4314930004-P0030005P021005",
@@ -2183,7 +2183,9 @@
         "君がいない街",
         "スランプガール",
         "パーカーズ",
-        "NiCK"
+        "NiCK",
+        "ロマンス",
+        "バカンス"
       ],
       "date": "2026-12-31",
       "venue": "Spotify O-Crest",
@@ -3790,7 +3792,8 @@
       "date": "2027-01-09",
       "venue": "神戸VARIT./他",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4620790001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4620790001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4649310001-P0030001P021001",
@@ -3814,7 +3817,8 @@
       "date": "2027-01-09",
       "venue": "BRONZE / ANIMA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4649310001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4649310001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4634400001-P0030002P021022",
@@ -3854,7 +3858,8 @@
       "date": "2027-01-09",
       "venue": "Spotify O-nest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2029630001-P0030590P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2029630001-P0030590P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "rss_barks_number-i-a-t-w-rebonbugslifedigitalgirl-deluxe_20270109",
@@ -3919,7 +3924,8 @@
       "date": "2027-01-09",
       "venue": "MoN Takanawa Box1000",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021005"
+      "ticketUrl": "https://eplus.jp/sf/detail/4627180001-P0030002P021005",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_2490090001-P0030234P021001",
@@ -3930,7 +3936,8 @@
       "date": "2027-01-09",
       "venue": "T.O.P.S BASE",
       "prefecture": "大分県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030234P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030234P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "fl_yamato_spirit_2027_20270109",
@@ -3948,7 +3955,8 @@
       "date": "2027-01-09",
       "venue": "KING COBRA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4611960001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4611960001-P0030001P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "fl_fufu_fes_2027_20270109",
@@ -3990,7 +3998,8 @@
       "date": "2027-01-09",
       "venue": "神戸国際会館 こくさいホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0953380001-P0030295P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0953380001-P0030295P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4637340001-P0030001P021001",
@@ -8654,7 +8663,8 @@
       "date": "2027-02-13",
       "venue": "OLD TIME",
       "prefecture": "和歌山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030267P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030267P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4608730001-P0030001P021001",
@@ -8678,7 +8688,8 @@
       "date": "2027-02-13",
       "venue": "新栄シャングリラ",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3363660001-P0030044P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3363660001-P0030044P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "rss_barks_6thal-2-cd_20270213",
@@ -17087,7 +17098,8 @@
       "date": "2027-03-27",
       "venue": "shimokitazawa ERA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4650510001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4650510001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270327",
@@ -17214,7 +17226,8 @@
       "date": "2027-03-27",
       "venue": "浅草公会堂",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4640720001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4640720001-P0030002P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4568330001-P0030001P021001",
@@ -23472,6 +23485,15 @@
       "venue": "群馬県立観音山ファミリーパーク",
       "prefecture": "群馬県",
       "ticketUrl": "https://festival-life.com/festival/yamabito_ongakusai_2027"
+    },
+    {
+      "externalEventId": "rss_barks_tetsuya-l-arcenciel-likeanangel_20271003",
+      "title": "TETSUYA (L’Arc-en-Ciel)とLike-an-Angel、“対バン”による最新バースデー公演の放送配信決定",
+      "artistNames": [],
+      "date": "2027-10-03",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112078"
     },
     {
       "externalEventId": "rss_barks_backnumber_20271009",
