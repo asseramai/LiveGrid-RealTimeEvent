@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:31:58+09:00",
+  "updatedAt": "2026-12-25T12:45:26+09:00",
   "events": [
     {
       "externalEventId": "ep_0216410002-P0030181P021001",
@@ -4903,7 +4903,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270116",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-01-16",
       "venue": "朱鷺メッセ",
@@ -5172,7 +5173,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270117",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-01-17",
       "venue": "朱鷺メッセ",
@@ -6994,7 +6996,8 @@
       "date": "2027-01-31",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030017P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030017P021020",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4601830002-P0030003P021001",
@@ -7023,7 +7026,8 @@
       "date": "2027-01-31",
       "venue": "Spotify O-Crest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2029630001-P0030596P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2029630001-P0030596P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4007110001-P0030010P021002",
@@ -7152,7 +7156,8 @@
       "date": "2027-01-31",
       "venue": "渋谷GUILTY",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4648540001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4648540001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0953380001-P0030298P021001",
@@ -7761,7 +7766,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270206",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-02-06",
       "venue": "マリンメッセ福岡",
@@ -7901,7 +7907,8 @@
       "date": "2027-02-07",
       "venue": "GALLERY X BY PARCO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030024P021020"
+      "ticketUrl": "https://eplus.jp/sf/detail/4637320001-P0030024P021020",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_0382430002-P0030480P021001",
@@ -7925,7 +7932,8 @@
       "date": "2027-02-07",
       "venue": "LaLa arena TOKYO‐BAY",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4108050001-P0030004P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4108050001-P0030004P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4396510001-P0030009P021001",
@@ -7969,7 +7977,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270207",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-02-07",
       "venue": "マリンメッセ福岡",
@@ -7985,7 +7994,8 @@
       "date": "2027-02-07",
       "venue": "BLUE Enoshima",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030262P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030262P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4615370001-P0030001P021001",
@@ -13877,12 +13887,24 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270313",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-03-13",
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270313",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-03-13",
+      "venue": "会場：ゼビオアリーナ",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1112256"
     },
     {
       "externalEventId": "fl_tenjin_ontaq_2027_20270313",
@@ -14170,6 +14192,15 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4639480001-P0030001P021001"
     },
     {
+      "externalEventId": "ep_4620610001-P0030002P021001",
+      "title": "Disney on CLASSIC Premium『塔の上のラプンツェル』イン･コンサート",
+      "artistNames": [],
+      "date": "2027-03-14",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4620610001-P0030002P021001"
+    },
+    {
       "externalEventId": "rss_barks_fomare-3-puzzle_20270314",
       "title": "FOMARE、約3年ぶりフルアルバム『puzzle』のトラックリストやアートワークなど全貌公開",
       "artistNames": [
@@ -14232,12 +14263,24 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270314",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-03-14",
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1110447"
+    },
+    {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270314",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-03-14",
+      "venue": "会場：ゼビオアリーナ",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1112256"
     },
     {
       "externalEventId": "ep_4511380001-P0030001P021009",
@@ -15937,6 +15980,31 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4178750001-P0030003P021001"
     },
     {
+      "externalEventId": "ep_4620610001-P0030003P021001",
+      "title": "Disney on CLASSIC Premium『塔の上のラプンツェル』イン･コンサート",
+      "artistNames": [
+        "祝):小林幸子",
+        "◆出演",
+        "Richard Carsey",
+        "リチャード",
+        "THE ORCHESTRA JAPAN",
+        "オーケストラ",
+        "ジャパン",
+        "Francesco Sasaki",
+        "◆ゲスト",
+        "プレゼンター",
+        "ウォルト",
+        "ディズニー",
+        "アニメーション",
+        "スタジオ ダン",
+        "エイブラハム"
+      ],
+      "date": "2027-03-21",
+      "venue": "クロコくんホール(日本ガイシホール)",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4620610001-P0030003P021001"
+    },
+    {
       "externalEventId": "ep_3253500001-P0030085P021002",
       "title": "GENIC",
       "artistNames": [
@@ -17456,6 +17524,18 @@
       "ticketUrl": "https://festival-life.com/festival/uooo_2027"
     },
     {
+      "externalEventId": "ep_4651770001-P0030001P021003",
+      "title": "ご当地キャラ音楽まつり",
+      "artistNames": [
+        "ご当地キャラ音楽まつり"
+      ],
+      "date": "2027-03-27",
+      "venue": "桐間多目的公園",
+      "prefecture": "高知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4651770001-P0030001P021003",
+      "genre": "ポップス"
+    },
+    {
       "externalEventId": "ep_4112570005-P0030014P021001",
       "title": "たとえばボクが踊ったら presents 『梅田界隈 THE CIRCUIT ’27』",
       "artistNames": [
@@ -17735,6 +17815,18 @@
       "venue": "神田明神ホール",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0016910001-P0030050P021001"
+    },
+    {
+      "externalEventId": "ep_4651770001-P0030001P021002",
+      "title": "ご当地キャラ音楽まつり",
+      "artistNames": [
+        "ご当地キャラ音楽まつり"
+      ],
+      "date": "2027-03-28",
+      "venue": "桐間多目的公園",
+      "prefecture": "高知県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4651770001-P0030001P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_free_houdai_calling_2027-3_20270328",
@@ -18584,6 +18676,17 @@
       "prefecture": "北海道",
       "ticketUrl": "https://eplus.jp/sf/detail/1432380001-P0030553P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270402",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-04-02",
+      "venue": "北電ホール",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
       "externalEventId": "ep_4565140001-P0030002P021001",
@@ -20056,7 +20159,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270410",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-04-10",
       "venue": "有明アリーナ",
@@ -20205,7 +20309,8 @@
       "externalEventId": "rss_barks_starglow-youtube-christmasspeciallive_20270411",
       "title": "STARGLOW、YouTubeにて「Christmas Special Live」プレミア公開決定",
       "artistNames": [
-        "STARGLOW"
+        "STARGLOW",
+        "STARGLOW × HEP FIVE"
       ],
       "date": "2027-04-11",
       "venue": "有明アリーナ",
@@ -20979,6 +21084,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270416",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-04-16",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112256"
+    },
+    {
       "externalEventId": "ep_0335100001-P0030008P021001",
       "title": "SUPERCHUNK",
       "artistNames": [
@@ -21224,6 +21340,17 @@
       "venue": "瀬長島 ウミカジテラス",
       "prefecture": "沖縄県",
       "ticketUrl": "https://festival-life.com/festival/orion_island_waves_2027"
+    },
+    {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270417",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-04-17",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112256"
     },
     {
       "externalEventId": "fl_otoyoi_walk_2027_20270417",
@@ -21779,6 +21906,15 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4644220002-P0030001P021001"
     },
     {
+      "externalEventId": "ep_0052360004-P0030040P021003",
+      "title": "ARABAKI ROCK FEST. 27",
+      "artistNames": [],
+      "date": "2027-04-24",
+      "venue": "エコキャンプみちのく",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0052360004-P0030040P021003"
+    },
+    {
       "externalEventId": "fl_arabaki_rock_fes_2027_20270424",
       "title": "ARABAKI ROCK FEST.27",
       "artistNames": [
@@ -21840,6 +21976,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021002"
     },
     {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270424",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-04-24",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112256"
+    },
+    {
       "externalEventId": "fl_triangle_fes_2027_20270424",
       "title": "TRIANGLE 2027 福岡",
       "artistNames": [],
@@ -21896,6 +22043,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0730270001-P0030012P021001"
     },
     {
+      "externalEventId": "rss_barks_3rd-thekenty_20270424",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-04-24",
+      "venue": "北電ホール",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
       "externalEventId": "ep_3942070001-P0030037P021001",
       "title": "松井秀太郎",
       "artistNames": [
@@ -21905,6 +22063,15 @@
       "venue": "長岡リリックホール コンサートホール",
       "prefecture": "新潟県",
       "ticketUrl": "https://eplus.jp/sf/detail/3942070001-P0030037P021001"
+    },
+    {
+      "externalEventId": "ep_0052360004-P0030040P021002",
+      "title": "ARABAKI ROCK FEST. 27",
+      "artistNames": [],
+      "date": "2027-04-25",
+      "venue": "エコキャンプみちのく",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://eplus.jp/sf/detail/0052360004-P0030040P021002"
     },
     {
       "externalEventId": "rss_barks_hana-tv-mashle-op_20270425",
@@ -21939,7 +22106,8 @@
       "date": "2027-04-25",
       "venue": "ミュージックタウン音市場",
       "prefecture": "沖縄県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030394P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4643840001-P0030001P021002",
@@ -21950,7 +22118,19 @@
       "date": "2027-04-25",
       "venue": "PLANT",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/4643840001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4643840001-P0030001P021002",
+      "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_suchmos-fujiikaze-mint-miree_20270425",
+      "title": "Suchmos、Fujii Kazeと共演した「MINT」「Miree」のライブ映像公開",
+      "artistNames": [
+        "Suchmos"
+      ],
+      "date": "2027-04-25",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112256"
     },
     {
       "externalEventId": "rss_barks_uverworld-2027-4_20270425",
@@ -21983,7 +22163,8 @@
       "date": "2027-04-25",
       "venue": "和歌山マリーナシティインターナショナルシアター",
       "prefecture": "和歌山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4585340001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4585340001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0025110001-P0030175P021001",
@@ -21997,6 +22178,18 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0025110001-P0030175P021001"
     },
     {
+      "externalEventId": "ep_4598920001-P0030001P021001",
+      "title": "スパイダーマン:ノー･ウェイ･ホーム in コンサート",
+      "artistNames": [
+        "指揮:栗田博文",
+        "管弦楽:東京フィルハーモニー交響楽団"
+      ],
+      "date": "2027-04-25",
+      "venue": "東京国際フォーラム ホールA",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4598920001-P0030001P021001"
+    },
+    {
       "externalEventId": "ep_0730270001-P0030012P021002",
       "title": "ダンス☆マン &amp; ザ バンドマン",
       "artistNames": [
@@ -22005,7 +22198,19 @@
       "date": "2027-04-25",
       "venue": "GEMINI Theater",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0730270001-P0030012P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0730270001-P0030012P021002",
+      "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270425",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-04-25",
+      "venue": "北電ホール",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
       "externalEventId": "ep_4650250001-P0030001P021001",
@@ -22027,7 +22232,8 @@
       "date": "2027-04-25",
       "venue": "LIVE HOUSE BRONZE",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4656940001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4656940001-P0030001P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "rss_barks_10feet-2027-1_20270427",
@@ -22689,6 +22895,17 @@
       "ticketUrl": "https://barks.jp/news/1112139"
     },
     {
+      "externalEventId": "rss_barks_3rd-thekenty_20270527",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-05-27",
+      "venue": "北電ホール",
+      "prefecture": "石川県",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
       "externalEventId": "fl_met_jazz_tokyo_2027_20270528",
       "title": "MET JAZZ TOKYO FESTIVAL 2027",
       "artistNames": [],
@@ -22696,6 +22913,17 @@
       "venue": "NHKホール",
       "prefecture": "東京都",
       "ticketUrl": "https://festival-life.com/festival/met_jazz_tokyo_2027"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270528",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-05-28",
+      "venue": "センチュリーホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
       "externalEventId": "fl_gokuraku_onsen_2027_20270528",
@@ -23019,6 +23247,17 @@
       "ticketUrl": "https://barks.jp/news/1111953"
     },
     {
+      "externalEventId": "rss_barks_3rd-thekenty_20270608",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-06-08",
+      "venue": "センチュリーホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
       "externalEventId": "rss_barks_8th-2027-4_20270609",
       "title": "レキシ、8thフルアルバム『レキハ』を2027年4月リリース＋来春より全国ホールツアー開催も",
       "artistNames": [
@@ -23028,6 +23267,17 @@
       "venue": "愛知県芸術劇場",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1110619"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270609",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-06-09",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
       "externalEventId": "rss_barks_exileakira-exilematsu-sa-atsushi-takahiro-dobermaninfinity_20270610",
@@ -23565,6 +23815,28 @@
       "ticketUrl": "https://festival-life.com/festival/fuji_rock_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_3rd-thekenty_20270724",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-07-24",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270725",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-07-25",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "宮城県",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
       "externalEventId": "rss_barks_bialystocks-al-savanna_20270729",
       "title": "Bialystocks、初の日本武道館公演を収めた映像作品＆AL『Savanna』アナログ盤リリース決定",
       "artistNames": [
@@ -23691,6 +23963,28 @@
       "ticketUrl": "https://barks.jp/news/1110990"
     },
     {
+      "externalEventId": "rss_barks_3rd-thekenty_20270821",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-08-21",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270822",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-08-22",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
       "externalEventId": "rss_barks_backnumber_20270902",
       "title": "back number、初のアジアツアーより「ヒロイン」のライブ映像公開",
       "artistNames": [
@@ -23720,6 +24014,28 @@
       "venue": "Aichi Sky Expoなど",
       "prefecture": "愛知県",
       "ticketUrl": "https://festival-life.com/festival/treasure05x_2027"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270904",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-09-04",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
+      "externalEventId": "rss_barks_3rd-thekenty_20270905",
+      "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
+      "artistNames": [
+        "中島健人"
+      ],
+      "date": "2027-09-05",
+      "venue": "神戸アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
       "externalEventId": "rss_barks_juju-undressed-1_20270908",
@@ -23826,6 +24142,17 @@
       "ticketUrl": "https://festival-life.com/festival/ultra_japan_2027"
     },
     {
+      "externalEventId": "rss_barks_uru-2027-9-2_20270918",
+      "title": "Uru、2027年9月に東京ガーデンシアター公演2デイズ開催へ",
+      "artistNames": [
+        "Uru"
+      ],
+      "date": "2027-09-18",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112253"
+    },
+    {
       "externalEventId": "fl_ah_one_2027_20270919",
       "title": "AH1 ASIAN HIPHOP CONNECTION",
       "artistNames": [],
@@ -23844,6 +24171,17 @@
       "venue": "札幌文化芸術劇場",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1111605"
+    },
+    {
+      "externalEventId": "rss_barks_uru-2027-9-2_20270919",
+      "title": "Uru、2027年9月に東京ガーデンシアター公演2デイズ開催へ",
+      "artistNames": [
+        "Uru"
+      ],
+      "date": "2027-09-19",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112253"
     },
     {
       "externalEventId": "rss_barks_juju-undressed-1_20270920",
