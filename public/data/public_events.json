@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:45:26+09:00",
+  "updatedAt": "2026-12-25T20:29:37+09:00",
   "events": [
     {
       "externalEventId": "ep_0216410002-P0030181P021001",
@@ -12576,7 +12576,8 @@
       "date": "2027-03-07",
       "venue": "大手町三井ホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4615480001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4615480001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4620750001-P0030001P021001",
@@ -12601,7 +12602,8 @@
       "date": "2027-03-07",
       "venue": "GORILLA HALL OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2520550001-P0030005P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2520550001-P0030005P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_soala_20270307",
@@ -15849,7 +15851,14 @@
         "reGretGirl",
         "レトロリロン",
         "WurtS",
-        "and more…"
+        "and more…",
+        "20(土) DAY1",
+        "Arakezuri",
+        "エンプティ",
+        "ねぐせ。",
+        "the paddles",
+        "名誉伝説",
+        "WurtS ...and more"
       ],
       "date": "2027-03-20",
       "venue": "幕張メッセ国際展示場 1・2・3・4ホール",
@@ -16117,7 +16126,13 @@
         "reGretGirl",
         "レトロリロン",
         "WurtS",
-        "and more…"
+        "and more…",
+        "21(日) DAY2",
+        "the奥歯’s",
+        "Cloudy",
+        "CLAN QUEEN",
+        "bokula.",
+        "reGretGirl ...and more"
       ],
       "date": "2027-03-21",
       "venue": "幕張メッセ国際展示場 1･2･3･4ホール",
