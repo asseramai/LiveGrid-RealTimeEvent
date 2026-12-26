@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:28:24+09:00",
+  "updatedAt": "2026-12-26T12:39:21+09:00",
   "events": [
     {
       "externalEventId": "ep_2582290001-P0030100P021001",
@@ -9951,6 +9951,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "ep_4331230001-P0030013P021001",
+      "title": "MATSURI",
+      "artistNames": [
+        "MATSURI"
+      ],
+      "date": "2027-02-22",
+      "venue": "SGC HALL ARIAKE",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/4331230001-P0030013P021001"
+    },
+    {
       "externalEventId": "rss_barks_uverworld-2027-4_20270222",
       "title": "UVERworld、2027年4月に東京ドーム＆初のヤンマースタジアム長居公演の開催決定",
       "artistNames": [
@@ -12625,7 +12636,8 @@
       "date": "2027-03-08",
       "venue": "岡山CRAZYMAMA KINGDOM",
       "prefecture": "岡山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030384P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030384P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4654460001-P0030001P021001",
@@ -12639,7 +12651,8 @@
       "date": "2027-03-08",
       "venue": "神戸 太陽と虎",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4654460001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4654460001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4162590001-P0030029P021001",
@@ -12650,7 +12663,8 @@
       "date": "2027-03-08",
       "venue": "Zepp Shinjuku (TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4162590001-P0030029P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4162590001-P0030029P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0843820001-P0030035P021001",
@@ -12661,7 +12675,8 @@
       "date": "2027-03-08",
       "venue": "渋谷CLUB QUATTRO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0843820001-P0030035P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0843820001-P0030035P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_uverworld-2027-4_20270308",
@@ -12683,7 +12698,8 @@
       "date": "2027-03-08",
       "venue": "奈良EVANS CASTLE HALL",
       "prefecture": "奈良県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030800P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030800P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4210630001-P0030002P021001",
@@ -12698,7 +12714,8 @@
       "date": "2027-03-08",
       "venue": "NCBホール",
       "prefecture": "福岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4210630001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4210630001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0005920007-P0030248P021001",
@@ -12712,7 +12729,8 @@
       "date": "2027-03-08",
       "venue": "大阪国際会議場(グランキューブ大阪)メインホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0005920007-P0030248P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0005920007-P0030248P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4618730001-P0030001P021001",
@@ -12740,7 +12758,8 @@
       "date": "2027-03-09",
       "venue": "club asia",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4655610001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4655610001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3345250001-P0030164P021001",
@@ -12763,7 +12782,8 @@
       "date": "2027-03-09",
       "venue": "Billboard Live OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0002440004-P0030083P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0002440004-P0030083P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4137470001-P0030030P021001",
@@ -12824,7 +12844,8 @@
       "date": "2027-03-09",
       "venue": "BIGCAT",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/1599820001-P0030172P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1599820001-P0030172P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0843820001-P0030035P021002",
@@ -12859,7 +12880,8 @@
       "date": "2027-03-09",
       "venue": "LIQUIDROOM",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3173040001-P0030125P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3173040001-P0030125P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0164650006-P0030801P021001",
@@ -12965,7 +12987,8 @@
       "date": "2027-03-10",
       "venue": "Yogibo HOLY MOUNTAIN",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3521070001-P0030050P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3521070001-P0030050P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0557730001-P0030385P021001",
@@ -16255,7 +16278,8 @@
       "date": "2027-03-22",
       "venue": "Billboard Live YOKOHAMA",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1693680002-P0030172P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1693680002-P0030172P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4454260001-P0030007P021001",
@@ -16265,6 +16289,16 @@
       "venue": "ESAKA MUSE",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4454260001-P0030007P021001",
+      "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_4657670002-P0030003P021001",
+      "title": "LEGO BIG MORL &amp; UNCHAIN 周年番外編",
+      "artistNames": [],
+      "date": "2027-03-22",
+      "venue": "output",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://eplus.jp/sf/detail/4657670002-P0030003P021001",
       "genre": "ロック"
     },
     {
@@ -20583,7 +20617,8 @@
       "date": "2027-04-12",
       "venue": "熊本B.9 V1",
       "prefecture": "熊本県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1067550001-P0030309P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1067550001-P0030309P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2367220001-P0030124P021001",
@@ -20594,7 +20629,8 @@
       "date": "2027-04-12",
       "venue": "岡山CRAZYMAMA KINGDOM",
       "prefecture": "岡山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030124P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030124P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0165600001-P0030513P021001",
@@ -20603,7 +20639,8 @@
       "date": "2027-04-12",
       "venue": "LIQUIDROOM",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0165600001-P0030513P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0165600001-P0030513P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4614770001-P0030001P021001",
@@ -20614,7 +20651,8 @@
       "date": "2027-04-12",
       "venue": "WWW",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4614770001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4614770001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0025110001-P0030173P021001",
@@ -20672,7 +20710,8 @@
       "date": "2027-04-12",
       "venue": "Spotify O-nest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4628530001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4628530001-P0030002P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4236620001-P0030012P021001",
@@ -20683,7 +20722,8 @@
       "date": "2027-04-13",
       "venue": "Niterra日本特殊陶業市民会館ビレッジホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4236620001-P0030012P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4236620001-P0030012P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_histandard-thebigtop-k-2days_20270413",
@@ -20705,7 +20745,8 @@
       "date": "2027-04-13",
       "venue": "広島CLUB QUATTRO",
       "prefecture": "広島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030125P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030125P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0164650006-P0030810P021001",
@@ -20716,7 +20757,8 @@
       "date": "2027-04-13",
       "venue": "川口リリア･フカガワみらいホール(メインホール)",
       "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030810P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030810P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0723550001-P0030151P021001",
@@ -20727,7 +20769,8 @@
       "date": "2027-04-13",
       "venue": "LIVE HOUSE Queblick",
       "prefecture": "福岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0723550001-P0030151P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0723550001-P0030151P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4635140001-P0030001P021001",
@@ -20959,7 +21002,8 @@
       "date": "2027-04-15",
       "venue": "Zepp Nagoya",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4053030001-P0030024P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4053030001-P0030024P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0035730001-P0030131P021001",
@@ -22384,6 +22428,17 @@
       "venue": "富山MAIRO",
       "prefecture": "富山県",
       "ticketUrl": "https://eplus.jp/sf/detail/3314440001-P0030079P021001"
+    },
+    {
+      "externalEventId": "ep_2792500001-P0030071P021001",
+      "title": "ずっと真夜中でいいのに。",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-04-27",
+      "venue": "フェスティバルホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/2792500001-P0030071P021001"
     },
     {
       "externalEventId": "rss_barks_asobiexpoosaka2027_20270427",
