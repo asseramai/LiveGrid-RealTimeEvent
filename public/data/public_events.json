@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:39:21+09:00",
+  "updatedAt": "2026-12-26T20:19:22+09:00",
   "events": [
     {
       "externalEventId": "ep_2582290001-P0030100P021001",
@@ -222,6 +222,17 @@
       "prefecture": "広島県",
       "ticketUrl": "https://eplus.jp/sf/detail/2345170001-P0030467P021001",
       "genre": "アイドル"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20261226",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2026-12-26",
+      "venue": "ANIMA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "ep_4606050001-P0030005P021001",
@@ -1129,6 +1140,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3990150001-P0030015P021001"
     },
     {
+      "externalEventId": "rss_barks_hagane-24_20261229",
+      "title": "HAGANE、ライブ作品を24時間無料プレミア公開",
+      "artistNames": [
+        "HAGANE"
+      ],
+      "date": "2026-12-29",
+      "venue": "Zepp Shinjuku",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112580"
+    },
+    {
       "externalEventId": "ep_2105090001-P0030202P021001",
       "title": "IDO-LIVE!!",
       "artistNames": [
@@ -1243,6 +1265,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4607620001-P0030001P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20261229",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2026-12-29",
+      "venue": "日本ガイシホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_0202350001-P0030100P021001",
@@ -2594,6 +2627,17 @@
       "prefecture": "兵庫県",
       "ticketUrl": "https://eplus.jp/sf/detail/2490090001-P0030227P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270104",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-01-04",
+      "venue": "ANIMA",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "ep_4646000001-P0030002P021001",
@@ -8320,6 +8364,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_6_20270212",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-02-12",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112587"
+    },
+    {
       "externalEventId": "ep_0165920001-P0030790P021002",
       "title": "東京スカパラダイスオーケストラ",
       "artistNames": [
@@ -8438,6 +8493,17 @@
       "venue": "中津福祉会館ほか",
       "prefecture": "大阪府",
       "ticketUrl": "https://festival-life.com/festival/espdiploma_2027"
+    },
+    {
+      "externalEventId": "rss_barks_hagane-24_20270213",
+      "title": "HAGANE、ライブ作品を24時間無料プレミア公開",
+      "artistNames": [
+        "HAGANE"
+      ],
+      "date": "2027-02-13",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112580"
     },
     {
       "externalEventId": "ep_0382430002-P0030483P021001",
@@ -9436,6 +9502,17 @@
       "venue": "Zirco Tokyo",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4642420001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_hagane-24_20270219",
+      "title": "HAGANE、ライブ作品を24時間無料プレミア公開",
+      "artistNames": [
+        "HAGANE"
+      ],
+      "date": "2027-02-19",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112580"
     },
     {
       "externalEventId": "ep_0557730001-P0030381P021001",
@@ -10964,7 +11041,8 @@
       "date": "2027-03-01",
       "venue": "心斎橋HOKAGE",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4260600001-P0030013P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4260600001-P0030013P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4653240001-P0030001P021001",
@@ -10976,7 +11054,8 @@
       "date": "2027-03-01",
       "venue": "千葉LOOK",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4653240001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4653240001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3291800001-P0030065P021001",
@@ -10987,7 +11066,8 @@
       "date": "2027-03-01",
       "venue": "Zepp Shinjuku (TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3291800001-P0030065P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3291800001-P0030065P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3514520001-P0030112P021001",
@@ -10998,7 +11078,8 @@
       "date": "2027-03-01",
       "venue": "長崎スタジオ Do!",
       "prefecture": "長崎県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3514520001-P0030112P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3514520001-P0030112P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_3658480001-P0030059P021001",
@@ -11013,7 +11094,8 @@
       "date": "2027-03-01",
       "venue": "HeartLand",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3658480001-P0030059P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3658480001-P0030059P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0896590006-P0030291P021001",
@@ -11024,7 +11106,8 @@
       "date": "2027-03-01",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0896590006-P0030291P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0896590006-P0030291P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4644870001-P0030001P021001",
@@ -11099,7 +11182,8 @@
       "date": "2027-03-02",
       "venue": "心斎橋HOKAGE",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4260600001-P0030013P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4260600001-P0030013P021002",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4653160001-P0030001P021001",
@@ -11216,7 +11300,8 @@
       "date": "2027-03-02",
       "venue": "越谷EASY GOINGS",
       "prefecture": "埼玉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4654450001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4654450001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4637410001-P0030001P021001",
@@ -11292,7 +11377,8 @@
       "date": "2027-03-03",
       "venue": "仙台MACANA",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4648710001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4648710001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4586890002-P0030001P021001",
@@ -11832,7 +11918,8 @@
         "ゴールデンボンバー",
         "<BREAKERZ Support Member>",
         "Bass:DAICHI",
-        "Drums:MAKOTO"
+        "Drums:MAKOTO",
+        "マカロニえんぴつ"
       ],
       "date": "2027-03-05",
       "venue": "KT Zepp Yokohama",
@@ -12208,6 +12295,17 @@
       "prefecture": "宮崎県",
       "ticketUrl": "https://eplus.jp/sf/detail/1709390001-P0030425P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270306",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-03-06",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_0982430001-P0030324P021001",
@@ -13082,6 +13180,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_7-11_20270310",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-03-10",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "ep_4526150001-P0030005P021001",
       "title": "山田将司",
       "artistNames": [
@@ -13296,6 +13405,17 @@
       "prefecture": "愛媛県",
       "ticketUrl": "https://eplus.jp/sf/detail/1709390001-P0030420P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270311",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-03-11",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_0120630001-P0030227P021001",
@@ -15488,6 +15608,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_7-11_20270319",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-03-19",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "ep_0166020001-P0030252P021001",
       "title": "凛として時雨",
       "artistNames": [
@@ -15791,6 +15922,17 @@
       "venue": "幕張メッセ国際展示場 1・2・3・4ホール",
       "prefecture": "千葉県",
       "ticketUrl": "https://festival-life.com/festival/tsuta_rock_fes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270320",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-03-20",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_4644210001-P0030001P021001",
@@ -18706,6 +18848,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_7-11_20270402",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-02",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "rss_barks_3rd-thekenty_20270402",
       "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
       "artistNames": [
@@ -18727,6 +18880,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4565140001-P0030002P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_6_20270402",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-04-02",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
       "externalEventId": "ep_1453990001-P0030018P021001",
@@ -18976,6 +19140,17 @@
       "venue": "南栄リース桜島広場 野外ステージ",
       "prefecture": "鹿児島県",
       "ticketUrl": "https://festival-life.com/festival/walk_inn_fes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270403",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-03",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_4583020001-P0030002P021001",
@@ -19650,6 +19825,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_7-11_20270407",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-07",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "ep_4602430001-P0030007P021001",
       "title": "五木ひろし･由紀さおり",
       "artistNames": [
@@ -19813,6 +19999,17 @@
       "venue": "三鷹市芸術文化センター 風のホール",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4637230001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270408",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-08",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_4197280001-P0030004P021001",
@@ -20014,6 +20211,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0764940001-P0030208P021001"
     },
     {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270409",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-04-09",
+      "venue": "KT Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112450"
+    },
+    {
       "externalEventId": "ep_4637480001-P0030001P021001",
       "title": "ジャックケイパー2 × THE_PiTY. × マキナ3MAN TOUR 2027「三者共犯」",
       "artistNames": [
@@ -20075,6 +20283,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0166020001-P0030256P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_6_20270409",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-04-09",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
       "externalEventId": "ep_0271230001-P0030461P021001",
@@ -20171,6 +20390,17 @@
       "venue": "富士オートキャンプ場ふもと村",
       "prefecture": "静岡県",
       "ticketUrl": "https://eplus.jp/sf/detail/0727040001-P0030051P021001"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270410",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-04-10",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112604"
     },
     {
       "externalEventId": "rss_barks_specialothers-10-specialothersiii_20270410",
@@ -20308,6 +20538,17 @@
       "prefecture": "福岡県",
       "ticketUrl": "https://eplus.jp/sf/detail/0146610001-P0030890P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270411",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-04-11",
+      "venue": "真駒内セキスイハイムアイスアリーナ",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112604"
     },
     {
       "externalEventId": "ep_0557730001-P0030390P021001",
@@ -20679,6 +20920,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4637610001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_7-11_20270412",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-12",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "ep_0982430001-P0030325P021001",
       "title": "三山ひろし",
       "artistNames": [
@@ -20771,6 +21023,17 @@
       "prefecture": "福岡県",
       "ticketUrl": "https://eplus.jp/sf/detail/0723550001-P0030151P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270413",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-13",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "ep_4635140001-P0030001P021001",
@@ -20981,6 +21244,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0335100001-P0030007P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270415",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-04-15",
+      "venue": "Zepp Yokohama",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "rss_barks_event_20270415",
@@ -21316,6 +21590,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4515460001-P0030015P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_6_20270416",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-04-16",
+      "venue": "Zepp Sapporo",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
       "externalEventId": "ep_0003080001-P0030423P021001",
@@ -21667,6 +21952,17 @@
       "venue": "FEVER",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0335100001-P0030009P021002"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270419",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-04-19",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "ep_0184630002-P0030036P021001",
@@ -22322,7 +22618,8 @@
       "externalEventId": "ep_0273960001-P0030164P021001",
       "title": "LINDBERG",
       "artistNames": [
-        "LINDBERG"
+        "LINDBERG",
+        "マカロニえんぴつ"
       ],
       "date": "2027-04-26",
       "venue": "Zepp Nagoya",
@@ -22380,7 +22677,8 @@
       "date": "2027-04-27",
       "venue": "渋谷Milkyway",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2967560001-P0030100P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2967560001-P0030100P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0036930001-P0030822P021001",
@@ -22427,7 +22725,8 @@
       "date": "2027-04-27",
       "venue": "富山MAIRO",
       "prefecture": "富山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3314440001-P0030079P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3314440001-P0030079P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_2792500001-P0030071P021001",
@@ -22438,7 +22737,19 @@
       "date": "2027-04-27",
       "venue": "フェスティバルホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2792500001-P0030071P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2792500001-P0030071P021001",
+      "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_7-11_20270427",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-04-27",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112567"
     },
     {
       "externalEventId": "rss_barks_asobiexpoosaka2027_20270427",
@@ -22458,7 +22769,8 @@
       "date": "2027-04-27",
       "venue": "有楽町よみうりホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3509990001-P0030047P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3509990001-P0030047P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0084810001-P0030396P021001",
@@ -22470,7 +22782,19 @@
       "date": "2027-04-27",
       "venue": "かつしかシンフォニーヒルズ モーツァルトホール",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030396P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030396P021001",
+      "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270428",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-04-28",
+      "venue": "Zepp Osaka Bayside",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "rss_barks_zilqy-2027-duality-deviloof-sablehills-koiai-2_20270428",
@@ -22538,6 +22862,17 @@
       "venue": "札幌市教育文化会館",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1110010"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270429",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-04-29",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "fl_japan_jam_2027_20270501",
@@ -22630,6 +22965,17 @@
       "venue": "GMOアリーナさいたま",
       "prefecture": "埼玉県",
       "ticketUrl": "https://festival-life.com/festival/viva_la_rock_2027"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270502",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-05-02",
+      "venue": "Zepp Nagoya",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "rss_barks_10-15-fake-mv_20270502",
@@ -22841,6 +23187,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1110453"
+    },
+    {
+      "externalEventId": "rss_barks_6_20270511",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-05-11",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
       "externalEventId": "fl_nu_fes_2027_20270512",
@@ -23139,6 +23496,17 @@
       "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
+      "externalEventId": "rss_barks_6_20270523",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-05-23",
+      "venue": "なんばHatch",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112587"
+    },
+    {
       "externalEventId": "rss_barks_misamo-fc_20270525",
       "title": "MISAMO、オフィシャルFC開設。ドーム公演を含むツアー開催決定も",
       "artistNames": [
@@ -23159,6 +23527,17 @@
       "venue": "北電ホール",
       "prefecture": "石川県",
       "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
+      "externalEventId": "rss_barks_6_20270527",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "2027-05-27",
+      "venue": "Zepp Haneda",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
       "externalEventId": "fl_met_jazz_tokyo_2027_20270528",
@@ -23345,6 +23724,17 @@
       "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270530",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-05-30",
+      "venue": "北海道：カナモトホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112450"
+    },
+    {
       "externalEventId": "fl_itumademo_sekaiha_2027_20270530",
       "title": "いつまでも世界は…第十三回",
       "artistNames": [],
@@ -23352,6 +23742,17 @@
       "venue": "河原町エリア各会場",
       "prefecture": "京都府",
       "ticketUrl": "https://festival-life.com/festival/itumademo_sekaiha_2027"
+    },
+    {
+      "externalEventId": "rss_barks_wanima-2027-sneakout_20270531",
+      "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
+      "artistNames": [
+        "WANIMA"
+      ],
+      "date": "2027-05-31",
+      "venue": "愛知：Niterra日本特殊陶業市民会館フォレストホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
       "externalEventId": "rss_barks_anosora-liquidroom-1st_20270601",
@@ -23794,6 +24195,17 @@
       "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270626",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-06-26",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "fl_soraon_2027_20270626",
       "title": "SORAON2027",
       "artistNames": [
@@ -23827,6 +24239,17 @@
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270627",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-06-27",
+      "venue": "マリンメッセ福岡",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112604"
     },
     {
       "externalEventId": "fl_mihoudai_nagoya_2027_20270627",
@@ -24082,6 +24505,17 @@
       "ticketUrl": "https://festival-life.com/festival/fuji_rock_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270724",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-07-24",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "rss_barks_3rd-thekenty_20270724",
       "title": "中島健人、3rdアルバム『THE KENTY』発売＆全国ツアー開催発表",
       "artistNames": [
@@ -24091,6 +24525,17 @@
       "venue": "仙台サンプラザホール",
       "prefecture": "宮城県",
       "ticketUrl": "https://barks.jp/news/1112264"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20270725",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-07-25",
+      "venue": "広島グリーンアリーナ",
+      "prefecture": "広島県",
+      "ticketUrl": "https://barks.jp/news/1112604"
     },
     {
       "externalEventId": "rss_barks_3rd-thekenty_20270725",
@@ -24590,6 +25035,28 @@
       "ticketUrl": "https://barks.jp/news/1110992"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20271023",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-10-23",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20271024",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2027-10-24",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "rss_barks_humpback-cm-movetogether_20271101",
       "title": "Hump Back、アシックス新CM「走ろう。Move Together」篇に新曲「太陽の骨」が起用決定",
       "artistNames": [
@@ -24843,6 +25310,17 @@
       "ticketUrl": "https://barks.jp/news/1111505"
     },
     {
+      "externalEventId": "rss_barks_7-11_20271206",
+      "title": "マカロニえんぴつ、完走した全国7都市11公演のアリーナツアーより「運命さがし」ライブ映像公開決定",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-12-06",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112567"
+    },
+    {
       "externalEventId": "rss_barks_jo0ji-2027-12-7-2nd_20271211",
       "title": "jo0ji、2027年12月に初の日本武道館ワンマン決定。7月には2ndアルバムリリースも",
       "artistNames": [
@@ -24942,6 +25420,17 @@
       "ticketUrl": "https://barks.jp/news/1112155"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280122",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-01-22",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "rss_barks_official-dism-2027-11-5_20280129",
       "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
       "artistNames": [
@@ -24953,6 +25442,17 @@
       "ticketUrl": "https://barks.jp/news/1111505"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280130",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-01-30",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "rss_barks_official-dism-2027-11-5_20280130",
       "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
       "artistNames": [
@@ -24962,6 +25462,39 @@
       "venue": "バンテリンドーム",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280211",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-02-11",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280212",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-02-12",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280213",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-02-13",
+      "venue": "プレミストドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112604"
     },
     {
       "externalEventId": "rss_barks_official-dism-2027-11-5_20280226",
@@ -24986,6 +25519,28 @@
       "ticketUrl": "https://barks.jp/news/1111505"
     },
     {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280304",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-03-04",
+      "venue": "プレミストドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
+      "externalEventId": "rss_barks_m-lk-5-5-11-50_20280305",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "artistNames": [
+        "M!LK"
+      ],
+      "date": "2028-03-05",
+      "venue": "プレミストドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
       "externalEventId": "rss_barks_official-dism-2027-11-5_20280401",
       "title": "Official髭男dism、2027年11月より全国5大ドームツアー開催決定",
       "artistNames": [
@@ -24995,6 +25550,17 @@
       "venue": "京セラドーム大阪",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1111505"
+    },
+    {
+      "externalEventId": "rss_barks_6_5700924",
+      "title": "女王蜂、対バンツアー＜蜜蜂ナイト6＞＆単独ツアー＜暴露暴露＞開催決定",
+      "artistNames": [
+        "女王蜂"
+      ],
+      "date": "570-09-24",
+      "venue": "Zepp Fukuoka",
+      "prefecture": "福岡県",
+      "ticketUrl": "https://barks.jp/news/1112587"
     }
   ]
 }
