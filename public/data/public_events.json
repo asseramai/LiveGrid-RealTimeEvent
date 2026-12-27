@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:24:18+09:00",
+  "updatedAt": "2026-12-27T12:44:15+09:00",
   "events": [
     {
       "externalEventId": "ep_4606000001-P0030001P021001",
@@ -16914,7 +16914,8 @@
       "date": "2027-03-25",
       "venue": "渋谷クラブクアトロ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4409120001-P0030005P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4409120001-P0030005P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_uverworld-2027-4_20270325",
@@ -22670,6 +22671,50 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/0084810001-P0030396P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "ep_0135250001-P0030637P021002",
+      "title": "GRAPEVINE",
+      "artistNames": [
+        "GRAPEVINE"
+      ],
+      "date": "2027-04-28",
+      "venue": "LINE CUBE SHIBUYA(渋谷公会堂)",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030637P021002"
+    },
+    {
+      "externalEventId": "ep_0135250001-P0030640P021002",
+      "title": "GRAPEVINE",
+      "artistNames": [
+        "GRAPEVINE"
+      ],
+      "date": "2027-04-28",
+      "venue": "LINE CUBE SHIBUYA",
+      "prefecture": "東京都",
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030640P021002"
+    },
+    {
+      "externalEventId": "ep_0036930001-P0030822P021002",
+      "title": "MUCC",
+      "artistNames": [
+        "MUCC"
+      ],
+      "date": "2027-04-28",
+      "venue": "札幌ペニーレーン24",
+      "prefecture": "北海道",
+      "ticketUrl": "https://eplus.jp/sf/detail/0036930001-P0030822P021002"
+    },
+    {
+      "externalEventId": "ep_0036930001-P0030834P021002",
+      "title": "MUCC",
+      "artistNames": [
+        "MUCC"
+      ],
+      "date": "2027-04-28",
+      "venue": "ペニーレーン24",
+      "prefecture": "北海道",
+      "ticketUrl": "https://eplus.jp/sf/detail/0036930001-P0030834P021002"
     },
     {
       "externalEventId": "rss_barks_wanima-2027-sneakout_20270428",
