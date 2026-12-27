@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:44:15+09:00",
+  "updatedAt": "2026-12-27T20:28:50+09:00",
   "events": [
     {
       "externalEventId": "ep_4606000001-P0030001P021001",
@@ -142,6 +142,17 @@
       "venue": "浅草花劇場",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/2859850001-P0030022P021001"
+    },
+    {
+      "externalEventId": "rss_barks_l-arcenciel-13-mufg-2027-5_20261227",
+      "title": "L’Arc-en-Ciel、13年ぶりMUFGスタジアム(国立競技場)公演を2027年5月開催決定＋新曲リリースも",
+      "artistNames": [
+        "L’Arc-en-Ciel"
+      ],
+      "date": "2026-12-27",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112648"
     },
     {
       "externalEventId": "ep_4623330001-P0030001P021001",
@@ -1747,6 +1758,17 @@
       "genre": "アニソン・声優"
     },
     {
+      "externalEventId": "rss_barks_l-arcenciel-13-mufg-2027-5_20270101",
+      "title": "L’Arc-en-Ciel、13年ぶりMUFGスタジアム(国立競技場)公演を2027年5月開催決定＋新曲リリースも",
+      "artistNames": [
+        "L’Arc-en-Ciel"
+      ],
+      "date": "2027-01-01",
+      "venue": "国立競技場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112648"
+    },
+    {
       "externalEventId": "ep_0121440001-P0030422P021001",
       "title": "T.M.Revolution",
       "artistNames": [
@@ -2752,6 +2774,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_oddre-1st-o-d-d-fm802_20270106",
+      "title": "OddRe:、1stアルバム全曲トレーラーを公開＋収録曲「O.D.D.」がFM802で初オンエア",
+      "artistNames": [
+        "OddRe:"
+      ],
+      "date": "2027-01-06",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112673"
+    },
+    {
       "externalEventId": "ep_0001980001-P0030663P021001",
       "title": "Plastic Tree",
       "artistNames": [
@@ -3152,6 +3185,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_reona-magichourfestival2026-2026_20270107",
+      "title": "ReoNa、＜MAGIC HOUR FESTIVAL 2026＞出演で2026年ライブを締めくくり",
+      "artistNames": [
+        "ReoNa"
+      ],
+      "date": "2027-01-07",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112677"
+    },
+    {
       "externalEventId": "ep_4634400001-P0030001P021001",
       "title": "D’FESTA THE ORIGIN in TOKYO",
       "artistNames": [],
@@ -3170,6 +3214,17 @@
       "venue": "仙台Rensa",
       "prefecture": "宮城県",
       "ticketUrl": "https://eplus.jp/sf/detail/3253500001-P0030080P021002"
+    },
+    {
+      "externalEventId": "rss_barks_oddre-1st-o-d-d-fm802_20270108",
+      "title": "OddRe:、1stアルバム全曲トレーラーを公開＋収録曲「O.D.D.」がFM802で初オンエア",
+      "artistNames": [
+        "OddRe:"
+      ],
+      "date": "2027-01-08",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112673"
     },
     {
       "externalEventId": "ep_2490090001-P0030232P021001",
@@ -11952,6 +12007,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030383P021001"
     },
     {
+      "externalEventId": "rss_barks_reona-magichourfestival2026-2026_20270306",
+      "title": "ReoNa、＜MAGIC HOUR FESTIVAL 2026＞出演で2026年ライブを締めくくり",
+      "artistNames": [
+        "ReoNa"
+      ],
+      "date": "2027-03-06",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112677"
+    },
+    {
       "externalEventId": "ep_0014090001-P0030471P021001",
       "title": "THE COLLECTORS",
       "artistNames": [
@@ -12344,6 +12410,21 @@
       "prefecture": "沖縄県",
       "ticketUrl": "https://eplus.jp/sf/detail/0033960001-P0030717P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_0025780005-P0030077P021001",
+      "title": "木村充揮",
+      "artistNames": [
+        "木村充揮",
+        "近藤房之助",
+        "清水興",
+        "ケイコ",
+        "リー"
+      ],
+      "date": "2027-03-07",
+      "venue": "磔磔",
+      "prefecture": "京都府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0025780005-P0030077P021001"
     },
     {
       "externalEventId": "ep_4613000001-P0030001P021001",
@@ -12787,6 +12868,19 @@
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/4526150001-P0030004P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_0025780005-P0030076P021001",
+      "title": "木村充揮",
+      "artistNames": [
+        "木村充揮",
+        "六角精児バンド",
+        "B)>"
+      ],
+      "date": "2027-03-09",
+      "venue": "磔磔",
+      "prefecture": "京都府",
+      "ticketUrl": "https://eplus.jp/sf/detail/0025780005-P0030076P021001"
     },
     {
       "externalEventId": "ep_3345250001-P0030164P021002",
@@ -25362,6 +25456,17 @@
       "ticketUrl": "https://barks.jp/news/1109944"
     },
     {
+      "externalEventId": "rss_barks_oddre-1st-o-d-d-fm802_20271212",
+      "title": "OddRe:、1stアルバム全曲トレーラーを公開＋収録曲「O.D.D.」がFM802で初オンエア",
+      "artistNames": [
+        "OddRe:"
+      ],
+      "date": "2027-12-12",
+      "venue": "O-EAST",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112673"
+    },
+    {
       "externalEventId": "rss_barks_jo0ji_20271213",
       "title": "jo0ji、全国ツアー＜いかり＞＜よあけまえ＞東京公演の全曲ノーカット放送が決定",
       "artistNames": [
@@ -25437,6 +25542,39 @@
       "venue": "クロコくんホール",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1112155"
+    },
+    {
+      "externalEventId": "rss_barks_aoen-47_20271226",
+      "title": "aoen、47都道府県ツアー完走。メンバーの個性光る集大成のステージ",
+      "artistNames": [
+        "aoen"
+      ],
+      "date": "2027-12-26",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112664"
+    },
+    {
+      "externalEventId": "rss_barks_be-first-uverworld-2-mainstream_20271226",
+      "title": "BE:FIRST、武道館でUVERworldと約2年ぶり対バン。「在るべき形」カバーや「Mainstream」コラボも",
+      "artistNames": [
+        "BE:FIRST"
+      ],
+      "date": "2027-12-26",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112716"
+    },
+    {
+      "externalEventId": "rss_barks_reona-magichourfestival2026-2026_20271226",
+      "title": "ReoNa、＜MAGIC HOUR FESTIVAL 2026＞出演で2026年ライブを締めくくり",
+      "artistNames": [
+        "ReoNa"
+      ],
+      "date": "2027-12-26",
+      "venue": "豊洲PIT",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112677"
     },
     {
       "externalEventId": "rss_barks_m-lk-5-5-11-50_20280122",
