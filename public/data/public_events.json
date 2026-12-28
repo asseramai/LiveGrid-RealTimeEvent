@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:52:13+09:00",
+  "updatedAt": "2026-12-28T20:36:50+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261228",
@@ -2580,7 +2580,8 @@
       "artistNames": [
         "<重要>",
         "liveviewing.jp",
-        "amptak-revival"
+        "amptak-revival",
+        "※一般販売終了後の映画館販売はございません。"
       ],
       "date": "2027-01-07",
       "venue": "MOVIX仙台",
@@ -2608,7 +2609,8 @@
       "artistNames": [
         "<重要>",
         "liveviewing.jp",
-        "amptak-revival"
+        "amptak-revival",
+        "※一般販売終了後の映画館販売はございません。"
       ],
       "date": "2027-01-07",
       "venue": "丸の内ピカデリー",
@@ -2636,7 +2638,8 @@
       "artistNames": [
         "<重要>",
         "liveviewing.jp",
-        "amptak-revival"
+        "amptak-revival",
+        "※一般販売終了後の映画館販売はございません。"
       ],
       "date": "2027-01-07",
       "venue": "新宿ピカデリー",
@@ -2664,7 +2667,8 @@
       "artistNames": [
         "<重要>",
         "liveviewing.jp",
-        "amptak-revival"
+        "amptak-revival",
+        "※一般販売終了後の映画館販売はございません。"
       ],
       "date": "2027-01-07",
       "venue": "MOVIX亀有",
@@ -2790,7 +2794,8 @@
       "artistNames": [
         "<重要>",
         "liveviewing.jp",
-        "amptak-revival"
+        "amptak-revival",
+        "※一般販売終了後の映画館販売はございません。"
       ],
       "date": "2027-01-07",
       "venue": "MOVIXさいたま",
@@ -3132,6 +3137,17 @@
       "prefecture": "山梨県",
       "ticketUrl": "https://eplus.jp/sf/detail/4637340001-P0030001P021001",
       "genre": "パンク・ラウド"
+    },
+    {
+      "externalEventId": "rss_barks_ado-ao-2_20270110",
+      "title": "Ado、初の日産スタジアムライブ＜Ao＞が映像作品化＋2週間限定で劇場上映",
+      "artistNames": [
+        "Ado"
+      ],
+      "date": "2027-01-10",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112829"
     },
     {
       "externalEventId": "ep_4634400001-P0030003P021023",
@@ -5980,6 +5996,17 @@
       "venue": "浅草公会堂",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/3681710001-P0030015P021001"
+    },
+    {
+      "externalEventId": "rss_barks_ado-ao-2_20270130",
+      "title": "Ado、初の日産スタジアムライブ＜Ao＞が映像作品化＋2週間限定で劇場上映",
+      "artistNames": [
+        "Ado"
+      ],
+      "date": "2027-01-30",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112829"
     },
     {
       "externalEventId": "ep_4634400001-P0030023P021023",
@@ -9758,6 +9785,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4644170001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_ado-ao-2_20270224",
+      "title": "Ado、初の日産スタジアムライブ＜Ao＞が映像作品化＋2週間限定で劇場上映",
+      "artistNames": [
+        "Ado"
+      ],
+      "date": "2027-02-24",
+      "venue": "日産スタジアム",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112829"
+    },
+    {
       "externalEventId": "rss_barks_ano-dualdiner_20270224",
       "title": "ano、自身初のホールツアー＜DUAL DINER＞より東京ガーデンシアター追加公演を映像&音源化",
       "artistNames": [
@@ -9798,7 +9836,8 @@
       "date": "2027-02-24",
       "venue": "Billboard Live YOKOHAMA",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4630910002-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4630910002-P0030002P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4455470001-P0030031P021001",
@@ -9823,7 +9862,8 @@
       "date": "2027-02-24",
       "venue": "SPACE ODD",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3514520001-P0030110P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3514520001-P0030110P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2083720001-P0030151P021001",
@@ -12673,6 +12713,15 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/3521070001-P0030050P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "ep_4658040001-P0030001P021001",
+      "title": "John Splithoff 2027",
+      "artistNames": [],
+      "date": "2027-03-10",
+      "venue": "Yogibo META VALLEY",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://eplus.jp/sf/detail/4658040001-P0030001P021001"
     },
     {
       "externalEventId": "ep_0557730001-P0030385P021001",
