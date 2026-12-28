@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:26:00+09:00",
+  "updatedAt": "2026-12-28T12:52:13+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261228",
@@ -10894,7 +10894,8 @@
       "date": "2027-03-03",
       "venue": "Zepp Haneda(TOKYO)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0841970001-P0030031P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0841970001-P0030031P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4595850001-P0030012P021001",
@@ -10954,7 +10955,8 @@
       "date": "2027-03-03",
       "venue": "水戸LIGHT HOUSE",
       "prefecture": "茨城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4653170001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4653170001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0843820001-P0030034P021002",
@@ -11053,7 +11055,8 @@
       "date": "2027-03-03",
       "venue": "原宿RUIDO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4655820001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4655820001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0604110008-P0030053P021001",
@@ -11064,7 +11067,8 @@
       "date": "2027-03-03",
       "venue": "Billboard Live OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030053P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030053P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0064350001-P0030344P021001",
@@ -11111,7 +11115,8 @@
       "date": "2027-03-03",
       "venue": "Spotify O-EAST",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4176270002-P0030014P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4176270002-P0030014P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_0133150001-P0030228P021001",
@@ -11132,7 +11137,8 @@
       "date": "2027-03-04",
       "venue": "HEAVEN’S ROCK宇都宮 VJ-2",
       "prefecture": "栃木県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4647760001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4647760001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0266720001-P0030398P021001",
@@ -11229,7 +11235,8 @@
       "date": "2027-03-04",
       "venue": "Yogibo META VALLEY",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3443330001-P0030013P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3443330001-P0030013P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4347630001-P0030052P021001",
@@ -14529,7 +14536,8 @@
       "date": "2027-03-17",
       "venue": "COOLJAPANPARK OSAKA TTホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3634880001-P0030044P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3634880001-P0030044P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4620610001-P0030001P021001",
@@ -14576,7 +14584,8 @@
       "date": "2027-03-17",
       "venue": "豊洲PIT",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/1974410001-P0030025P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1974410001-P0030025P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4626240001-P0030001P021001",
@@ -14677,7 +14686,8 @@
       "date": "2027-03-17",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030052P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030052P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0003080001-P0030420P021001",
@@ -22643,7 +22653,8 @@
       "date": "2027-04-28",
       "venue": "日本武道館",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0856090001-P0030301P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0856090001-P0030301P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0135250001-P0030637P021002",
@@ -22654,7 +22665,8 @@
       "date": "2027-04-28",
       "venue": "LINE CUBE SHIBUYA(渋谷公会堂)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030637P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030637P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0135250001-P0030640P021002",
@@ -22665,7 +22677,8 @@
       "date": "2027-04-28",
       "venue": "LINE CUBE SHIBUYA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030640P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030640P021002",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4657790002-P0030002P021001",
@@ -22742,7 +22755,8 @@
       "date": "2027-04-28",
       "venue": "静岡エコパアリーナ",
       "prefecture": "静岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1718770001-P0030108P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/1718770001-P0030108P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_6thal-2-cd_20270428",
@@ -22797,7 +22811,8 @@
       "date": "2027-04-28",
       "venue": "神奈川県立音楽堂",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0526680001-P0030080P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0526680001-P0030080P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_homecomings-2027-2-9_20270429",
@@ -23078,6 +23093,21 @@
       "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270508",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-08",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112729"
+    },
+    {
       "externalEventId": "fl_okinawa_fes_milafete_2027_20270508",
       "title": "OKINAWA FES Milafete 2027",
       "artistNames": [
@@ -23146,6 +23176,21 @@
       "venue": "神戸メリケンパーク",
       "prefecture": "兵庫県",
       "ticketUrl": "https://festival-life.com/festival/coming_kobe_2027"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270509",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-09",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "rss_barks_46-8-2days_20270509",
@@ -23245,6 +23290,21 @@
       "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270515",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-15",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112729"
+    },
+    {
       "externalEventId": "fl_nerd_odyssey_2027_20270515",
       "title": "NERD ODYSSEY",
       "artistNames": [
@@ -23288,6 +23348,21 @@
       "venue": "おおい町うみんぴあエリア",
       "prefecture": "福井県",
       "ticketUrl": "https://festival-life.com/festival/umi_gohan_ongaku_2027"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270516",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-16",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "rss_barks_sweetloveshower_20270516",
@@ -23371,6 +23446,21 @@
       "venue": "別府ビーコンプラザ コンベンションホール",
       "prefecture": "大分県",
       "ticketUrl": "https://eplus.jp/sf/detail/4573940001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270522",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-22",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "fl_nagato_dawn_2027_20270522",
@@ -23464,6 +23554,21 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270523",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-05-23",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "rss_barks_onen-only-3rd_20270523",
@@ -23986,6 +24091,21 @@
       "ticketUrl": "https://festival-life.com/festival/miminoko_fes_kichijoji_2027"
     },
     {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270612",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-06-12",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112729"
+    },
+    {
       "externalEventId": "rss_barks_6thal-2-cd_20270612",
       "title": "あいみょん、6th ALより2曲の先行配信決定。弾き語りCDのビハインド映像＆新アー写解禁も",
       "artistNames": [
@@ -24006,6 +24126,21 @@
       "venue": "広島グリーンアリーナ",
       "prefecture": "広島県",
       "ticketUrl": "https://barks.jp/news/1111260"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270613",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-06-13",
+      "venue": "日産スタジアム",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "rss_barks_mi-2027-5-horuz_20270613",
@@ -24196,6 +24331,21 @@
       "venue": "マリンメッセ福岡",
       "prefecture": "福岡県",
       "ticketUrl": "https://barks.jp/news/1112604"
+    },
+    {
+      "externalEventId": "rss_barks_mr-children-103-cm_20270626",
+      "title": "Mr.Children、「終わりなき旅」がサッポロビール「第103回 箱根駅伝⽤オリジナルCM」のタイアップ楽曲に決定",
+      "artistNames": [
+        "Mr.Children",
+        "水沢林太郎",
+        "／Mr.Children 撮影協力：青山学院大学陸上競技部",
+        "國學院大學陸上競技部",
+        "タイアップ楽曲"
+      ],
+      "date": "2027-06-26",
+      "venue": "日産スタジアム",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
       "externalEventId": "fl_soraon_2027_20270626",
