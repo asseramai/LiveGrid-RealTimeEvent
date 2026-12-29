@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:58:04+09:00",
+  "updatedAt": "2026-12-29T20:36:57+09:00",
   "events": [
     {
       "externalEventId": "ep_4619860001-P0030001P021001",
@@ -5617,6 +5617,17 @@
       "ticketUrl": "https://barks.jp/news/1112576"
     },
     {
+      "externalEventId": "rss_barks_furuiriho-notforever_20270129",
+      "title": "Furui Riho、ホールツアー表題曲「NOT FOREVER」デモ音源公開。「（リスナーと）一緒に作った曲です」",
+      "artistNames": [
+        "Furui Riho"
+      ],
+      "date": "2027-01-29",
+      "venue": "カナモトホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1113012"
+    },
+    {
       "externalEventId": "ep_4637320001-P0030015P021020",
       "title": "Heartrium 賀喜遥香 個展",
       "artistNames": [],
@@ -8203,6 +8214,17 @@
       "venue": "心斎橋soma",
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4648390001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_liveselection_20270216",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-02-16",
+      "venue": "ぴあアリーナMM",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1113017"
     },
     {
       "externalEventId": "ep_0013430010-P0030229P021008",
@@ -11069,7 +11091,8 @@
       "date": "2027-03-04",
       "venue": "Spotify O-Crest",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4466850001-P0030009P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4466850001-P0030009P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4595850001-P0030013P021001",
@@ -11129,7 +11152,8 @@
       "date": "2027-03-04",
       "venue": "下北沢SHELTER",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4645980001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4645980001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_1385010001-P0030194P021001",
@@ -11233,7 +11257,8 @@
       "date": "2027-03-04",
       "venue": "京都 磔磔",
       "prefecture": "京都府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4647660001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4647660001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4635530001-P0030001P021001",
@@ -11269,7 +11294,8 @@
       "date": "2027-03-04",
       "venue": "Billboard Live OSAKA",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030053P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/0604110008-P0030053P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4526150001-P0030003P021001",
@@ -11294,7 +11320,8 @@
       "date": "2027-03-04",
       "venue": "神戸国際会館こくさいホール",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1067170001-P0030275P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1067170001-P0030275P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_4643850001-P0030001P021001",
@@ -11429,6 +11456,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/3993090001-P0030005P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270305",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-03-05",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "ep_2695110001-P0030006P021001",
@@ -13567,6 +13605,17 @@
       "prefecture": "神奈川県",
       "ticketUrl": "https://eplus.jp/sf/detail/4643230001-P0030001P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270313",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-03-13",
+      "venue": "東京ガーデンシアター",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "ep_1709390001-P0030421P021001",
@@ -16879,6 +16928,17 @@
       "genre": "ポップス"
     },
     {
+      "externalEventId": "rss_barks_20262027_20270325",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-03-25",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112971"
+    },
+    {
       "externalEventId": "ep_4643410001-P0030003P021001",
       "title": "ゼラ7周年記念ワンマンツアー",
       "artistNames": [
@@ -18079,6 +18139,17 @@
       "prefecture": "青森県",
       "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030807P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270330",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-03-30",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "ep_4234950001-P0030007P021001",
@@ -22067,6 +22138,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_20262027_20270420",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-04-20",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112971"
+    },
+    {
       "externalEventId": "ep_0084810001-P0030385P021001",
       "title": "清水ミチコ",
       "artistNames": [
@@ -22110,6 +22192,17 @@
       "venue": "Kアリーナ横浜",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270421",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-04-21",
+      "venue": "札幌文化芸術劇場",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "ep_0006410001-P0030535P021001",
@@ -22628,6 +22721,17 @@
       "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
+      "externalEventId": "rss_barks_liveselection_20270425",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-04-25",
+      "venue": "新潟県民会館",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1113017"
+    },
+    {
       "externalEventId": "ep_4650250001-P0030001P021001",
       "title": "坂本冬美コンサート2027",
       "artistNames": [
@@ -22967,6 +23071,17 @@
       "venue": "日本ガイシホール",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1110459"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270428",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-04-28",
+      "venue": "フェスティバルホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "rss_barks_sweetloveshower_20270428",
@@ -23443,6 +23558,17 @@
       "ticketUrl": "https://festival-life.com/festival/tank_top_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_liveselection_20270508",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-05-08",
+      "venue": "新潟県民会館",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1113017"
+    },
+    {
       "externalEventId": "rss_barks_46-8-2days_20270508",
       "title": "日向坂46、＜8回目のひな誕祭＞横浜スタジアム2DAYS決定",
       "artistNames": [
@@ -23505,6 +23631,17 @@
       "venue": "Kアリーナ横浜",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
+      "externalEventId": "rss_barks_liveselection_20270509",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-05-09",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113017"
     },
     {
       "externalEventId": "rss_barks_46-8-2days_20270509",
@@ -23864,6 +24001,17 @@
       "ticketUrl": "https://festival-life.com/festival/shiosai_rock_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_20262027_20270522",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-05-22",
+      "venue": "和歌山県民文化会館",
+      "prefecture": "和歌山県",
+      "ticketUrl": "https://barks.jp/news/1112971"
+    },
+    {
       "externalEventId": "fl_comefes_2027_20270522",
       "title": "ながおか 米百俵フェス 〜花火と食と音楽と〜 2027",
       "artistNames": [],
@@ -23871,6 +24019,17 @@
       "venue": "国営越後丘陵公園",
       "prefecture": "新潟県",
       "ticketUrl": "https://festival-life.com/festival/comefes_2027"
+    },
+    {
+      "externalEventId": "rss_barks_liveselection_20270522",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-05-22",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113017"
     },
     {
       "externalEventId": "rss_barks_3rd_20270522",
@@ -23949,6 +24108,17 @@
       "venue": "札幌文化芸術劇場",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1111879"
+    },
+    {
+      "externalEventId": "rss_barks_20262027_20270523",
+      "title": "ずっと真夜中でいいのに。、2026-2027年越し生配信決定",
+      "artistNames": [
+        "ずっと真夜中でいいのに。"
+      ],
+      "date": "2027-05-23",
+      "venue": "和歌山県民文化会館",
+      "prefecture": "和歌山県",
+      "ticketUrl": "https://barks.jp/news/1112971"
     },
     {
       "externalEventId": "rss_barks_6_20270523",
@@ -24647,6 +24817,17 @@
       "ticketUrl": "https://festival-life.com/festival/yon_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_liveselection_20270619",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-06-19",
+      "venue": "千歳市民文化センター",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1113017"
+    },
+    {
       "externalEventId": "rss_barks_direngrey-21-30-2027-4_20270620",
       "title": "DIR EN GREY、全21公演の結成30周年記念全国ホールツアーを2027年4月より開催",
       "artistNames": [
@@ -24934,6 +25115,17 @@
       "venue": "O-EAST",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1112592"
+    },
+    {
+      "externalEventId": "rss_barks_liveselection_20270705",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "artistNames": [
+        "原因は自分にある。"
+      ],
+      "date": "2027-07-05",
+      "venue": "有明アリーナ",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1113017"
     },
     {
       "externalEventId": "rss_barks_vistlip-2027-diorama-20_20270707",
