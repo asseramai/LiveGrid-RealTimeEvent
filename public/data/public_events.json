@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:32:37+09:00",
+  "updatedAt": "2026-12-29T13:58:04+09:00",
   "events": [
     {
       "externalEventId": "ep_4619860001-P0030001P021001",
@@ -6376,6 +6376,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030028P021020"
     },
     {
+      "externalEventId": "rss_barks_daice-daicebest2-disc3_20270204",
+      "title": "Da-iCE、ベストアルバム『Da-iCE BEST2』Disc3試聴ティザーを公開",
+      "artistNames": [
+        "Da-iCE"
+      ],
+      "date": "2027-02-04",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112955"
+    },
+    {
       "externalEventId": "ep_4637320001-P0030021P021020",
       "title": "Heartrium 賀喜遥香 個展",
       "artistNames": [],
@@ -7632,7 +7643,8 @@
       "externalEventId": "rss_barks_be-first-2days_20270213",
       "title": "BE:FIRST、ドームツアーファイナルとなるバンテリンドーム ナゴヤでの再追加公演2DAYSを発表",
       "artistNames": [
-        "BE:FIRST"
+        "BE:FIRST",
+        "Da-iCE"
       ],
       "date": "2027-02-13",
       "venue": "京セラドーム大阪",
@@ -7827,6 +7839,17 @@
       "venue": "ヨドバシJ6ビル",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4634400001-P0030038P021023"
+    },
+    {
+      "externalEventId": "rss_barks_daice-daicebest2-disc3_20270214",
+      "title": "Da-iCE、ベストアルバム『Da-iCE BEST2』Disc3試聴ティザーを公開",
+      "artistNames": [
+        "Da-iCE"
+      ],
+      "date": "2027-02-14",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1112955"
     },
     {
       "externalEventId": "ep_0382430002-P0030484P021001",
@@ -8861,6 +8884,17 @@
       "ticketUrl": "https://festival-life.com/festival/koka_fes_2027"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270220",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-02-20",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "ep_4644940001-P0030001P021001",
       "title": "Output Revolution 1部",
       "artistNames": [
@@ -9059,6 +9093,17 @@
       "venue": "W studio RED",
       "prefecture": "愛媛県",
       "ticketUrl": "https://eplus.jp/sf/detail/1736620001-P0030167P021001"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270221",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-02-21",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "ep_4629940001-P0030001P021001",
@@ -9649,7 +9694,8 @@
       "date": "2027-02-25",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0434550009-P0030328P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0434550009-P0030328P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_4656260001-P0030001P021001",
@@ -9677,7 +9723,8 @@
       "date": "2027-02-25",
       "venue": "LIQUIDROOM",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3446540001-P0030102P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3446540001-P0030102P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0013430010-P0030229P021015",
@@ -9881,6 +9928,17 @@
       "venue": "Animaほか",
       "prefecture": "大阪府",
       "ticketUrl": "https://festival-life.com/festival/miminokorock_fes_japan_osaka_2027"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270227",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-02-27",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "ep_4458420001-P0030027P021001",
@@ -10158,6 +10216,17 @@
       "venue": "なんばHatch",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1111570"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270228",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-02-28",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "ep_4652900001-P0030001P021001",
@@ -11576,6 +11645,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/0557730001-P0030383P021001"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270306",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-06",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "rss_barks_reona-magichourfestival2026-2026_20270306",
       "title": "ReoNa、＜MAGIC HOUR FESTIVAL 2026＞出演で2026年ライブを締めくくり",
       "artistNames": [
@@ -11904,6 +11984,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/2520550001-P0030005P021001",
       "genre": "ロック"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270307",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-07",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "rss_barks_soala_20270307",
@@ -12521,6 +12612,17 @@
       "genre": "ロック"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270310",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-10",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "ep_4642000001-P0030001P021001",
       "title": "The Cousin’s Story",
       "artistNames": [
@@ -12762,6 +12864,17 @@
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4595850001-P0030016P021001",
       "genre": "パンク・ラウド"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270311",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-11",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "ep_3443330001-P0030012P021001",
@@ -14214,6 +14327,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4638670001-P0030001P021001"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270316",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-16",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "ep_3991060001-P0030077P021001",
       "title": "the奥歯’s",
       "artistNames": [
@@ -14456,6 +14580,17 @@
       "venue": "渋谷区文化総合センター大和田 伝承ホール",
       "prefecture": "東京都",
       "ticketUrl": "https://eplus.jp/sf/detail/4626240001-P0030001P021001"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270317",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-03-17",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "rss_barks_vistlip-2027-diorama-20_20270317",
@@ -20978,7 +21113,8 @@
       "date": "2027-04-15",
       "venue": "Spotify O-EAST",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4316820001-P0030028P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4316820001-P0030028P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_2901490001-P0030090P021002",
@@ -20989,7 +21125,8 @@
       "date": "2027-04-15",
       "venue": "TOKYO DOME",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/2901490001-P0030090P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/2901490001-P0030090P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_1067550001-P0030311P021001",
@@ -21034,7 +21171,8 @@
       "date": "2027-04-15",
       "venue": "周南RISING HALL",
       "prefecture": "山口県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030126P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2367220001-P0030126P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0335100001-P0030007P021001",
@@ -21057,7 +21195,8 @@
       "date": "2027-04-15",
       "venue": "岡谷鋼機名古屋公会堂大ホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/2420280001-P0030054P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2420280001-P0030054P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4639210001-P0030002P021001",
@@ -21069,7 +21208,8 @@
       "date": "2027-04-15",
       "venue": "CLUB CITTA’",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4639210001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4639210001-P0030002P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_wanima-2027-sneakout_20270415",
@@ -21091,7 +21231,8 @@
       "date": "2027-04-15",
       "venue": "SPREAD",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4457970001-P0030022P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4457970001-P0030022P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0164650006-P0030811P021001",
@@ -21102,7 +21243,8 @@
       "date": "2027-04-15",
       "venue": "フェスティバルホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030811P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030811P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_event_20270415",
@@ -21193,7 +21335,8 @@
       "date": "2027-04-15",
       "venue": "大阪市中央公会堂 大集会室",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0526680001-P0030078P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0526680001-P0030078P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4137470001-P0030037P021001",
@@ -21958,6 +22101,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/3489620001-P0030063P021001"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270421",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-04-21",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "ep_0006410001-P0030535P021001",
       "title": "MISIA",
       "artistNames": [
@@ -21968,6 +22122,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030535P021001",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270422",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-04-22",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "ep_1718770001-P0030109P021002",
@@ -22858,7 +23023,8 @@
       "date": "2027-04-29",
       "venue": "服部緑地野外音楽堂",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/4475950001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4475950001-P0030002P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4643870001-P0030001P021001",
@@ -22876,7 +23042,8 @@
       "date": "2027-04-29",
       "venue": "Billboard Live YOKOHAMA",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4657660002-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4657660002-P0030001P021001",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "ep_0135250001-P0030637P021001",
@@ -22887,7 +23054,8 @@
       "date": "2027-04-29",
       "venue": "LINE CUBE SHIBUYA(渋谷公会堂)",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030637P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030637P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0135250001-P0030640P021001",
@@ -22898,7 +23066,8 @@
       "date": "2027-04-29",
       "venue": "LINE CUBE SHIBUYA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030640P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0135250001-P0030640P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_homecomings-2027-2-9_20270429",
@@ -22965,7 +23134,8 @@
       "date": "2027-04-29",
       "venue": "誰も知らない劇場",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1134780001-P0030070P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1134780001-P0030070P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0663600001-P0030265P021001",
@@ -22989,7 +23159,8 @@
       "date": "2027-04-29",
       "venue": "なんばHatch",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2104690001-P0030183P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2104690001-P0030183P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_japan_jam_2027_20270501",
@@ -23229,6 +23400,17 @@
       "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270508",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-08",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "fl_okinawa_fes_milafete_2027_20270508",
       "title": "OKINAWA FES Milafete 2027",
       "artistNames": [
@@ -23314,6 +23496,17 @@
       "ticketUrl": "https://barks.jp/news/1112729"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270509",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-09",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "rss_barks_46-8-2days_20270509",
       "title": "日向坂46、＜8回目のひな誕祭＞横浜スタジアム2DAYS決定",
       "artistNames": [
@@ -23347,6 +23540,17 @@
       "ticketUrl": "https://barks.jp/news/1112587"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270512",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-12",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "fl_nu_fes_2027_20270512",
       "title": "NU festival 2027",
       "artistNames": [
@@ -23370,6 +23574,17 @@
       "venue": "大阪城ホール",
       "prefecture": "大阪府",
       "ticketUrl": "https://barks.jp/news/1110459"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270513",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-13",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "fl_aco_chill_camp_2027_20270515",
@@ -23530,6 +23745,17 @@
       "ticketUrl": "https://barks.jp/news/1111497"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270518",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-18",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "rss_barks_mazzel-2027_20270519",
       "title": "MAZZEL、2027年春に初のドームツアー開催決定",
       "artistNames": [
@@ -23539,6 +23765,17 @@
       "venue": "東京ドーム",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1111953"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270519",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-05-19",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "rss_barks_mazzel-2027_20270520",
@@ -23984,6 +24221,17 @@
       "ticketUrl": "https://barks.jp/news/1112450"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270601",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-06-01",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "rss_barks_anosora-liquidroom-1st_20270601",
       "title": "新アイドル・ANOSORAが満を持してデビューライブ開催。 LIQUIDROOMでの1stワンマンも発表",
       "artistNames": [],
@@ -23991,6 +24239,17 @@
       "venue": "LIQUIDROOM",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1111503"
+    },
+    {
+      "externalEventId": "rss_barks_mrs-greenapple_20270602",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-06-02",
+      "venue": "Kアリーナ横浜",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1112964"
     },
     {
       "externalEventId": "rss_barks_event_20270602",
@@ -24655,6 +24914,17 @@
       "ticketUrl": "https://barks.jp/news/1111260"
     },
     {
+      "externalEventId": "rss_barks_mrs-greenapple_20270704",
+      "title": "Mrs. GREEN APPLE、スタジアムツアー 『ゼンジン未到とイ／ミュータブル〜間奏編〜』が映像作品化",
+      "artistNames": [
+        "Mrs. GREEN APPLE"
+      ],
+      "date": "2027-07-04",
+      "venue": "国立競技場",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1112964"
+    },
+    {
       "externalEventId": "rss_barks_yonayonaweekenders-yonanohi_20270704",
       "title": "YONA YONA WEEKENDERS、恒例の周年ライブ＜YONANOHI＞全国ツアーへ拡大",
       "artistNames": [
@@ -25299,6 +25569,27 @@
       "venue": "群馬県立観音山ファミリーパーク",
       "prefecture": "群馬県",
       "ticketUrl": "https://festival-life.com/festival/yamabito_ongakusai_2027"
+    },
+    {
+      "externalEventId": "fl_rookin_star_carnival_2027_20271002",
+      "title": "rockin’star Carnival 2027",
+      "artistNames": [],
+      "date": "2027-10-02",
+      "venue": "国営ひたち海浜公園",
+      "prefecture": "茨城県",
+      "ticketUrl": "https://festival-life.com/festival/rookin_star_carnival_2027"
+    },
+    {
+      "externalEventId": "fl_kibamusha_rock_2027_20271002",
+      "title": "騎馬武者ロックフェス2027",
+      "artistNames": [
+        "王林",
+        "超新塾"
+      ],
+      "date": "2027-10-02",
+      "venue": "南相馬市北泉海浜総合公園",
+      "prefecture": "福島県",
+      "ticketUrl": "https://festival-life.com/festival/kibamusha_rock_2027"
     },
     {
       "externalEventId": "rss_barks_tetsuya-l-arcenciel-likeanangel_20271003",
