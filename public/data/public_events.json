@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:47:18+09:00",
+  "updatedAt": "2026-12-30T20:30:58+09:00",
   "events": [
     {
       "externalEventId": "ep_4623870001-P0030001P021001",
@@ -26542,6 +26542,17 @@
       "ticketUrl": "https://barks.jp/news/1111611"
     },
     {
+      "externalEventId": "rss_barks_thealfee-107-3047_20271224",
+      "title": "THE ALFEE、107回目の日本武道館公演開催。ライブ通算本数は3047本へ",
+      "artistNames": [
+        "THE ALFEE"
+      ],
+      "date": "2027-12-24",
+      "venue": "日本武道館",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1113099"
+    },
+    {
       "externalEventId": "rss_barks_46-8-2days_20271224",
       "title": "日向坂46、＜8回目のひな誕祭＞横浜スタジアム2DAYS決定",
       "artistNames": [
@@ -26606,6 +26617,17 @@
       "venue": "日本武道館",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1112969"
+    },
+    {
+      "externalEventId": "rss_barks_thealfee-107-3047_20271229",
+      "title": "THE ALFEE、107回目の日本武道館公演開催。ライブ通算本数は3047本へ",
+      "artistNames": [
+        "THE ALFEE"
+      ],
+      "date": "2027-12-29",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113099"
     },
     {
       "externalEventId": "rss_barks_m-lk-5-5-11-50_20280122",
