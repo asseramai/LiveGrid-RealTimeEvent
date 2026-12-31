@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:46:02+09:00",
+  "updatedAt": "2026-12-31T20:35:37+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261231",
@@ -23372,7 +23372,8 @@
       "date": "2027-05-01",
       "venue": "シアタークリエ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4283840002-P0030005P021005"
+      "ticketUrl": "https://eplus.jp/sf/detail/4283840002-P0030005P021005",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4451270001-P0030002P021001",
@@ -23403,7 +23404,8 @@
       "date": "2027-05-01",
       "venue": "SAWARAPIA(ももち文化センター)大ホール",
       "prefecture": "福岡県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0872320001-P0030171P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0872320001-P0030171P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_10-15-fake-mv_20270501",
@@ -23426,7 +23428,8 @@
       "date": "2027-05-01",
       "venue": "Music Club JANUS",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/0059160001-P0030242P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0059160001-P0030242P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4645660001-P0030001P021001",
@@ -23450,7 +23453,8 @@
       "date": "2027-05-01",
       "venue": "千葉県文化会館 大ホール",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3355060001-P0030019P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3355060001-P0030019P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270502",
