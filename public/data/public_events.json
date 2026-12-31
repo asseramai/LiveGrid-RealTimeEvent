@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:28:58+09:00",
+  "updatedAt": "2026-12-31T12:46:02+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_event_20261231",
@@ -9233,7 +9233,8 @@
       "date": "2027-02-27",
       "venue": "宮城セキスイハイムスーパーアリーナ",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4108050001-P0030003P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4108050001-P0030003P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_kanaboon-op_20270227",
@@ -9288,7 +9289,8 @@
       "date": "2027-02-27",
       "venue": "西永福JAM",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4647990001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4647990001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4454270001-P0030003P021001",
@@ -9413,7 +9415,8 @@
       "date": "2027-02-27",
       "venue": "ANTHEM AKIBA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3800110001-P0030016P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3800110001-P0030016P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_4637040001-P0030001P021001",
@@ -14894,7 +14897,8 @@
       "date": "2027-03-20",
       "venue": "The Garden Hall",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3937690001-P0030006P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3937690001-P0030006P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "fl_dunk_dance_2027_20270320",
@@ -14924,7 +14928,8 @@
       "date": "2027-03-20",
       "venue": "碓氷峠の森公園(峠の湯)",
       "prefecture": "群馬県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4439820001-P0030002P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4439820001-P0030002P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "fl_dom_annaka_2027_20270320",
@@ -14980,7 +14985,8 @@
       "date": "2027-03-20",
       "venue": "沖縄県総合運動公園 多目的広場",
       "prefecture": "沖縄県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0665970001-P0030014P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0665970001-P0030014P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_kyon_fes_2027_20270320",
@@ -21476,7 +21482,8 @@
       "date": "2027-04-17",
       "venue": "ハーモニーランド フェスティバルステージ",
       "prefecture": "大分県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4495420001-P0030004P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4495420001-P0030004P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_homecomings-2027-2-9_20270417",
@@ -21693,7 +21700,8 @@
       "date": "2027-04-17",
       "venue": "愛知県芸術劇場 コンサートホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0201250001-P0030132P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0201250001-P0030132P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0007240001-P0030387P021001",
@@ -21725,7 +21733,8 @@
       "date": "2027-04-17",
       "venue": "茨城県結城市内各所(アクロス･つむぎの館ほか)",
       "prefecture": "茨城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4654100001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4654100001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_yuinooto_2027_20270417",
@@ -26194,6 +26203,15 @@
       "ticketUrl": "https://barks.jp/news/1112078"
     },
     {
+      "externalEventId": "fl_tsuru_fes_2027_20271003",
+      "title": "鶴フェス2027",
+      "artistNames": [],
+      "date": "2027-10-03",
+      "venue": "鶴ヶ島市運動公園",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://festival-life.com/festival/tsuru_fes_2027"
+    },
+    {
       "externalEventId": "rss_barks_fantastics_20271006",
       "title": "FANTASTICS、スペシャルライブ開催決定",
       "artistNames": [
@@ -26304,6 +26322,15 @@
       "ticketUrl": "https://barks.jp/news/1113170"
     },
     {
+      "externalEventId": "fl_live_azuma_2027_20271016",
+      "title": "LIVE AZUMA 2027",
+      "artistNames": [],
+      "date": "2027-10-16",
+      "venue": "あづま総合運動公園ほか",
+      "prefecture": "福島県",
+      "ticketUrl": "https://festival-life.com/festival/live_azuma_2027"
+    },
+    {
       "externalEventId": "rss_barks_clanqueen_20271017",
       "title": "CLAN QUEEN、横浜アリーナ単独公演開催決定。明日より新曲「神様々」配信開始",
       "artistNames": [
@@ -26335,6 +26362,21 @@
       "venue": "真駒内セキスイハイムアイスアリーナ",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1113170"
+    },
+    {
+      "externalEventId": "fl_haziketemazare_2027_20271023",
+      "title": "OSAKA HAZIKETEMAZARE FESTIVAL 2027",
+      "artistNames": [
+        "HEY-SMITH",
+        "MAN WITH A MISSION",
+        "10-FEET",
+        "マキシマム ザ ホルモン",
+        "coldrain"
+      ],
+      "date": "2027-10-23",
+      "venue": "泉大津フェニックス",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/haziketemazare_2027"
     },
     {
       "externalEventId": "rss_barks_fantastics_20271024",
