@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:50:48+09:00",
+  "updatedAt": "2027-01-01T20:34:09+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_aiko-newyearmovie2027_20270101",
@@ -25815,7 +25815,9 @@
     {
       "externalEventId": "fl_fuji_rock_fes_2027_20270723",
       "title": "FUJI ROCK FESTIVAL’27",
-      "artistNames": [],
+      "artistNames": [
+        "7月23日〜25日"
+      ],
       "date": "2027-07-23",
       "venue": "苗場スキー場",
       "prefecture": "新潟県",
