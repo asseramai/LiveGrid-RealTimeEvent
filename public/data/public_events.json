@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:28:10+09:00",
+  "updatedAt": "2027-01-01T12:50:48+09:00",
   "events": [
     {
       "externalEventId": "rss_barks_aiko-newyearmovie2027_20270101",
@@ -1727,6 +1727,17 @@
       "prefecture": "大阪府",
       "ticketUrl": "https://eplus.jp/sf/detail/4611960001-P0030001P021001",
       "genre": "パンク・ラウド"
+    },
+    {
+      "externalEventId": "rss_barks_10-3_20270109",
+      "title": "サブマリンオルカ号、結成10周年アニバーサリーイヤーへ。スローガンは“3つのテン”で駆け抜ける「テン・テン・テン！」",
+      "artistNames": [
+        "サブマリンオルカ号"
+      ],
+      "date": "2027-01-09",
+      "venue": "にバンド結成の地である山口県岩国市のライブハウス",
+      "prefecture": "山口県",
+      "ticketUrl": "https://barks.jp/news/999249"
     },
     {
       "externalEventId": "fl_fufu_fes_2027_20270109",
@@ -5364,6 +5375,15 @@
       "venue": "愛知県芸術劇場大ホール",
       "prefecture": "愛知県",
       "ticketUrl": "https://eplus.jp/sf/detail/0131140001-P0030702P021001"
+    },
+    {
+      "externalEventId": "rss_barks_acidman-sai-30-5-3-2_20270203",
+      "title": "ACIDMAN主催フェス＜SAI＞、結成30周年の集大成として5年ぶり3度目の開催決定「最高の2日間を過ごしましょう！」",
+      "artistNames": [],
+      "date": "2027-02-03",
+      "venue": "Zepp DiverCity",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1113188"
     },
     {
       "externalEventId": "ep_4634400001-P0030027P021020",
@@ -15190,6 +15210,17 @@
       "ticketUrl": "https://eplus.jp/sf/detail/4620610001-P0030003P021001"
     },
     {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270321",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-03-21",
+      "venue": "横浜アリーナ",
+      "prefecture": "神奈川県",
+      "ticketUrl": "https://barks.jp/news/1113093"
+    },
+    {
       "externalEventId": "ep_3253500001-P0030085P021002",
       "title": "GENIC",
       "artistNames": [
@@ -19053,7 +19084,8 @@
       "date": "2027-04-04",
       "venue": "BLAZE GOTANDA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/3363660001-P0030047P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3363660001-P0030047P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "rss_barks_1st-white_20270404",
@@ -19075,7 +19107,8 @@
       "date": "2027-04-04",
       "venue": "穂の国とよはし芸術劇場PLAT 主ホール",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4647090001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4647090001-P0030001P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0663600001-P0030267P021001",
@@ -21899,7 +21932,8 @@
       "date": "2027-04-18",
       "venue": "東京国際フォーラム ホールA",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0388750006-P0030154P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0388750006-P0030154P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0025110001-P0030174P021001",
@@ -22012,7 +22046,8 @@
       "date": "2027-04-18",
       "venue": "茨城県結城市内各所(アクロス･つむぎの館ほか)",
       "prefecture": "茨城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4654100001-P0030001P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4654100001-P0030001P021002",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0832180001-P0030450P021001",
@@ -23578,7 +23613,8 @@
       "date": "2027-05-02",
       "venue": "Billboard Live TOKYO",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4657660002-P0030002P021002"
+      "ticketUrl": "https://eplus.jp/sf/detail/4657660002-P0030002P021002",
+      "genre": "パンク・ラウド"
     },
     {
       "externalEventId": "rss_barks_hana-tv-mashle-op_20270502",
@@ -23600,7 +23636,8 @@
       "date": "2027-05-02",
       "venue": "sunset BLUE",
       "prefecture": "愛知県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3809690001-P0030010P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3809690001-P0030010P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_3507750001-P0030032P021001",
@@ -23611,7 +23648,8 @@
       "date": "2027-05-02",
       "venue": "DROP",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/3507750001-P0030032P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3507750001-P0030032P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_0006410001-P0030527P021001",
@@ -23622,7 +23660,8 @@
       "date": "2027-05-02",
       "venue": "真駒内セキスイハイムアイスアリーナ",
       "prefecture": "北海道",
-      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030527P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0006410001-P0030527P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_4283840002-P0030005P021006",
@@ -23633,7 +23672,8 @@
       "date": "2027-05-02",
       "venue": "シアタークリエ",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4283840002-P0030005P021006"
+      "ticketUrl": "https://eplus.jp/sf/detail/4283840002-P0030005P021006",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "fl_onefes_2027_20270502",
@@ -23653,7 +23693,8 @@
       "date": "2027-05-02",
       "venue": "GLION ARENA KOBE",
       "prefecture": "兵庫県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1594340001-P0030091P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1594340001-P0030091P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4644130001-P0030021P021001",
@@ -23662,7 +23703,8 @@
       "date": "2027-05-02",
       "venue": "LAZARUS",
       "prefecture": "宮崎県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4644130001-P0030021P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4644130001-P0030021P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "fl_viva_la_rock_2027_20270502",
@@ -23705,7 +23747,8 @@
       "date": "2027-05-02",
       "venue": "LIVE VANQUISH",
       "prefecture": "広島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/1231060001-P0030154P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1231060001-P0030154P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0361040001-P0030320P021001",
@@ -23716,7 +23759,8 @@
       "date": "2027-05-02",
       "venue": "新横浜NEW SIDE BEACH!!",
       "prefecture": "神奈川県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0361040001-P0030320P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0361040001-P0030320P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270503",
@@ -25866,6 +25910,17 @@
       "ticketUrl": "https://barks.jp/news/1111879"
     },
     {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270731",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-07-31",
+      "venue": "札幌ドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1113093"
+    },
+    {
       "externalEventId": "fl_lucky_fes_2027_20270731",
       "title": "LuckyFes’27",
       "artistNames": [
@@ -25898,6 +25953,17 @@
       "venue": "LaLa arena TOKYO-BAY",
       "prefecture": "千葉県",
       "ticketUrl": "https://festival-life.com/festival/triangle_fes_tokyo_2027"
+    },
+    {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270801",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-08-01",
+      "venue": "札幌ドーム",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1113093"
     },
     {
       "externalEventId": "rss_barks_sim-14-47-2027-6_20270802",
@@ -25942,6 +26008,17 @@
       "venue": "Zepp Shinjuku",
       "prefecture": "東京都",
       "ticketUrl": "https://barks.jp/news/1112146"
+    },
+    {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270810",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-08-10",
+      "venue": "バンテリンドーム",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113093"
     },
     {
       "externalEventId": "rss_barks_sim-14-47-2027-6_20270810",
@@ -26047,6 +26124,17 @@
       "ticketUrl": "https://barks.jp/news/1112264"
     },
     {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270825",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-08-25",
+      "venue": "東京ドーム",
+      "prefecture": "東京都",
+      "ticketUrl": "https://barks.jp/news/1113093"
+    },
+    {
       "externalEventId": "rss_barks_vaundy-2027-thefirsttake_20270828",
       "title": "Vaundy、2027年元日の『THE FIRST TAKE』へ初登場。「しわあわせ」を一発撮りパフォーマンス",
       "artistNames": [
@@ -26078,6 +26166,17 @@
       "venue": "Zepp Sapporo",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1109660"
+    },
+    {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270904",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-09-04",
+      "venue": "京セラドーム大阪",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113093"
     },
     {
       "externalEventId": "fl_treasure05x_2027_20270904",
@@ -26301,6 +26400,17 @@
       "ticketUrl": "https://festival-life.com/festival/ah_one_2027"
     },
     {
+      "externalEventId": "rss_barks_dreamscometrue-5_20270919",
+      "title": "DREAMS COME TRUE、＜ドリカムワンダーランド＞5大ドームツアー開催決定",
+      "artistNames": [
+        "DREAMS COME TRUE"
+      ],
+      "date": "2027-09-19",
+      "venue": "みずほPayPayドーム",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113093"
+    },
+    {
       "externalEventId": "rss_barks_juju-undressed-1_20270919",
       "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
       "artistNames": [
@@ -26411,6 +26521,17 @@
       "ticketUrl": "https://barks.jp/news/1113245"
     },
     {
+      "externalEventId": "rss_barks_11-16_20270925",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-09-25",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113230"
+    },
+    {
       "externalEventId": "fl_yamabito_ongakusai_2027_20270925",
       "title": "山人音楽祭2027",
       "artistNames": [],
@@ -26418,6 +26539,17 @@
       "venue": "群馬県立観音山ファミリーパーク",
       "prefecture": "群馬県",
       "ticketUrl": "https://festival-life.com/festival/yamabito_ongakusai_2027"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20270928",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-09-28",
+      "venue": "愛知県芸術劇場",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113230"
     },
     {
       "externalEventId": "rss_barks_mrs-greenapple-68-brandnew-4_20270930",
@@ -26460,6 +26592,17 @@
       "venue": "真駒内セキスイハイムアイスアリーナ",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1113245"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20271002",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-02",
+      "venue": "仙台サンプラザホール",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://barks.jp/news/1113230"
     },
     {
       "externalEventId": "fl_kibamusha_rock_2027_20271002",
@@ -26547,6 +26690,17 @@
       "ticketUrl": "https://barks.jp/news/1111605"
     },
     {
+      "externalEventId": "rss_barks_11-16_20271009",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-09",
+      "venue": "新潟県民会館",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1113230"
+    },
+    {
       "externalEventId": "rss_barks_juju-undressed-1_20271010",
       "title": "JUJU、ニューアルバム『Undressed』発売決定 「最も密やかでままならない1枚です」",
       "artistNames": [
@@ -26578,6 +26732,17 @@
       "venue": "パシフィコ横浜",
       "prefecture": "神奈川県",
       "ticketUrl": "https://barks.jp/news/1111144"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20271013",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-13",
+      "venue": "新潟県民会館",
+      "prefecture": "新潟県",
+      "ticketUrl": "https://barks.jp/news/1113230"
     },
     {
       "externalEventId": "rss_barks_mrs-greenapple-68-brandnew-4_20271014",
@@ -26644,6 +26809,17 @@
       "ticketUrl": "https://barks.jp/news/1110992"
     },
     {
+      "externalEventId": "rss_barks_11-16_20271017",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-17",
+      "venue": "高知県立県民文化ホール",
+      "prefecture": "高知県",
+      "ticketUrl": "https://barks.jp/news/1113230"
+    },
+    {
       "externalEventId": "rss_barks_45_20271017",
       "title": "安全地帯、45周年ツアー開催決定 「玉置浩二が安全地帯になる最後の日。」",
       "artistNames": [
@@ -26653,6 +26829,17 @@
       "venue": "サンドーム",
       "prefecture": "愛知県",
       "ticketUrl": "https://barks.jp/news/1011649"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20271019",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-19",
+      "venue": "帯広市民文化ホール",
+      "prefecture": "北海道",
+      "ticketUrl": "https://barks.jp/news/1113230"
     },
     {
       "externalEventId": "rss_barks_m-lk-5-5-11-50_20271023",
@@ -26703,6 +26890,17 @@
       "ticketUrl": "https://barks.jp/news/1113245"
     },
     {
+      "externalEventId": "rss_barks_11-16_20271023",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-23",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113230"
+    },
+    {
       "externalEventId": "rss_barks_fantastics_20271024",
       "title": "FANTASTICS、スペシャルライブ開催決定",
       "artistNames": [
@@ -26734,6 +26932,30 @@
       "venue": "真駒内セキスイハイムアイスアリーナ",
       "prefecture": "北海道",
       "ticketUrl": "https://barks.jp/news/1113170"
+    },
+    {
+      "externalEventId": "fl_samuraisonic_2027_20271024",
+      "title": "SAMURAI SONIC vol.9",
+      "artistNames": [
+        "MONGOL800",
+        "氣志團",
+        "水曜日のカンパネラ"
+      ],
+      "date": "2027-10-24",
+      "venue": "幕張メッセ",
+      "prefecture": "千葉県",
+      "ticketUrl": "https://festival-life.com/festival/samuraisonic_2027"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20271024",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-10-24",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113230"
     },
     {
       "externalEventId": "rss_barks_45_20271024",
@@ -26890,6 +27112,46 @@
       "ticketUrl": "https://barks.jp/news/1011649"
     },
     {
+      "externalEventId": "fl_frue_2027_20271113",
+      "title": "FESTIVAL de FRUE 2027",
+      "artistNames": [
+        "Sam Gendel",
+        "Andrew Aged",
+        "Thomash",
+        "悪魔の沼",
+        "坂本慎太郎",
+        "CHAPPO",
+        "Pachyman",
+        "Sylvan Esso",
+        "Acid Pauli",
+        "Kuo from Sunset Rollercoaster"
+      ],
+      "date": "2027-11-13",
+      "venue": "つま恋リゾート彩の郷",
+      "prefecture": "愛知県",
+      "ticketUrl": "https://festival-life.com/festival/frue_2027"
+    },
+    {
+      "externalEventId": "fl_wonderful_world_2027_20271113",
+      "title": "What a Wonderful World!!27",
+      "artistNames": [],
+      "date": "2027-11-13",
+      "venue": "トロピカルビーチ特設会場",
+      "prefecture": "沖縄県",
+      "ticketUrl": "https://festival-life.com/festival/wonderful_world_2027"
+    },
+    {
+      "externalEventId": "rss_barks_11-16_20271113",
+      "title": "マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアーを今秋より開催",
+      "artistNames": [
+        "マカロニえんぴつ"
+      ],
+      "date": "2027-11-13",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://barks.jp/news/1113230"
+    },
+    {
       "externalEventId": "rss_barks_45_20271113",
       "title": "安全地帯、45周年ツアー開催決定 「玉置浩二が安全地帯になる最後の日。」",
       "artistNames": [
@@ -26923,10 +27185,23 @@
       "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
+      "externalEventId": "fl_movefes_2027_20271114",
+      "title": "MOVE FES. 2027",
+      "artistNames": [
+        "清春",
+        "NOBU"
+      ],
+      "date": "2027-11-14",
+      "venue": "Kanadevia Hall",
+      "prefecture": "東京都",
+      "ticketUrl": "https://festival-life.com/festival/movefes_2027"
+    },
+    {
       "externalEventId": "rss_barks_45_20271114",
       "title": "安全地帯、45周年ツアー開催決定 「玉置浩二が安全地帯になる最後の日。」",
       "artistNames": [
-        "安全地帯"
+        "安全地帯",
+        "マカロニえんぴつ"
       ],
       "date": "2027-11-14",
       "venue": "大阪城ホール",
@@ -27044,6 +27319,15 @@
       "ticketUrl": "https://barks.jp/news/1109660"
     },
     {
+      "externalEventId": "rss_barks_acidman-sai-30-5-3-2_20271127",
+      "title": "ACIDMAN主催フェス＜SAI＞、結成30周年の集大成として5年ぶり3度目の開催決定「最高の2日間を過ごしましょう！」",
+      "artistNames": [],
+      "date": "2027-11-27",
+      "venue": "さいたまスーパーアリーナ",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://barks.jp/news/1113188"
+    },
+    {
       "externalEventId": "rss_barks_vaundy-2027-thefirsttake_20271127",
       "title": "Vaundy、2027年元日の『THE FIRST TAKE』へ初登場。「しわあわせ」を一発撮りパフォーマンス",
       "artistNames": [
@@ -27053,6 +27337,15 @@
       "venue": "盛岡市総合アリーナ",
       "prefecture": "岩手県",
       "ticketUrl": "https://barks.jp/news/1113245"
+    },
+    {
+      "externalEventId": "rss_barks_acidman-sai-30-5-3-2_20271128",
+      "title": "ACIDMAN主催フェス＜SAI＞、結成30周年の集大成として5年ぶり3度目の開催決定「最高の2日間を過ごしましょう！」",
+      "artistNames": [],
+      "date": "2027-11-28",
+      "venue": "さいたまスーパーアリーナ",
+      "prefecture": "埼玉県",
+      "ticketUrl": "https://barks.jp/news/1113188"
     },
     {
       "externalEventId": "rss_barks_jo0ji_20271128",
