@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:41:16+09:00",
+  "updatedAt": "2027-01-02T20:20:46+09:00",
   "events": [
     {
       "externalEventId": "ep_4610010001-P0030001P021001",
@@ -5039,6 +5039,15 @@
       "prefecture": "兵庫県",
       "ticketUrl": "https://eplus.jp/sf/detail/4007110001-P0030010P021002",
       "genre": "ポップス"
+    },
+    {
+      "externalEventId": "fl_togari_winter_2027_20270131",
+      "title": "TOGARI WINTER MUSIC FESTIVAL 2027",
+      "artistNames": [],
+      "date": "2027-01-31",
+      "venue": "戸狩温泉スキー場 SKY TOP前 特設ステージ",
+      "prefecture": "長野県",
+      "ticketUrl": "https://festival-life.com/festival/togari_winter_2027"
     },
     {
       "externalEventId": "ep_3537990007-P0030029P021003",
@@ -23396,6 +23405,15 @@
       "ticketUrl": "https://barks.jp/news/1110010"
     },
     {
+      "externalEventId": "fl_requestage_2027_20270429",
+      "title": "REQUESTAGE 2027",
+      "artistNames": [],
+      "date": "2027-04-29",
+      "venue": "大阪城ホール",
+      "prefecture": "大阪府",
+      "ticketUrl": "https://festival-life.com/festival/requestage_2027"
+    },
+    {
       "externalEventId": "rss_barks_wanima-2027-sneakout_20270429",
       "title": "WANIMA、2027年春に全国ツアー＜SNEAK OUT＞開催 「反骨精神と遊び心を詰め込んだツアーにしたい」",
       "artistNames": [
@@ -24973,6 +24991,15 @@
       "venue": "しょうなん夢ファーム",
       "prefecture": "千葉県",
       "ticketUrl": "https://festival-life.com/festival/campass_2027"
+    },
+    {
+      "externalEventId": "fl_fight_back_2027_20270529",
+      "title": "FIGHT BACK 2027",
+      "artistNames": [],
+      "date": "2027-05-29",
+      "venue": "盛岡タカヤアリーナ",
+      "prefecture": "岩手県",
+      "ticketUrl": "https://festival-life.com/festival/fight_back_2027"
     },
     {
       "externalEventId": "fl_greenroom_fes_2027-2_20270529",
