@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:26:49+09:00",
+  "updatedAt": "2027-01-02T12:41:16+09:00",
   "events": [
     {
       "externalEventId": "ep_4610010001-P0030001P021001",
@@ -15820,7 +15820,8 @@
       "date": "2027-03-22",
       "venue": "東京ガーデンシアター",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/1067170001-P0030282P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/1067170001-P0030282P021001",
+      "genre": "アニソン・声優"
     },
     {
       "externalEventId": "ep_2778070001-P0030051P021001",
@@ -23892,7 +23893,8 @@
       "date": "2027-05-03",
       "venue": "新潟県民会館 大ホール",
       "prefecture": "新潟県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0143600001-P0030332P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0143600001-P0030332P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "rss_barks_a-group-3rd-enjoyn_20270503",
@@ -23914,7 +23916,8 @@
       "date": "2027-05-03",
       "venue": "岡山CRAZYMAMA KINGDOM",
       "prefecture": "岡山県",
-      "ticketUrl": "https://eplus.jp/sf/detail/4633950001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4633950001-P0030001P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_4651480001-P0030001P021001",
@@ -23925,7 +23928,8 @@
       "date": "2027-05-03",
       "venue": "Shibuya Milkyway",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/4651480001-P0030001P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/4651480001-P0030001P021001",
+      "genre": "アイドル"
     },
     {
       "externalEventId": "ep_2024620001-P0030125P021001",
@@ -23936,7 +23940,8 @@
       "date": "2027-05-03",
       "venue": "梅田芸術劇場メインホール",
       "prefecture": "大阪府",
-      "ticketUrl": "https://eplus.jp/sf/detail/2024620001-P0030125P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/2024620001-P0030125P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0019430001-P0030044P021001",
@@ -23947,7 +23952,8 @@
       "date": "2027-05-03",
       "venue": "日本武道館",
       "prefecture": "東京都",
-      "ticketUrl": "https://eplus.jp/sf/detail/0019430001-P0030044P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0019430001-P0030044P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "ep_0586030001-P0030478P021001",
@@ -23969,7 +23975,8 @@
       "date": "2027-05-03",
       "venue": "市川市文化会館 大ホール",
       "prefecture": "千葉県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030817P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0164650006-P0030817P021001",
+      "genre": "ロック"
     },
     {
       "externalEventId": "rss_barks_10-2-ii_20270503",
@@ -23991,7 +23998,8 @@
       "date": "2027-05-03",
       "venue": "広島上野学園ホール(広島県立文化芸術ホール)",
       "prefecture": "広島県",
-      "ticketUrl": "https://eplus.jp/sf/detail/0121650001-P0030542P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/0121650001-P0030542P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_0663600001-P0030270P021001",
@@ -24014,7 +24022,8 @@
       "date": "2027-05-03",
       "venue": "仙台サンプラザホール【宮城】",
       "prefecture": "宮城県",
-      "ticketUrl": "https://eplus.jp/sf/detail/3236410001-P0030059P021001"
+      "ticketUrl": "https://eplus.jp/sf/detail/3236410001-P0030059P021001",
+      "genre": "ポップス"
     },
     {
       "externalEventId": "ep_2686760029-P0030230P021001",
